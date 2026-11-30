@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-23T11:34:20.248Z",
+ "generatedAt": "2026-11-30T12:43:10.489Z",
  "totals": {
   "repos": 100,
-  "original": 67,
-  "stars": 3,
+  "original": 66,
+  "stars": 2,
   "forks": 1,
   "followers": 3,
   "withHomepage": 34
@@ -19,7 +19,7 @@
   },
   {
    "name": "Python",
-   "count": 9
+   "count": 8
   },
   {
    "name": "HTML",
@@ -34,15 +34,15 @@
    "count": 2
   },
   {
+   "name": "CSS",
+   "count": 2
+  },
+  {
    "name": "Java",
    "count": 1
   },
   {
    "name": "Kotlin",
-   "count": 1
-  },
-  {
-   "name": "CSS",
    "count": 1
   },
   {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T11:34:20.248Z",
+ "generatedAt": "2026-11-30T12:43:10.489Z",
  "repo": {
   "name": "Niu-Humanoid",
   "fullName": "Niumination/Niu-Humanoid",
@@ -16,8 +16,8 @@
   "fork": false,
   "archived": false,
   "license": "NOASSERTION",
-  "sizeKb": 274265,
+  "sizeKb": 278564,
   "createdAt": "2026-10-29T18:48:05Z",
-  "pushedAt": "2026-11-21T17:05:27Z"
+  "pushedAt": "2026-11-29T17:35:17Z"
  }
 }
