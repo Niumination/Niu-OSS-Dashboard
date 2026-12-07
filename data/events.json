@@ -1,5 +1,3092 @@
 [
   {
+    "id": "29413638465",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53306667261,
+      "ref": "refs/heads/main",
+      "head": "8e4e3fc7ad56a0bf7adbf2731dd7de79fcaba115",
+      "before": "0a6f9827361a5dd8a61fc4792c4758b32c3d3362"
+    },
+    "public": true,
+    "created_at": "2026-12-05T17:27:16Z"
+  },
+  {
+    "id": "29406534167",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53300086653,
+      "ref": "refs/heads/main",
+      "head": "0fe8cd02ccb07f5eda86f1a3875c65217e6d88e1",
+      "before": "923fbff0e769ae8d640a6adcc4cefd5ad590aee2"
+    },
+    "public": true,
+    "created_at": "2026-12-05T16:14:34Z"
+  },
+  {
+    "id": "29368877725",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53320879887,
+      "ref": "refs/heads/main",
+      "head": "214ecf1ee2ba34055b6976189258d8bb53ea9b42",
+      "before": "e891fecc6cb55cf78221f7c0452ab7b57eaf6475"
+    },
+    "public": true,
+    "created_at": "2026-12-05T20:08:47Z"
+  },
+  {
+    "id": "29363682743",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 53404875263,
+      "ref": "refs/heads/main",
+      "head": "2386dbe30b129df03eb2a018433225de0bf6cbbc",
+      "before": "3817aece116e81c9ae8860ecc1f113bbb307deec"
+    },
+    "public": true,
+    "created_at": "2026-12-06T14:06:43Z"
+  },
+  {
+    "id": "29358692158",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53168680170,
+      "ref": "refs/heads/main",
+      "head": "bfab5371a1c0be7ddb3311a212c77c42ce7cf5ec",
+      "before": "59a33bfe338f6aaeb57500df4a5874baf9b44794"
+    },
+    "public": true,
+    "created_at": "2026-12-04T16:03:23Z"
+  },
+  {
+    "id": "29358687908",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53168675609,
+      "ref": "refs/heads/main",
+      "head": "59a33bfe338f6aaeb57500df4a5874baf9b44794",
+      "before": "4b095820fa3c284f9d791be2e3ed9ac5f3890bfc"
+    },
+    "public": true,
+    "created_at": "2026-12-04T16:03:21Z"
+  },
+  {
+    "id": "29356321958",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53416015834,
+      "ref": "refs/heads/main",
+      "head": "81466e7a2b474493f6c2cb0e8f522c7937e89816",
+      "before": "8bfde06bff92e3723c0ffdecee4d18f69d3b1b31"
+    },
+    "public": true,
+    "created_at": "2026-12-06T16:06:00Z"
+  },
+  {
+    "id": "29350086508",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53415909683,
+      "ref": "refs/heads/main",
+      "head": "8bfde06bff92e3723c0ffdecee4d18f69d3b1b31",
+      "before": "cc256bee605ea2fa779819261ad80211c00942c3"
+    },
+    "public": true,
+    "created_at": "2026-12-06T16:04:54Z"
+  },
+  {
+    "id": "29339607962",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53376139360,
+      "ref": "refs/heads/main",
+      "head": "73cfd1ad2627b2c7b0a6edb62e710ef5ae3c07e6",
+      "before": "4b81fe90c68a344da9735aebe27a04bd7865f760"
+    },
+    "public": true,
+    "created_at": "2026-12-06T08:18:38Z"
+  },
+  {
+    "id": "29336181660",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1460921837,
+      "name": "Niumination/proofforge-3d",
+      "url": "https://api.github.com/repos/Niumination/proofforge-3d"
+    },
+    "payload": {
+      "repository_id": 1460921837,
+      "push_id": 53395162076,
+      "ref": "refs/heads/feat/pf-005-phase1",
+      "head": "1b543af71be6b52ef72c4236d0f9dd5172b12172",
+      "before": "c72e03ff0f77bc08d8ecf9a048b57e6eacd9adc5"
+    },
+    "public": true,
+    "created_at": "2026-12-06T12:16:32Z"
+  },
+  {
+    "id": "29334029733",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "ref": "fix/claim-selection-v2",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/fix/claim-selection-v2",
+      "master_branch": "main",
+      "description": null,
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:05:36Z"
+  },
+  {
+    "id": "29333354446",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53372957597,
+      "ref": "refs/heads/main",
+      "head": "4b81fe90c68a344da9735aebe27a04bd7865f760",
+      "before": "49d4907fd16f062cef040357100e6b0b048cd7bc"
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:36:11Z"
+  },
+  {
+    "id": "29333309615",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53372900437,
+      "ref": "refs/heads/main",
+      "head": "09743cc54de2fbc8376dde2adb14b5727b901c78",
+      "before": "7986bf0b07bd992827b01d3c1d0c1ea59623f377"
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:35:24Z"
+  },
+  {
+    "id": "22454003439",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 325954608,
+      "name": "miridius/serverless-telegram",
+      "url": "https://api.github.com/repos/miridius/serverless-telegram"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-06T16:02:50Z"
+  },
+  {
+    "id": "29330421761",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "ref": "fix/claim-selection",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/fix/claim-selection",
+      "master_branch": "main",
+      "description": null,
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-06T06:19:36Z"
+  },
+  {
+    "id": "29328254511",
+    "type": "DeleteEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "ref": "fix/evidence-pages",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/fix/evidence-pages",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:48:24Z"
+  },
+  {
+    "id": "29328253466",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53365174952,
+      "ref": "refs/heads/main",
+      "head": "9d05c4e0f1dd13433c2217d4f853dbdd167c6e25",
+      "before": "8632ee0b969ef3315e9dfa08c85ef05b43861d0a"
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:48:23Z"
+  },
+  {
+    "id": "22445668770",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1367577373,
+      "name": "agentverse-os/AgentVerse-OS",
+      "url": "https://api.github.com/repos/agentverse-os/AgentVerse-OS"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-06T13:36:17Z"
+  },
+  {
+    "id": "29312912681",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53203372460,
+      "ref": "refs/heads/main",
+      "head": "9ead48e76543bca175fdb479be25586b496187ff",
+      "before": "fef11bd5016e2fb1c0bdcee2f9aa4338947b6201"
+    },
+    "public": true,
+    "created_at": "2026-12-04T20:50:48Z"
+  },
+  {
+    "id": "29309348124",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53376259289,
+      "ref": "refs/heads/main",
+      "head": "1a3b1a08b8bddc9c4e4169cf408826df8b767562",
+      "before": "73cfd1ad2627b2c7b0a6edb62e710ef5ae3c07e6"
+    },
+    "public": true,
+    "created_at": "2026-12-06T08:20:12Z"
+  },
+  {
+    "id": "29305891750",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53372917865,
+      "ref": "refs/heads/main",
+      "head": "49d4907fd16f062cef040357100e6b0b048cd7bc",
+      "before": "09743cc54de2fbc8376dde2adb14b5727b901c78"
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:35:38Z"
+  },
+  {
+    "id": "29297181699",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53367825657,
+      "ref": "refs/heads/main",
+      "head": "bec6d23995f6884afda4862c1d7bcec953b539b2",
+      "before": "05bdf5b12f0b33b90f09dc700541688a7ed23c8d"
+    },
+    "public": true,
+    "created_at": "2026-12-06T06:25:19Z"
+  },
+  {
+    "id": "29297076916",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53367699345,
+      "ref": "refs/heads/main",
+      "head": "05bdf5b12f0b33b90f09dc700541688a7ed23c8d",
+      "before": "a9fb41fd9f3913c1052ebb44b4a67f1df377b54b"
+    },
+    "public": true,
+    "created_at": "2026-12-06T06:23:32Z"
+  },
+  {
+    "id": "22426766387",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 6,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/6",
+        "id": 5672827625,
+        "number": 6,
+        "head": {
+          "ref": "fix/claim-selection-v2",
+          "sha": "406f2dcdfdbc6015771b7fa0ba5114663b37c705",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bec6d23995f6884afda4862c1d7bcec953b539b2",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:09:37Z"
+  },
+  {
+    "id": "22426763250",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6",
+        "repository_url": "https://api.github.com/repos/Niumination/judol-hunter",
+        "labels_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6/labels{/name}",
+        "comments_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6/comments",
+        "events_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6/events",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/6",
+        "id": 6823665328,
+        "node_id": "PR_kwDOWGzejs8AAAABUiB66Q",
+        "number": 6,
+        "title": "fix(dossier): maximize claim points under cap, text claims win ties",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-06T07:05:38Z",
+        "updated_at": "2026-12-06T07:09:39Z",
+        "closed_at": "2026-12-06T07:09:37Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/6",
+          "html_url": "https://github.com/Niumination/judol-hunter/pull/6",
+          "diff_url": "https://github.com/Niumination/judol-hunter/pull/6.diff",
+          "patch_url": "https://github.com/Niumination/judol-hunter/pull/6.patch",
+          "merged_at": "2026-12-06T07:09:37Z"
+        },
+        "body": "Re-cut of #5 on top of current `main` (that branch was CONFLICTING because the VPS landed its own image-evidence commit with the same subject). Same change, clean base.\n\n## The bug\nGreedy selection took the first subset that fit the 20-point cap. Adding `EVID_BASIC` (1 pt) pushed `ADS_AUDIT` (3 pts) past the cap, so every unit silently dropped 20 -> 18 points. Measured: 20 before the screenshot claim landed, 18 after.\n\n## Fix\n- Selection finds the best subset under the cap: exact enumeration for pools <= 14 claims, DP on total points above that.\n- `EVID_BASIC` moves to the last tie-break position. It is the only claim that asserts an image exists, and three dossiers carry a fallback screenshot; on a points tie the subset that keeps text evidence wins.\n- All Handbook guards from `main` kept unchanged (JURI needs AUTO, poin-5 needs poin 1-4, single highest ACT_*, tier order).\n\n## Verification\n- `pytest`: **57 passed** (5 new in `tests/test_claim_selection.py`).\n- On the Mac tree: 179 dossiers re-rendered, independent pypdf audit **1446 claims, 0 unsupported pages**, 0 pages without text layer, 179/179 dossiers carry an image, 0 `PAY_*`/`DEEP_*`.\n- Bundle `judol-20261206-1318`: primary 60 = **938 pts** (8x20, 15x18, 2x17, 18x15, 17x12), backups 118 = 1314 pts, 0 hash mismatch, 0 pages out of range, 0 duplicate seed/root. `validate_submission.py`: all PASS.\n\n## Note\nSubmit window is closed (panitia). This is repo hygiene for the VPS session, not new submit material.",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7453476796",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/6#issuecomment-7453476796",
+        "issue_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/6",
+        "id": 7453476796,
+        "node_id": "IC_kwDOWGzejs8AAAABvEMHvA",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-06T07:09:33Z",
+        "updated_at": "2026-12-06T07:09:33Z",
+        "body": "🤖 auto-review VPS: merge-tree tests **passed**, secret scan OK, protected paths OK, 2 file. Merge squash.\n\n```\n.............s...........................................                [100%]\n=============================== warnings summary ===============================\n../../../home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n56 passed, 1 skipped, 1 warning in 1.46s\n```",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7453476796/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:09:33Z"
+  },
+  {
+    "id": "29294340308",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53361482623,
+      "ref": "refs/heads/feat/accuracy-payment",
+      "head": "d148beb4258cd6a8198fac005a5c426ceb307eb7",
+      "before": "258e0c704913d136765b479b29a2b06ae5808df8"
+    },
+    "public": true,
+    "created_at": "2026-12-06T04:56:18Z"
+  },
+  {
+    "id": "22426601607",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "closed",
+      "number": 5,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/5",
+        "id": 5672479622,
+        "number": 5,
+        "head": {
+          "ref": "fix/claim-selection",
+          "sha": "cf9ac65260ab6e1edb7f6959ff8c2fbd67f3465f",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "9d05c4e0f1dd13433c2217d4f853dbdd167c6e25",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T06:19:45Z"
+  },
+  {
+    "id": "22426600942",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5",
+        "repository_url": "https://api.github.com/repos/Niumination/judol-hunter",
+        "labels_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5/labels{/name}",
+        "comments_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5/comments",
+        "events_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5/events",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/5",
+        "id": 6823238204,
+        "node_id": "PR_kwDOWGzejs8AAAABUhsrhg",
+        "number": 5,
+        "title": "fix(dossier): maximize claim points under cap, text claims win ties",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-06T06:19:45Z",
+        "updated_at": "2026-12-06T07:05:50Z",
+        "closed_at": "2026-12-06T07:05:50Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/5",
+          "html_url": "https://github.com/Niumination/judol-hunter/pull/5",
+          "diff_url": "https://github.com/Niumination/judol-hunter/pull/5.diff",
+          "patch_url": "https://github.com/Niumination/judol-hunter/pull/5.patch",
+          "merged_at": null
+        },
+        "body": "Greedy claim selection took the first subset that fit the 20-point cap. Adding `EVID_BASIC` (1 pt) pushed `ADS_AUDIT` (3 pts) past the cap, so every unit silently dropped 20 -> 18 points.\n\n## Fix\n- Selection finds the best subset under the cap: exact enumeration for pools <= 14 claims, DP on total points above that.\n- `EVID_BASIC` moves to the last tie-break position. It is the only claim that asserts an image exists, and three dossiers carry a fallback screenshot; on a points tie the subset that keeps text evidence wins.\n- Layered on top of #4 (evidence_page resolved from rendered PDF text, unsupported claims dropped) and #2 (mirror class, payment/deep gates).\n\n## Verification\n- `pytest`: **57 passed** (5 new in `tests/test_claim_selection.py`).\n- 179 dossiers re-rendered, independent audit with pypdf: **1446 claims, 0 unsupported pages**, 0 pages without text layer, 557 image pages, 179/179 dossiers carry an image, 0 `PAY_*`/`DEEP_*`.\n- Bundle `judol-20261206-1318`: primary 60 units = **938 pts** (8x20, 15x18, 2x17, 18x15, 17x12), backups 118 units = 1314 pts, 0 hash mismatch, 0 pages out of range, 0 duplicate seed/root.\n- `validate_submission.py`: all PASS.\n\n## Why it matters now\nTop units were losing 2 points each to a selection bug, not to missing evidence. Measured at 20 points before the EVID_BASIC claim landed, 18 after.",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7453433163",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/5#issuecomment-7453433163",
+        "issue_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/5",
+        "id": 7453433163,
+        "node_id": "IC_kwDOWGzejs8AAAABvEJdSw",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-06T07:05:49Z",
+        "updated_at": "2026-12-06T07:05:49Z",
+        "body": "Superseded by #6 — this branch was CONFLICTING because main had already landed its own image-evidence commit with the same subject. #6 carries the same fix re-cut on current main.",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7453433163/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:05:49Z"
+  },
+  {
+    "id": "22426592291",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 6,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/6",
+        "id": 5672827625,
+        "number": 6,
+        "head": {
+          "ref": "fix/claim-selection-v2",
+          "sha": "406f2dcdfdbc6015771b7fa0ba5114663b37c705",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bec6d23995f6884afda4862c1d7bcec953b539b2",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T07:05:38Z"
+  },
+  {
+    "id": "29290874142",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53361590038,
+      "ref": "refs/heads/main",
+      "head": "b642d887d4e9dde570832210d27a985482149c4a",
+      "before": "f005fed7c69f7f515f0775b520d4528029be9fa0"
+    },
+    "public": true,
+    "created_at": "2026-12-06T04:57:53Z"
+  },
+  {
+    "id": "22424601337",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 5,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/5",
+        "id": 5672479622,
+        "number": 5,
+        "head": {
+          "ref": "fix/claim-selection",
+          "sha": "cf9ac65260ab6e1edb7f6959ff8c2fbd67f3465f",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "9d05c4e0f1dd13433c2217d4f853dbdd167c6e25",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T06:19:45Z"
+  },
+  {
+    "id": "22423256653",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 4,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/4",
+        "id": 5672172646,
+        "number": 4,
+        "head": {
+          "ref": "fix/evidence-pages",
+          "sha": "45b9e111d8f4a451c8928ab09cdaa2f9f95b391e",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "8632ee0b969ef3315e9dfa08c85ef05b43861d0a",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:48:22Z"
+  },
+  {
+    "id": "22423253256",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4",
+        "repository_url": "https://api.github.com/repos/Niumination/judol-hunter",
+        "labels_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4/labels{/name}",
+        "comments_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4/comments",
+        "events_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4/events",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/4",
+        "id": 6822857048,
+        "node_id": "PR_kwDOWGzejs8AAAABUhZ8Zg",
+        "number": 4,
+        "title": "fix(dossier): evidence_page must cite a page that carries the evidence",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-06T05:36:08Z",
+        "updated_at": "2026-12-06T05:48:24Z",
+        "closed_at": "2026-12-06T05:48:22Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/4",
+          "html_url": "https://github.com/Niumination/judol-hunter/pull/4",
+          "diff_url": "https://github.com/Niumination/judol-hunter/pull/4.diff",
+          "patch_url": "https://github.com/Niumination/judol-hunter/pull/4.patch",
+          "merged_at": "2026-12-06T05:48:22Z"
+        },
+        "body": "16 klaim di 12 dari 60 dossier menunjuk halaman yang tidak memuat bukti yang dinamai klaim. `validate_submission.py` meloloskan semuanya karena yang diperiksa adalah keberadaan text layer, bukan apakah halaman itu mendukung klaimnya.\n\n**Tiga cacat, satu akar:** `evidence_page` diambil dari anchor *section*. Anchor mencatat di mana heading berada, bukan di mana buktinya berada.\n\n| item_code | Menunjuk | Bukti sebenarnya | Dampak |\n|---|---|---|---|\n| `EVID_FINGERPRINT` | section klaster | kolom `Server` di halaman bukti aktif | 4 dossier |\n| `LINK_ALT` | section klaster | tidak dirender sama sekali | 3 dossier |\n| `ADS_*` | heading | paragraf mengalir ke halaman berikutnya | 5 dossier |\n\n**Perbaikan**\n- tabel mirror dirender, jadi `LINK_ALT` punya halaman untuk dikutip;\n- `EVID_FINGERPRINT` jangkar ke halaman bukti aktif;\n- `evidence_page` diresolusi dengan mencari teks bukti di PDF hasil render (pypdf), render diulang sampai pemetaan stabil;\n- klaim yang buktinya tidak ada di halaman mana pun **dibuang** dari seleksi dan dari `claims.json`.\n\n**Angka terukur** — top-60 turun 933 → **891 poin**: tepat 42 poin yang tidak terbukti di halaman. Distribusi 8×20, 18×17, 18×14, 15×11, 1×8.\n\n**Verifikasi**\n- 52 tes lulus; `tests/test_evidence_pages.py` menguji drop-klaim dan memverifikasi ulang setiap `evidence_page` dengan pypdf tanpa berbagi kode dengan renderer;\n- audit independen 60 dossier (492 klaim, tanpa impor `arena303.dossier`): **0 gagal**, 0 halaman tanpa text layer, 0 `PAY_*`/`DEEP_*`;\n- `validate_submission.py`: semua PASS;\n- bundle `judol-20261206-1235`: 60 unit, 0 hash mismatch, 0 klaim di luar rentang halaman.\n\nIkut diperbaiki: nilai balik `build()` mendefinisikan kunci `claims` dua kali (path lalu dict), sehingga pemanggil yang meminta berkas klaim menerima dict.\n\n`docs/RANK-2026-12-06.md` ditulis ulang: angka yang mengikat adalah `queue.jsonl` (891), bukan output `rank` (933, batas atas karena probe hanya jalan saat render).",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7452541156",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/4#issuecomment-7452541156",
+        "issue_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/4",
+        "id": 7452541156,
+        "node_id": "IC_kwDOWGzejs8AAAABvDTA5A",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-06T05:48:18Z",
+        "updated_at": "2026-12-06T05:48:18Z",
+        "body": "🤖 auto-review VPS: merge-tree tests **passed**, secret scan OK, protected paths OK, 3 file. Merge squash.\n\n```\n........s...........................................                     [100%]\n=============================== warnings summary ===============================\n../../../home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n51 passed, 1 skipped, 1 warning in 1.33s\n```",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7452541156/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:48:18Z"
+  },
+  {
+    "id": "29287856957",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 53178938896,
+      "ref": "refs/heads/main",
+      "head": "b4ac74ff3c0db5b4347c9c0e9086297e9dffdd09",
+      "before": "2b5983ec8ff22ac23f19dcd915fd93f4ae618ad2"
+    },
+    "public": true,
+    "created_at": "2026-12-04T17:23:13Z"
+  },
+  {
+    "id": "22422745009",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 4,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/4",
+        "id": 5672172646,
+        "number": 4,
+        "head": {
+          "ref": "fix/evidence-pages",
+          "sha": "45b9e111d8f4a451c8928ab09cdaa2f9f95b391e",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "8632ee0b969ef3315e9dfa08c85ef05b43861d0a",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:36:08Z"
+  },
+  {
+    "id": "22421536893",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 3,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/3",
+        "id": 5671931269,
+        "number": 3,
+        "head": {
+          "ref": "docs/baseline-precheck",
+          "sha": "f0be1540d762e4c03f6a2dcc5f3efdae09d9c084",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "b642d887d4e9dde570832210d27a985482149c4a",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:08:09Z"
+  },
+  {
+    "id": "22421533161",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3",
+        "repository_url": "https://api.github.com/repos/Niumination/judol-hunter",
+        "labels_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3/labels{/name}",
+        "comments_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3/comments",
+        "events_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3/events",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/3",
+        "id": 6822564248,
+        "node_id": "PR_kwDOWGzejs8AAAABUhLNhQ",
+        "number": 3,
+        "title": "docs: baseline precheck for the submit gate",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-06T05:03:44Z",
+        "updated_at": "2026-12-06T05:08:12Z",
+        "closed_at": "2026-12-06T05:08:10Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/3",
+          "html_url": "https://github.com/Niumination/judol-hunter/pull/3",
+          "diff_url": "https://github.com/Niumination/judol-hunter/pull/3.diff",
+          "patch_url": "https://github.com/Niumination/judol-hunter/pull/3.patch",
+          "merged_at": "2026-12-06T05:08:09Z"
+        },
+        "body": "Satu-satunya artefak koordinasi yang masih hidup di luar git: hasil precheck baseline dari sisi Mac.\n\nIsinya:\n- integritas bundle `judol-20261206-0159` — 91/91 hash unit cocok, queue dan backup cocok, 0 halaman tanpa text layer, 0 masalah klaim struktural, 60 seed unik, 699 poin primary (angka bundle lama);\n- snapshot papan publik 02:50:58 WIB (1.346 tim, skor tertinggi tampil 31) sebagai konteks, bukan pengganti baseline;\n- temuan resolver: `/submit` tanpa sesi → 302 ke `/masuk`, semua `/api/*` anonim 404, jadi **baseline wajib dari sesi login**;\n- blok `TO_FILL_ON_DASHBOARD` — setiap field yang hanya bisa dipastikan setelah login, tanpa satu pun angka tebakan;\n- kondisi abort untuk operator (form batch, captcha, field pribadi, seed duplikat).\n\nTidak ada kredensial di berkas ini. Satu-satunya string hex panjang adalah SHA-256 bundle, yaitu sidik integritas.\n\nCatatan: angka `sum_primary_points: 699` berasal dari bundle lama yang dibangun di atas 3 klaster. Setelah PR #2, klaster menjadi 179 dan rank top-60 bernilai 933 poin; bundle harus dibangun ulang di VPS sebelum submit. Berkas ini tetap berguna karena bagian form/baseline tidak berubah oleh regenerasi data.",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7452036203",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/3#issuecomment-7452036203",
+        "issue_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/3",
+        "id": 7452036203,
+        "node_id": "IC_kwDOWGzejs8AAAABvC0Maw",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-06T05:08:05Z",
+        "updated_at": "2026-12-06T05:08:05Z",
+        "body": "🤖 auto-review VPS: merge-tree tests **passed**, secret scan OK, protected paths OK, 7 file. Merge squash.\n\n```\n................................................                         [100%]\n=============================== warnings summary ===============================\n../../../home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n48 passed, 1 warning in 1.37s\n```",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7452036203/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:08:05Z"
+  },
+  {
+    "id": "22421342220",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 3,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/3",
+        "id": 5671931269,
+        "number": 3,
+        "head": {
+          "ref": "docs/baseline-precheck",
+          "sha": "f0be1540d762e4c03f6a2dcc5f3efdae09d9c084",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "b642d887d4e9dde570832210d27a985482149c4a",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T05:03:44Z"
+  },
+  {
+    "id": "22421083444",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 2,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/2",
+        "id": 5671851854,
+        "number": 2,
+        "head": {
+          "ref": "feat/accuracy-payment",
+          "sha": "f87c04b4ca8ed78403f5fbae45fc03925b2e24e6",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "f005fed7c69f7f515f0775b520d4528029be9fa0",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T04:57:52Z"
+  },
+  {
+    "id": "22421080516",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2",
+        "repository_url": "https://api.github.com/repos/Niumination/judol-hunter",
+        "labels_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2/labels{/name}",
+        "comments_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2/comments",
+        "events_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2/events",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/2",
+        "id": 6822470996,
+        "node_id": "PR_kwDOWGzejs8AAAABUhGXTg",
+        "number": 2,
+        "title": "fix(accuracy): mirror signal class + honest payment/deep claim gates",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-06T04:54:46Z",
+        "updated_at": "2026-12-06T04:57:54Z",
+        "closed_at": "2026-12-06T04:57:52Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/2",
+          "html_url": "https://github.com/Niumination/judol-hunter/pull/2",
+          "diff_url": "https://github.com/Niumination/judol-hunter/pull/2.diff",
+          "patch_url": "https://github.com/Niumination/judol-hunter/pull/2.patch",
+          "merged_at": "2026-12-06T04:57:52Z"
+        },
+        "body": "## Kenapa\n\nTiga cacat yang membuat dossier 91 unit bernilai rendah dan sebagian klaimnya tidak bisa dipertahankan:\n\n1. **Kelas sinyal `mirror` tidak pernah dipakai.** `enriched.jsonl` menyimpan `mirrors` untuk hampir setiap host, tetapi `cluster.py` membuangnya. 59 dari 91 unit hanya punya 6 poin dengan satu kelas (`favicon`), sehingga `KLASTER_SIG2`/`KLASTER_3` mustahil diklaim.\n2. **`PAY_*` diklaim dari baris yang tidak memuat rekening.** Extractor lama menulis baris bank untuk setiap prosa yang menyebut \"BCA\", dan baris VA untuk setiap `var=<angka>`. Dossier lalu menunjuk halaman yang menampilkan logo bank, bukan nomor rekening.\n3. **`DEEP_ENV` diklaim dari soft-200.** `/.env` pada salah satu host membalas 66 KB HTML SPA (status 200), bukan berkas environment.\n\n## Yang berubah\n\n**`arena303/cluster.py`**\n- `mirror` masuk sebagai kelas kuat, dengan decode `%2F` + normalisasi host (`/account.x` dan `%2Faccount.x` jadi satu kunci).\n- Host platform/CDN dibuang sebelum jadi kunci (fonts, gtag, cloudfront, samsung, akamai, dll).\n- Kunci yang dipakai >4 host dianggap artefak platform, bukan sidik operator.\n- Hasil korpus: **3 klaster → 179**, **29 → 159 klaster dengan ≥2 kelas independen**, ukuran maksimum 108 (bukan 1.666 seperti versi tanpa cap).\n\n**`arena303/dossier.py`**\n- `_safe()`: escape teks turunan data sebelum parser mini-XML ReportLab. Judul halaman atau dump berisi `<` sebelumnya mematikan seluruh render (`unclosed tags`).\n- `_verified_payments()`: menerapkan ulang kontrak extractor saat ini ke baris lama. **9 klaster yang tampak \"punya rekening\" semuanya gugur** — prosa, blob JS, sprite ikon, rentang tahun, nomor 08/62. Sekarang: 0 klaster dengan bukti pembayaran tersisa, 0 klaim `PAY_*`.\n- `_deep_item_code()`: path bukan bukti. `DEEP_ENV` tidak pernah diklaim (imphnen.dev menolaknya); `DEEP_GIT` butuh `[core]`/`[remote`, `DEEP_LOG` butuh cap waktu, `DEEP_SOURCEMAP` butuh `mappings`/`sources`. **315 hit deep gugur**, tersisa `forr.pro/.git/config` dan `afrifarmersmarket.com/storage/logs/laravel.log`.\n\n**`tests/test_payment_gate.py`** — memaku setiap false positive yang benar-benar ada di korpus, plus satu baris deposit nyata yang harus tetap lolos (agar perbaikan tidak menukar klaim palsu dengan penolakan palsu).\n\n## Verifikasi\n\n- `.venv/bin/python -m pytest -q` → **48 passed**\n- `.venv/bin/python arena303/validate_submission.py` → **Semua PASS** pada 6 dossier hasil regenerasi\n- 4 unit 20 poin, 2 unit 17 poin; `found_at` <24 jam\n- Klaim yang tersisa: `EVID_ACTIVE`, `EVID_KEYWORD`, `EVID_FINGERPRINT`, `KLASTER_SIG1`, `KLASTER_SIG2`, `KLASTER_3`, `KLASTER_10`, `LINK_ALT`, `ADS_NETWORK`, `ADS_AUDIT` — semuanya punya bukti di halaman PDF yang dirujuk.\n\n## Catatan\n\n`arena303/data/` tidak masuk git, jadi dossier harus diregenerasi di mesin yang punya data. Tidak ada `DEEP_*` yang diklaim. Tidak ada perubahan pada jalur submit.",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7451891018",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/2#issuecomment-7451891018",
+        "issue_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/2",
+        "id": 7451891018,
+        "node_id": "IC_kwDOWGzejs8AAAABvCrVSg",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-06T04:57:48Z",
+        "updated_at": "2026-12-06T04:57:48Z",
+        "body": "🤖 auto-review VPS: merge-tree tests **passed**, secret scan OK, protected paths OK, 5 file. Merge squash.\n\n```\n................................................                         [100%]\n=============================== warnings summary ===============================\n../../../home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n48 passed, 1 warning in 1.74s\n```",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7451891018/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T04:57:48Z"
+  },
+  {
+    "id": "22420951115",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 2,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/2",
+        "id": 5671851854,
+        "number": 2,
+        "head": {
+          "ref": "feat/accuracy-payment",
+          "sha": "f87c04b4ca8ed78403f5fbae45fc03925b2e24e6",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "f005fed7c69f7f515f0775b520d4528029be9fa0",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-06T04:54:46Z"
+  },
+  {
+    "id": "29278307500",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53315531855,
+      "ref": "refs/heads/main",
+      "head": "e891fecc6cb55cf78221f7c0452ab7b57eaf6475",
+      "before": "8e4e3fc7ad56a0bf7adbf2731dd7de79fcaba115"
+    },
+    "public": true,
+    "created_at": "2026-12-05T19:07:22Z"
+  },
+  {
+    "id": "29277307409",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53168802817,
+      "ref": "refs/heads/main",
+      "head": "9246d55af9793f06807aaa0e71a1b13c328990c4",
+      "before": "279af286400bbbc041a799fdec09b85fa10077ec"
+    },
+    "public": true,
+    "created_at": "2026-12-04T16:04:18Z"
+  },
+  {
+    "id": "29277302326",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53168797870,
+      "ref": "refs/heads/main",
+      "head": "279af286400bbbc041a799fdec09b85fa10077ec",
+      "before": "9ad47093a8b45f901206466d74a74aa9fadfcf08"
+    },
+    "public": true,
+    "created_at": "2026-12-04T16:04:16Z"
+  },
+  {
+    "id": "29257648958",
+    "type": "DeleteEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "ref": "feat/accuracy-payment",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/feat/accuracy-payment",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-05T21:09:54Z"
+  },
+  {
+    "id": "29252191944",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53305330697,
+      "ref": "refs/heads/main",
+      "head": "114c65931382b602869b811c718baa81a5112be2",
+      "before": "539f9df803f01d6a90e76698811c13260d74b0af"
+    },
+    "public": true,
+    "created_at": "2026-12-05T17:12:29Z"
+  },
+  {
+    "id": "22398622115",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 1,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/1",
+        "id": 5666948387,
+        "number": 1,
+        "head": {
+          "ref": "feat/accuracy-payment",
+          "sha": "dd2a9322a66c0af8c916e702389386dc3472f31f",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "e891fecc6cb55cf78221f7c0452ab7b57eaf6475",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-05T21:09:52Z"
+  },
+  {
+    "id": "22398617291",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1",
+        "repository_url": "https://api.github.com/repos/Niumination/judol-hunter",
+        "labels_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1/labels{/name}",
+        "comments_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1/comments",
+        "events_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1/events",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/1",
+        "id": 6816550121,
+        "node_id": "PR_kwDOWGzejs8AAAABUcbFIw",
+        "number": 1,
+        "title": "arena303: accuracy layer — strict payment extraction + honest dossier claims",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-12-05T19:35:17Z",
+        "updated_at": "2026-12-05T21:09:54Z",
+        "closed_at": "2026-12-05T21:09:52Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": false,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/1",
+          "html_url": "https://github.com/Niumination/judol-hunter/pull/1",
+          "diff_url": "https://github.com/Niumination/judol-hunter/pull/1.diff",
+          "patch_url": "https://github.com/Niumination/judol-hunter/pull/1.patch",
+          "merged_at": "2026-12-05T21:09:52Z"
+        },
+        "body": "## What this ships\n\nA read-only accuracy layer for arena303. No DB writes, no corpus edits, GET-only fetches.\n\n### `arena303/accuracy.py`\n- `PoliteFetcher`: per-host throttle, bounded concurrency, capped body, never raises.\n- Per-line payment extraction (bank / e-wallet / QRIS NMID / VA gateway prefixes) that keeps the raw source line for quoting.\n- Noise guards derived from real false positives in the sweep:\n  - dates (`BTN 05-12-2026`), Indonesian mobile numbers (`62…`), CSS/SVG fragments (`--bank-bca: url(\"data:…\")`)\n  - long prose rows only bind with a holder (`a/n`, `atas nama`) or a deposit word\n  - VA rows (`VA BCA 8808…`) routed to the VA bucket, never counted as a bank account\n- Deposit discovery: `candidate_payment_urls` (explicit deposit links + offhost `login.*` ops hosts), documented fallback paths, SPA-shell rejection by visible-text fingerprint (`looks_like_shell`), parked-page rejection (`looks_empty`).\n\n### `arena303/money_scan.py`\nTargeted probe of `/deposit`, `/?content=cms&page=bank`, `/info/faq-banking`, `/bank`, `/promotion`. Writes one row per host (`hit` / holder-only / clean) so coverage stays auditable.\n\n### `arena303/dossier.py`, `arena303/cli.py`\n- Active-sites table quotes stored HTTP status, server and title from enrichment instead of hard-coded `200` / `-`.\n- `LINK_ALT` claimed only with >=2 mirrors; `ADS_AUDIT` only with >=2 tracker families; unproven claims are simply not claimed.\n- Shared payment backend, takedown path and roots printed on the cluster page.\n\n### `tests/test_accuracy.py`\nExtraction binds locally, no guess on prose, candidate URL filtering, JSONL round-trip.\n\n## Evidence from the run\n- 300 payment-tagged hosts probed: **0 public account numbers** — the pages expose the payment *method menu* (BCA, DANA, …), not the account table.\n- 3 draft dossiers regenerated at **17 / 20 / 20 points**; `validate_submission.py` all PASS.\n- 44 tests green.\n\n## Deliberately not claimed\n`PAY_BANK`, `PAY_EWALLET`, `PAY_QRIS`, `PAY_VA` stay out of the current dossiers because the digits are not visible in public HTML on these clusters. The dossier says so on the payments page rather than inventing a row.",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7445413193",
+        "html_url": "https://github.com/Niumination/judol-hunter/pull/1#issuecomment-7445413193",
+        "issue_url": "https://api.github.com/repos/Niumination/judol-hunter/issues/1",
+        "id": 7445413193,
+        "node_id": "IC_kwDOWGzejs8AAAABu8f9SQ",
+        "user": {
+          "login": "Niumination",
+          "id": 123625275,
+          "node_id": "U_kgDOB15fOw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/123625275?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Niumination",
+          "html_url": "https://github.com/Niumination",
+          "followers_url": "https://api.github.com/users/Niumination/followers",
+          "following_url": "https://api.github.com/users/Niumination/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Niumination/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Niumination/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Niumination/subscriptions",
+          "organizations_url": "https://api.github.com/users/Niumination/orgs",
+          "repos_url": "https://api.github.com/users/Niumination/repos",
+          "events_url": "https://api.github.com/users/Niumination/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Niumination/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-05T21:09:47Z",
+        "updated_at": "2026-12-05T21:09:47Z",
+        "body": "🤖 auto-review VPS: merge-tree tests **passed**, secret scan OK, protected paths OK, 5 file. Merge squash.\n\n```\n............................................                             [100%]\n=============================== warnings summary ===============================\n../../../home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /home/ubuntu/Niumination-VpsBaik/Judol-Hunter/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n44 passed, 1 warning in 1.15s\n```",
+        "reactions": {
+          "url": "https://api.github.com/repos/Niumination/judol-hunter/issues/comments/7445413193/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-05T21:09:47Z"
+  },
+  {
+    "id": "29249626265",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53203931772,
+      "ref": "refs/heads/main",
+      "head": "e6757f45feb8553178e6472188beef3fba1f9ab3",
+      "before": "9ead48e76543bca175fdb479be25586b496187ff"
+    },
+    "public": true,
+    "created_at": "2026-12-04T20:55:53Z"
+  },
+  {
+    "id": "29249046861",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "ref": "feat/accuracy-payment",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/feat/accuracy-payment",
+      "master_branch": "main",
+      "description": null,
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-05T19:31:57Z"
+  },
+  {
+    "id": "29247077987",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53299676504,
+      "ref": "refs/heads/main",
+      "head": "a3f7b403163f05706796b4cd75cd5c44fa42ba5a",
+      "before": "7842d303b1a1cc3e289328770e9218ab99042d63"
+    },
+    "public": true,
+    "created_at": "2026-12-05T16:10:05Z"
+  },
+  {
+    "id": "22393525297",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 1,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Niumination/judol-hunter/pulls/1",
+        "id": 5666948387,
+        "number": 1,
+        "head": {
+          "ref": "feat/accuracy-payment",
+          "sha": "dd2a9322a66c0af8c916e702389386dc3472f31f",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "e891fecc6cb55cf78221f7c0452ab7b57eaf6475",
+          "repo": {
+            "id": 1483529870,
+            "url": "https://api.github.com/repos/Niumination/judol-hunter",
+            "name": "judol-hunter"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-05T19:35:17Z"
+  },
+  {
+    "id": "29237402590",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53305938967,
+      "ref": "refs/heads/main",
+      "head": "0a6f9827361a5dd8a61fc4792c4758b32c3d3362",
+      "before": "114c65931382b602869b811c718baa81a5112be2"
+    },
+    "public": true,
+    "created_at": "2026-12-05T17:19:09Z"
+  },
+  {
+    "id": "29236497504",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53304566085,
+      "ref": "refs/heads/main",
+      "head": "475ccb1a0354ac13b50d17ed16a2a6baf337b0f8",
+      "before": "30affeee2761d4442d4381b2cdea4232bde902ed"
+    },
+    "public": true,
+    "created_at": "2026-12-05T17:04:07Z"
+  },
+  {
+    "id": "29229839818",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53184811131,
+      "ref": "refs/heads/main",
+      "head": "fef11bd5016e2fb1c0bdcee2f9aa4338947b6201",
+      "before": "7a91790d2a856f4b5a30bba69f096d5dcadf9956"
+    },
+    "public": true,
+    "created_at": "2026-12-04T18:11:06Z"
+  },
+  {
+    "id": "29213583328",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 53168807832,
+      "ref": "refs/heads/main",
+      "head": "7842d303b1a1cc3e289328770e9218ab99042d63",
+      "before": "9246d55af9793f06807aaa0e71a1b13c328990c4"
+    },
+    "public": true,
+    "created_at": "2026-12-04T16:04:20Z"
+  },
+  {
+    "id": "29160589116",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1483529870,
+      "name": "Niumination/judol-hunter",
+      "url": "https://api.github.com/repos/Niumination/judol-hunter"
+    },
+    "payload": {
+      "repository_id": 1483529870,
+      "push_id": 53207199595,
+      "ref": "refs/heads/main",
+      "head": "30affeee2761d4442d4381b2cdea4232bde902ed",
+      "before": "e6757f45feb8553178e6472188beef3fba1f9ab3"
+    },
+    "public": true,
+    "created_at": "2026-12-04T21:25:08Z"
+  },
+  {
+    "id": "29133624425",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 53179282422,
+      "ref": "refs/heads/main",
+      "head": "5e3b37328f3f7dbeee1227c1cf1517368c2052d2",
+      "before": "b58b8ff234018cc3710d8ca59b4612035fe407e0"
+    },
+    "public": true,
+    "created_at": "2026-12-04T17:26:01Z"
+  },
+  {
+    "id": "29133414633",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 53179068638,
+      "ref": "refs/heads/main",
+      "head": "b58b8ff234018cc3710d8ca59b4612035fe407e0",
+      "before": "b4ac74ff3c0db5b4347c9c0e9086297e9dffdd09"
+    },
+    "public": true,
+    "created_at": "2026-12-04T17:24:17Z"
+  },
+  {
+    "id": "22250554345",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1440705679,
+      "name": "deepseek-ai/dsh-superagent-prototype",
+      "url": "https://api.github.com/repos/deepseek-ai/dsh-superagent-prototype"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T09:49:42Z",
+    "org": {
+      "id": 148330874,
+      "login": "deepseek-ai",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/deepseek-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148330874?"
+    }
+  },
+  {
+    "id": "29034533633",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1439826960,
+      "name": "Niumination/mira-humanoid",
+      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
+    },
+    "payload": {
+      "repository_id": 1439826960,
+      "push_id": 52851011213,
+      "ref": "refs/heads/main",
+      "head": "8b2b3531e5adb35b2919b4d827c4ef8b3eb1fc29",
+      "before": "f793ee43ea922a378d2bbd185f72a1e7466d9b40"
+    },
+    "public": true,
+    "created_at": "2026-12-02T17:26:15Z"
+  },
+  {
+    "id": "29018685263",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1438829437,
+      "name": "Niumination/Niu-Humanoid",
+      "url": "https://api.github.com/repos/Niumination/Niu-Humanoid"
+    },
+    "payload": {
+      "repository_id": 1438829437,
+      "push_id": 52780020753,
+      "ref": "refs/heads/main",
+      "head": "f470e7587919becee0c4be7dc0aa5d59de71c070",
+      "before": "11c4bf0243be89cfadef7af21087520917007eef"
+    },
+    "public": true,
+    "created_at": "2026-12-02T08:25:01Z"
+  },
+  {
+    "id": "29011424464",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1439826960,
+      "name": "Niumination/mira-humanoid",
+      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
+    },
+    "payload": {
+      "repository_id": 1439826960,
+      "push_id": 52829231043,
+      "ref": "refs/heads/main",
+      "head": "f793ee43ea922a378d2bbd185f72a1e7466d9b40",
+      "before": "c95b3cca88a9e9bbb1cd9c89341ae7d4881de3fb"
+    },
+    "public": true,
+    "created_at": "2026-12-02T14:47:49Z"
+  },
+  {
+    "id": "28996383293",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1438829437,
+      "name": "Niumination/Niu-Humanoid",
+      "url": "https://api.github.com/repos/Niumination/Niu-Humanoid"
+    },
+    "payload": {
+      "repository_id": 1438829437,
+      "push_id": 52754112585,
+      "ref": "refs/heads/main",
+      "head": "d337e516138dc089e4fd8e83616684f4eb089617",
+      "before": "8490eea782a08f8a2478ef53e0be17de8745f159"
+    },
+    "public": true,
+    "created_at": "2026-12-02T04:05:16Z"
+  },
+  {
+    "id": "28994551364",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1454324008,
+      "name": "Niumination/apex-humanoid-rebuild",
+      "url": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild"
+    },
+    "payload": {
+      "repository_id": 1454324008,
+      "push_id": 52769850643,
+      "ref": "refs/heads/main",
+      "head": "6fdc6da95e709702871a96bb4cd099352f8e6f1f",
+      "before": "d38f8f87140da6c281e0737999d5e94340a4ac37"
+    },
+    "public": true,
+    "created_at": "2026-12-02T06:51:59Z"
+  },
+  {
+    "id": "28979017292",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1438829437,
+      "name": "Niumination/Niu-Humanoid",
+      "url": "https://api.github.com/repos/Niumination/Niu-Humanoid"
+    },
+    "payload": {
+      "repository_id": 1438829437,
+      "push_id": 52769841373,
+      "ref": "refs/heads/main",
+      "head": "11c4bf0243be89cfadef7af21087520917007eef",
+      "before": "d337e516138dc089e4fd8e83616684f4eb089617"
+    },
+    "public": true,
+    "created_at": "2026-12-02T06:51:53Z"
+  },
+  {
+    "id": "28966898082",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 52744398135,
+      "ref": "refs/heads/main",
+      "head": "2b5983ec8ff22ac23f19dcd915fd93f4ae618ad2",
+      "before": "b47bf72532362d4a7d350d01f6937236be61376e"
+    },
+    "public": true,
+    "created_at": "2026-12-02T02:20:11Z"
+  },
+  {
+    "id": "28945199974",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1454324008,
+      "name": "Niumination/apex-humanoid-rebuild",
+      "url": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild"
+    },
+    "payload": {
+      "repository_id": 1454324008,
+      "push_id": 52754121965,
+      "ref": "refs/heads/main",
+      "head": "d38f8f87140da6c281e0737999d5e94340a4ac37",
+      "before": "c05a83d0e17ac6480806b318cc5f0c9aaa7fcf3b"
+    },
+    "public": true,
+    "created_at": "2026-12-02T04:05:22Z"
+  },
+  {
+    "id": "28922893058",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1365628945,
+      "name": "Niumination/mata-aihackfest-2026",
+      "url": "https://api.github.com/repos/Niumination/mata-aihackfest-2026"
+    },
+    "payload": {
+      "repository_id": 1365628945,
+      "push_id": 52670336879,
+      "ref": "refs/heads/main",
+      "head": "eeb84d0ecde3704759eca962857b28734d666fc9",
+      "before": "79dc5cbf1cf1e0549ee0563d287ac7179b909463"
+    },
+    "public": true,
+    "created_at": "2026-12-01T15:50:52Z"
+  },
+  {
+    "id": "21961702617",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1121759870,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://api.github.com/repos/kalil0321/reverse-api-engineer"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-02T05:19:37Z"
+  },
+  {
+    "id": "28866060034",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1365628945,
+      "name": "Niumination/mata-aihackfest-2026",
+      "url": "https://api.github.com/repos/Niumination/mata-aihackfest-2026"
+    },
+    "payload": {
+      "repository_id": 1365628945,
+      "push_id": 52664240843,
+      "ref": "refs/heads/main",
+      "head": "79dc5cbf1cf1e0549ee0563d287ac7179b909463",
+      "before": "fee099edd1d9f25b16728311731c7faf9b77d459"
+    },
+    "public": true,
+    "created_at": "2026-12-01T15:07:47Z"
+  },
+  {
+    "id": "28846900211",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1365628945,
+      "name": "Niumination/mata-aihackfest-2026",
+      "url": "https://api.github.com/repos/Niumination/mata-aihackfest-2026"
+    },
+    "payload": {
+      "repository_id": 1365628945,
+      "push_id": 52655250423,
+      "ref": "refs/heads/main",
+      "head": "fee099edd1d9f25b16728311731c7faf9b77d459",
+      "before": "15af3ec9188f0bb17749761b1b3fe8265958fac3"
+    },
+    "public": true,
+    "created_at": "2026-12-01T14:04:17Z"
+  },
+  {
+    "id": "21878186267",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1429303647,
+      "name": "anomalyco/rune",
+      "url": "https://api.github.com/repos/anomalyco/rune"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-01T14:56:15Z",
+    "org": {
+      "id": 66570915,
+      "login": "anomalyco",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/anomalyco",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66570915?"
+    }
+  },
+  {
+    "id": "21877913362",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1445999531,
+      "name": "anomalyco/opencode-rune",
+      "url": "https://api.github.com/repos/anomalyco/opencode-rune"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-01T14:53:47Z",
+    "org": {
+      "id": 66570915,
+      "login": "anomalyco",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/anomalyco",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66570915?"
+    }
+  },
+  {
+    "id": "28821579036",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 52340889886,
+      "ref": "refs/heads/main",
+      "head": "09f0ae32ee68aea03f5fde2c97ec685c5302378d",
+      "before": "424d1aa60d506c52dfb753ae15313782731d4f6b"
+    },
+    "public": true,
+    "created_at": "2026-11-29T11:11:52Z"
+  },
+  {
+    "id": "28815214931",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1303073415,
+      "name": "Niumination/ecosystem-config",
+      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
+    },
+    "payload": {
+      "repository_id": 1303073415,
+      "push_id": 52334379319,
+      "ref": "refs/heads/main",
+      "head": "ef227f75815877c698fa3024eba99bde5e982eab",
+      "before": "9bd3ce3c35a14e98d8352f6de290664ce40d843f"
+    },
+    "public": true,
+    "created_at": "2026-11-29T09:45:41Z"
+  },
+  {
+    "id": "21814344776",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 38460192,
+      "name": "FormidableLabs/victory",
+      "url": "https://api.github.com/repos/FormidableLabs/victory"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-01T03:03:18Z",
+    "org": {
+      "id": 5078602,
+      "login": "FormidableLabs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/FormidableLabs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5078602?"
+    }
+  },
+  {
+    "id": "21814285304",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1222917575,
+      "name": "Nutlope/hallmark",
+      "url": "https://api.github.com/repos/Nutlope/hallmark"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-01T03:02:26Z"
+  },
+  {
+    "id": "28758986856",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 52256434017,
+      "ref": "refs/heads/main",
+      "head": "6ed412bb60955097e90fc56e6c57d4792134742d",
+      "before": "3c0ed557362b3ee9557f15d468a61ea7966a2a72"
+    },
+    "public": true,
+    "created_at": "2026-11-28T16:05:50Z"
+  },
+  {
+    "id": "28758719996",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 52256620171,
+      "ref": "refs/heads/main",
+      "head": "6d27516d0c9b263fda5f735b699a5d55231659e3",
+      "before": "2de1d8d3d8e20133d0046e7794d6422aced7503e"
+    },
+    "public": true,
+    "created_at": "2026-11-28T16:08:00Z"
+  },
+  {
+    "id": "28758547636",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 52256424664,
+      "ref": "refs/heads/main",
+      "head": "e3d47922f57f801ad9dfd2d60bcba6bbec53c617",
+      "before": "4132410351e340be7661d1f0c4b04c357175db90"
+    },
+    "public": true,
+    "created_at": "2026-11-28T16:05:43Z"
+  },
+  {
+    "id": "28756740831",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 52365985354,
+      "ref": "refs/heads/main",
+      "head": "1f681b1ef48bb171d88159e8a7bd251b95757188",
+      "before": "c4c2a8ce7714ac462139402fa6b3ab17a37e0e94"
+    },
+    "public": true,
+    "created_at": "2026-11-29T16:12:11Z"
+  },
+  {
+    "id": "28750973162",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 52365958156,
+      "ref": "refs/heads/main",
+      "head": "55e9f41494a64d64dd817fa2c026fe4056def111",
+      "before": "f38d39598a3c463f4c1f6e0a543d5fd71f66f531"
+    },
+    "public": true,
+    "created_at": "2026-11-29T16:11:53Z"
+  },
+  {
+    "id": "28737516514",
+    "type": "PushEvent",
+    "actor": {
+      "id": 123625275,
+      "login": "Niumination",
+      "display_login": "Niumination",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Niumination",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
+    },
+    "repo": {
+      "id": 1457013640,
+      "name": "Niumination/zbmaus-vela-eco",
+      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
+    },
+    "payload": {
+      "repository_id": 1457013640,
+      "push_id": 52256465312,
+      "ref": "refs/heads/main",
+      "head": "b9a6900fbe1761c74472c94722f1b2bd732b9079",
+      "before": "e0a45b8653aa44a7a2c9997b8e235035c36ad67d"
+    },
+    "public": true,
+    "created_at": "2026-11-28T16:06:12Z"
+  },
+  {
     "id": "28724097900",
     "type": "PushEvent",
     "actor": {
@@ -406,2188 +3493,5 @@
     },
     "public": true,
     "created_at": "2026-11-28T11:04:24Z"
-  },
-  {
-    "id": "21570694409",
-    "type": "WatchEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1471422729,
-      "name": "alesha-pro/llm.asm",
-      "url": "https://api.github.com/repos/alesha-pro/llm.asm"
-    },
-    "payload": {
-      "action": "started"
-    },
-    "public": true,
-    "created_at": "2026-11-28T11:00:51Z"
-  },
-  {
-    "id": "28511040978",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 52141349765,
-      "ref": "refs/heads/main",
-      "head": "4f9afe2fc32c03cd8be7b0b7ed01924bf4fb29f4",
-      "before": "7b2996cbbfa99440417b1b483d7bd2a90fececdf"
-    },
-    "public": true,
-    "created_at": "2026-11-27T16:14:24Z"
-  },
-  {
-    "id": "28484400329",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921768288,
-      "ref": "refs/heads/main",
-      "head": "f878b4a75f8eae0284f6e343219114d3f0fa85de",
-      "before": "2e01728612cbfa3446e19235ee416193abec37a6"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:36Z"
-  },
-  {
-    "id": "28484394417",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921761875,
-      "ref": "refs/heads/main",
-      "head": "2d529cf9c04496370afb2a54bc30b53727bc09bd",
-      "before": "819cd8dc39b892b19b022ca3a9b77e60ee86b5ea"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:31Z"
-  },
-  {
-    "id": "28484371012",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921736853,
-      "ref": "refs/heads/main",
-      "head": "709ab104e6cfba69961bdf7c8e7e9f9341fae7d3",
-      "before": "318207ce1a3ca413d12f3edf636c5c63b0dc43a6"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:13Z"
-  },
-  {
-    "id": "28465354610",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921765950,
-      "ref": "refs/heads/main",
-      "head": "2e01728612cbfa3446e19235ee416193abec37a6",
-      "before": "2165c7f2e13ecc72e03087f28a9bca474b7d0b5b"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:34Z"
-  },
-  {
-    "id": "28464687189",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921004029,
-      "ref": "refs/heads/main",
-      "head": "191e0a48752b1ab0ece1c178083c28fb1857fec9",
-      "before": "7bec09c283494825c2429467401515ab24c3049a"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:18:15Z"
-  },
-  {
-    "id": "28453829638",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51920976929,
-      "ref": "refs/heads/main",
-      "head": "7bec09c283494825c2429467401515ab24c3049a",
-      "before": "c1a00855254b873e3e8d7a27b25ef05b06ab19b2"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:17:55Z"
-  },
-  {
-    "id": "28442297761",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921763833,
-      "ref": "refs/heads/main",
-      "head": "2165c7f2e13ecc72e03087f28a9bca474b7d0b5b",
-      "before": "2d529cf9c04496370afb2a54bc30b53727bc09bd"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:33Z"
-  },
-  {
-    "id": "28442292356",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921759826,
-      "ref": "refs/heads/main",
-      "head": "819cd8dc39b892b19b022ca3a9b77e60ee86b5ea",
-      "before": "1c75dcda9b69d4c58ee63b4242ec37092dbc6a28"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:30Z"
-  },
-  {
-    "id": "28441441658",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51920952355,
-      "ref": "refs/heads/main",
-      "head": "1aa900b1c409582a086c4377b9e3b5f96d76700c",
-      "before": "8cf44fe2ca32994da784607d1884fee3da5d18eb"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:17:37Z"
-  },
-  {
-    "id": "28438180806",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51930446468,
-      "ref": "refs/heads/main",
-      "head": "865959b1293c31f7b5331fd2be124ecadf05236a",
-      "before": "cd79e1df57207dd97d23ca779e5f632fe15c394c"
-    },
-    "public": true,
-    "created_at": "2026-11-26T06:08:45Z"
-  },
-  {
-    "id": "28429347432",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921675147,
-      "ref": "refs/heads/main",
-      "head": "283933f42ca2a9339f33e9ce37180c4d52180267",
-      "before": "781de4ca4076f47b4343cc288b36a33d040932c8"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:26:27Z"
-  },
-  {
-    "id": "28426622123",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921678221,
-      "ref": "refs/heads/main",
-      "head": "318207ce1a3ca413d12f3edf636c5c63b0dc43a6",
-      "before": "283933f42ca2a9339f33e9ce37180c4d52180267"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:26:29Z"
-  },
-  {
-    "id": "28426118946",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51866734385,
-      "ref": "refs/heads/main",
-      "head": "054314a638e5a17ccff2bd7fe1080f28e7f21d77",
-      "before": "fdd978c2a51367ad818a18269a74f32cd6f90256"
-    },
-    "public": true,
-    "created_at": "2026-11-25T18:55:41Z"
-  },
-  {
-    "id": "28412784060",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51866690401,
-      "ref": "refs/heads/main",
-      "head": "fdd978c2a51367ad818a18269a74f32cd6f90256",
-      "before": "f410b963774f9b164f456400a4ab8f16d9d02e4d"
-    },
-    "public": true,
-    "created_at": "2026-11-25T18:55:19Z"
-  },
-  {
-    "id": "28403645783",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921739698,
-      "ref": "refs/heads/main",
-      "head": "1c75dcda9b69d4c58ee63b4242ec37092dbc6a28",
-      "before": "709ab104e6cfba69961bdf7c8e7e9f9341fae7d3"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:15Z"
-  },
-  {
-    "id": "28395792625",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 52024539902,
-      "ref": "refs/heads/main",
-      "head": "118bd580df920ef1a4fd4a4024e07582db39de42",
-      "before": "57110c600a3f2275a6189d35103aeb5628cce01c"
-    },
-    "public": true,
-    "created_at": "2026-11-26T19:57:29Z"
-  },
-  {
-    "id": "28395755813",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 52024494943,
-      "ref": "refs/heads/main",
-      "head": "57110c600a3f2275a6189d35103aeb5628cce01c",
-      "before": "054314a638e5a17ccff2bd7fe1080f28e7f21d77"
-    },
-    "public": true,
-    "created_at": "2026-11-26T19:57:01Z"
-  },
-  {
-    "id": "28390986770",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "repository_id": 1467784620,
-      "push_id": 51871707650,
-      "ref": "refs/heads/main",
-      "head": "753f868e7449c42aab5a4f0937a42a26011bba5d",
-      "before": "105dc0f5fe6366848b9871d0761708d4c43f7989"
-    },
-    "public": true,
-    "created_at": "2026-11-25T19:38:03Z"
-  },
-  {
-    "id": "28387567570",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51868714791,
-      "ref": "refs/heads/main",
-      "head": "d33820732d04a2b67b3cf12a094a1ab94e79b637",
-      "before": "90d1723926ba523e0a86a3940f6157febc14a55b"
-    },
-    "public": true,
-    "created_at": "2026-11-25T19:12:19Z"
-  },
-  {
-    "id": "28372955471",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51999507500,
-      "ref": "refs/heads/main",
-      "head": "0604f6254941c61f14f3671e58b8758e704ae7be",
-      "before": "865959b1293c31f7b5331fd2be124ecadf05236a"
-    },
-    "public": true,
-    "created_at": "2026-11-26T16:06:58Z"
-  },
-  {
-    "id": "28357476168",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1454324008,
-      "name": "Niumination/apex-humanoid-rebuild",
-      "url": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild"
-    },
-    "payload": {
-      "repository_id": 1454324008,
-      "push_id": 51842727973,
-      "ref": "refs/heads/main",
-      "head": "e56dcc36f2a3b8879d16f461854639d79f30d5c5",
-      "before": "2bf9dd64a5daa48f236006599fd425f8323342d5"
-    },
-    "public": true,
-    "created_at": "2026-11-25T15:33:20Z"
-  },
-  {
-    "id": "28348860084",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51868905521,
-      "ref": "refs/heads/main",
-      "head": "8cf44fe2ca32994da784607d1884fee3da5d18eb",
-      "before": "d33820732d04a2b67b3cf12a094a1ab94e79b637"
-    },
-    "public": true,
-    "created_at": "2026-11-25T19:13:56Z"
-  },
-  {
-    "id": "28331325779",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51714371204,
-      "ref": "refs/heads/main",
-      "head": "95e2183274921c238c4d2955c76596ca3a1a8aa1",
-      "before": "84553318488de863a408d8b22ded14bb0e659ca3"
-    },
-    "public": true,
-    "created_at": "2026-11-24T19:33:29Z"
-  },
-  {
-    "id": "28326736045",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51709383407,
-      "ref": "refs/heads/main",
-      "head": "84553318488de863a408d8b22ded14bb0e659ca3",
-      "before": "3c8a3f58ef6c90522ab0d13494338ae8f9172363"
-    },
-    "public": true,
-    "created_at": "2026-11-24T18:52:02Z"
-  },
-  {
-    "id": "28303156296",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1439826960,
-      "name": "Niumination/mira-humanoid",
-      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
-    },
-    "payload": {
-      "repository_id": 1439826960,
-      "push_id": 51766590734,
-      "ref": "refs/heads/main",
-      "head": "2237e19fccf865e4801743b2761e8c42121a8ce0",
-      "before": "b815dc46fef6f13b7a2ecc52bd549f43a3e1a267"
-    },
-    "public": true,
-    "created_at": "2026-11-25T04:22:37Z"
-  },
-  {
-    "id": "28298937180",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51785451618,
-      "ref": "refs/heads/main",
-      "head": "b2dccb479c60d1b2c3164146367cfb107e623d35",
-      "before": "948ce310e14d6b87de79a444110b6f5b232a24a3"
-    },
-    "public": true,
-    "created_at": "2026-11-25T07:44:49Z"
-  },
-  {
-    "id": "28297484021",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921799075,
-      "ref": "refs/heads/main",
-      "head": "cd79e1df57207dd97d23ca779e5f632fe15c394c",
-      "before": "f878b4a75f8eae0284f6e343219114d3f0fa85de"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:27:59Z"
-  },
-  {
-    "id": "28296707638",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51920974581,
-      "ref": "refs/heads/main",
-      "head": "c1a00855254b873e3e8d7a27b25ef05b06ab19b2",
-      "before": "1aa900b1c409582a086c4377b9e3b5f96d76700c"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:17:54Z"
-  },
-  {
-    "id": "28295555599",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51782183758,
-      "ref": "refs/heads/main",
-      "head": "948ce310e14d6b87de79a444110b6f5b232a24a3",
-      "before": "a3ed7cfa7d9ab6b55a5409b078e25736acf942be"
-    },
-    "public": true,
-    "created_at": "2026-11-25T07:12:58Z"
-  },
-  {
-    "id": "28293233021",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51921006842,
-      "ref": "refs/heads/main",
-      "head": "781de4ca4076f47b4343cc288b36a33d040932c8",
-      "before": "191e0a48752b1ab0ece1c178083c28fb1857fec9"
-    },
-    "public": true,
-    "created_at": "2026-11-26T04:18:17Z"
-  },
-  {
-    "id": "28256016729",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51778820421,
-      "ref": "refs/heads/main",
-      "head": "a3ed7cfa7d9ab6b55a5409b078e25736acf942be",
-      "before": "95e2183274921c238c4d2955c76596ca3a1a8aa1"
-    },
-    "public": true,
-    "created_at": "2026-11-25T06:39:01Z"
-  },
-  {
-    "id": "28253088396",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1438829437,
-      "name": "Niumination/Niu-Humanoid",
-      "url": "https://api.github.com/repos/Niumination/Niu-Humanoid"
-    },
-    "payload": {
-      "repository_id": 1438829437,
-      "push_id": 51702876775,
-      "ref": "refs/heads/main",
-      "head": "f1e2475dbc105712ff923493115a1d9b8ba80b7b",
-      "before": "45e0a8ebf2446bd2faf837acc3f8a7c28efb772e"
-    },
-    "public": true,
-    "created_at": "2026-11-24T17:58:39Z"
-  },
-  {
-    "id": "28247230159",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1454324008,
-      "name": "Niumination/apex-humanoid-rebuild",
-      "url": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild"
-    },
-    "payload": {
-      "repository_id": 1454324008,
-      "push_id": 51703232775,
-      "ref": "refs/heads/main",
-      "head": "2bf9dd64a5daa48f236006599fd425f8323342d5",
-      "before": "b034969e30238940b25f5ed6f4c9a4feeb49c9d9"
-    },
-    "public": true,
-    "created_at": "2026-11-24T18:01:26Z"
-  },
-  {
-    "id": "28242955099",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51692608172,
-      "ref": "refs/heads/main",
-      "head": "282dab43269508ec5300864c11a092ca364e2879",
-      "before": "43cf4871226f582e43b67a6233f26e853dbef2f7"
-    },
-    "public": true,
-    "created_at": "2026-11-24T16:38:33Z"
-  },
-  {
-    "id": "28240399928",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1438829437,
-      "name": "Niumination/Niu-Humanoid",
-      "url": "https://api.github.com/repos/Niumination/Niu-Humanoid"
-    },
-    "payload": {
-      "repository_id": 1438829437,
-      "push_id": 51703370583,
-      "ref": "refs/heads/main",
-      "head": "4acdb01a6137ce13a045c427c018c5957cdd647f",
-      "before": "f1e2475dbc105712ff923493115a1d9b8ba80b7b"
-    },
-    "public": true,
-    "created_at": "2026-11-24T18:02:31Z"
-  },
-  {
-    "id": "28233703561",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51616982139,
-      "ref": "refs/heads/main",
-      "head": "519eae857fd11f886857a503ae3ef930102fbe3f",
-      "before": "9b5480ac3b5709b6daaa50a21aba1222e074379a"
-    },
-    "public": true,
-    "created_at": "2026-11-24T06:02:37Z"
-  },
-  {
-    "id": "28231977813",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51695091880,
-      "ref": "refs/heads/main",
-      "head": "9168ede9315ea42974b06b38e94383c6d9f9ca87",
-      "before": "282dab43269508ec5300864c11a092ca364e2879"
-    },
-    "public": true,
-    "created_at": "2026-11-24T16:57:18Z"
-  },
-  {
-    "id": "28230294219",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51693584536,
-      "ref": "refs/heads/main",
-      "head": "6673b6a6b2b2a25a5fe63e93e0c04960ed18f244",
-      "before": "0e825a3b48bd5ac5f1ca9233b36001324181c0cf"
-    },
-    "public": true,
-    "created_at": "2026-11-24T16:45:55Z"
-  },
-  {
-    "id": "28229937393",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51690740164,
-      "ref": "refs/heads/main",
-      "head": "43cf4871226f582e43b67a6233f26e853dbef2f7",
-      "before": "9e7b323874217e6f0e5703839a897122c5d89278"
-    },
-    "public": true,
-    "created_at": "2026-11-24T16:24:34Z"
-  },
-  {
-    "id": "28228901506",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51692399664,
-      "ref": "refs/heads/main",
-      "head": "0e825a3b48bd5ac5f1ca9233b36001324181c0cf",
-      "before": "027137a7127b56e906961ec4295dc729a52e361a"
-    },
-    "public": true,
-    "created_at": "2026-11-24T16:36:58Z"
-  },
-  {
-    "id": "21261314733",
-    "type": "WatchEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1172963839,
-      "name": "openai/plugins",
-      "url": "https://api.github.com/repos/openai/plugins"
-    },
-    "payload": {
-      "action": "started"
-    },
-    "public": true,
-    "created_at": "2026-11-25T12:55:13Z",
-    "org": {
-      "id": 14957082,
-      "login": "openai",
-      "gravatar_id": "",
-      "url": "https://api.github.com/orgs/openai",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14957082?"
-    }
-  },
-  {
-    "id": "28227382844",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51610365182,
-      "ref": "refs/heads/main",
-      "head": "2cae2c28a3691b0463419e9f1741356db6801292",
-      "before": "0ee7c13aa8cffd42066c2544dfd75c6564139e5c"
-    },
-    "public": true,
-    "created_at": "2026-11-24T04:46:36Z"
-  },
-  {
-    "id": "28215839387",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51703883711,
-      "ref": "refs/heads/main",
-      "head": "3c8a3f58ef6c90522ab0d13494338ae8f9172363",
-      "before": "cdcdef1ab2e83a3010d6f8c86b64321c74b48447"
-    },
-    "public": true,
-    "created_at": "2026-11-24T18:06:38Z"
-  },
-  {
-    "id": "28214398789",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1439826960,
-      "name": "Niumination/mira-humanoid",
-      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
-    },
-    "payload": {
-      "repository_id": 1439826960,
-      "push_id": 51702563639,
-      "ref": "refs/heads/main",
-      "head": "261784f5f3091d2a9333eb9d0634daf09f0ec3ed",
-      "before": "a74edbfe1cbb01a62b14b01d98fd9e0b361d18ca"
-    },
-    "public": true,
-    "created_at": "2026-11-24T17:56:04Z"
-  },
-  {
-    "id": "28210404240",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51698745258,
-      "ref": "refs/heads/main",
-      "head": "aea03802c585a7fde7787134d8a0adcee890c1b6",
-      "before": "9168ede9315ea42974b06b38e94383c6d9f9ca87"
-    },
-    "public": true,
-    "created_at": "2026-11-24T17:25:10Z"
-  },
-  {
-    "id": "28208132055",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51699147045,
-      "ref": "refs/heads/main",
-      "head": "cdcdef1ab2e83a3010d6f8c86b64321c74b48447",
-      "before": "d339ad550d8bdd8e3783f1d38e9c3af40cd28f0d"
-    },
-    "public": true,
-    "created_at": "2026-11-24T17:28:23Z"
-  },
-  {
-    "id": "28180876443",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51630079219,
-      "ref": "refs/heads/main",
-      "head": "2fe986c53c6fad62609a6094722815f42063bb19",
-      "before": "62e73a2d73c8f6f116191a71ca303bdc735894d2"
-    },
-    "public": true,
-    "created_at": "2026-11-24T08:14:58Z"
-  },
-  {
-    "id": "28175873936",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51624258174,
-      "ref": "refs/heads/main",
-      "head": "b1dcbf55e61cfa1d45921fee8997233bf9563707",
-      "before": "b7f56b95fa42baca06ea25f57b3d6127d4434d53"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:18:29Z"
-  },
-  {
-    "id": "28168483581",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51627985071,
-      "ref": "refs/heads/main",
-      "head": "2874dfe63f8e31dedfa92653e251db20171ed6c8",
-      "before": "10bb1b961f130ff1335d940b2d825fc73be51086"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:55:29Z"
-  },
-  {
-    "id": "28158614946",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51619149041,
-      "ref": "refs/heads/main",
-      "head": "b7f56b95fa42baca06ea25f57b3d6127d4434d53",
-      "before": "87a25d2dea5070fee8e49f2299dd019c6665cbb3"
-    },
-    "public": true,
-    "created_at": "2026-11-24T06:25:45Z"
-  },
-  {
-    "id": "28152899713",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "repository_id": 1467784620,
-      "push_id": 51612622900,
-      "ref": "refs/heads/main",
-      "head": "c40a2f1cc3611a707d9ae7958eb9d7e518d081e2",
-      "before": "a17f8b2e1da4fcf0dce2fc4e99c41f490c3d47dd"
-    },
-    "public": true,
-    "created_at": "2026-11-24T05:13:07Z"
-  },
-  {
-    "id": "28149456345",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51609704984,
-      "ref": "refs/heads/main",
-      "head": "0ee7c13aa8cffd42066c2544dfd75c6564139e5c",
-      "before": "9f37d287b2b781d773cf2d117cc2025b0a6140a0"
-    },
-    "public": true,
-    "created_at": "2026-11-24T04:38:44Z"
-  },
-  {
-    "id": "28141432658",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51627590681,
-      "ref": "refs/heads/main",
-      "head": "027137a7127b56e906961ec4295dc729a52e361a",
-      "before": "a2ea42069d601ba2d36967b81092cbd5c8e68949"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:51:39Z"
-  },
-  {
-    "id": "28140863246",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51631793304,
-      "ref": "refs/heads/main",
-      "head": "694828d4d13970f736e89c18746299373d08e49a",
-      "before": "2fe986c53c6fad62609a6094722815f42063bb19"
-    },
-    "public": true,
-    "created_at": "2026-11-24T08:30:43Z"
-  },
-  {
-    "id": "28139534675",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51625551561,
-      "ref": "refs/heads/main",
-      "head": "1310ea56d3cb3cc6336288df46fe13aec864ca7b",
-      "before": "b1dcbf55e61cfa1d45921fee8997233bf9563707"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:31:29Z"
-  },
-  {
-    "id": "28136885446",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51628023429,
-      "ref": "refs/heads/main",
-      "head": "90d1723926ba523e0a86a3940f6157febc14a55b",
-      "before": "2874dfe63f8e31dedfa92653e251db20171ed6c8"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:55:52Z"
-  },
-  {
-    "id": "28136647995",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51627803355,
-      "ref": "refs/heads/main",
-      "head": "590a8747a33978c819936126068463ce77081352",
-      "before": "dd8ce831fc277e1cffcea220b95e63fe98d49ac7"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:53:43Z"
-  },
-  {
-    "id": "28130016140",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51627401644,
-      "ref": "refs/heads/main",
-      "head": "62e73a2d73c8f6f116191a71ca303bdc735894d2",
-      "before": "0801c734d1fd906fc0117c3dede6227baf08007e"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:49:50Z"
-  },
-  {
-    "id": "28128989437",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51626345158,
-      "ref": "refs/heads/main",
-      "head": "0801c734d1fd906fc0117c3dede6227baf08007e",
-      "before": "1310ea56d3cb3cc6336288df46fe13aec864ca7b"
-    },
-    "public": true,
-    "created_at": "2026-11-24T07:39:27Z"
-  },
-  {
-    "id": "28126933591",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51612652951,
-      "ref": "refs/heads/main",
-      "head": "9b5480ac3b5709b6daaa50a21aba1222e074379a",
-      "before": "bf00c338eb0ea556420fc168add7d2b17dd2c173"
-    },
-    "public": true,
-    "created_at": "2026-11-24T05:13:28Z"
-  },
-  {
-    "id": "28126315005",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51612038448,
-      "ref": "refs/heads/main",
-      "head": "bf00c338eb0ea556420fc168add7d2b17dd2c173",
-      "before": "1a663dc39a378ba7166171504e74428c5b1257ae"
-    },
-    "public": true,
-    "created_at": "2026-11-24T05:06:20Z"
-  },
-  {
-    "id": "21118253796",
-    "type": "WatchEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1214783544,
-      "name": "oritera/Cairn",
-      "url": "https://api.github.com/repos/oritera/Cairn"
-    },
-    "payload": {
-      "action": "started"
-    },
-    "public": true,
-    "created_at": "2026-11-24T10:24:16Z",
-    "org": {
-      "id": 277208930,
-      "login": "oritera",
-      "gravatar_id": "",
-      "url": "https://api.github.com/orgs/oritera",
-      "avatar_url": "https://avatars.githubusercontent.com/u/277208930?"
-    }
-  },
-  {
-    "id": "28118403557",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51611184945,
-      "ref": "refs/heads/main",
-      "head": "1a663dc39a378ba7166171504e74428c5b1257ae",
-      "before": "2cae2c28a3691b0463419e9f1741356db6801292"
-    },
-    "public": true,
-    "created_at": "2026-11-24T04:56:35Z"
-  },
-  {
-    "id": "28114488461",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "repository_id": 1467784620,
-      "push_id": 51490339301,
-      "ref": "refs/heads/main",
-      "head": "0e4f8b69ced26f7b495764dec85047cc023a4289",
-      "before": "6759498136104920fa3cc89631066fd68fc38014"
-    },
-    "public": true,
-    "created_at": "2026-11-23T10:43:07Z"
-  },
-  {
-    "id": "28109723089",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51609133547,
-      "ref": "refs/heads/main",
-      "head": "9f37d287b2b781d773cf2d117cc2025b0a6140a0",
-      "before": "034f92c6e21098490a3d87d1662669ca8f29783c"
-    },
-    "public": true,
-    "created_at": "2026-11-24T04:31:53Z"
-  },
-  {
-    "id": "21092414124",
-    "type": "WatchEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 887040532,
-      "name": "HackUnderway/SearchPhone",
-      "url": "https://api.github.com/repos/HackUnderway/SearchPhone"
-    },
-    "payload": {
-      "action": "started"
-    },
-    "public": true,
-    "created_at": "2026-11-24T04:51:31Z"
-  },
-  {
-    "id": "28091125087",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51407586409,
-      "ref": "refs/heads/main",
-      "head": "7d6617a6f4e4f6a96d0cf9e53fdbca3231cdf606",
-      "before": "30a69939b27a57fd2ea1a63df556c6c84b61b4ad"
-    },
-    "public": true,
-    "created_at": "2026-11-22T18:52:46Z"
-  },
-  {
-    "id": "28081541921",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51397347004,
-      "ref": "refs/heads/main",
-      "head": "90c883e06b6f96cb4d3b83e3be860547278c8487",
-      "before": "a396d8bc9dd9a8cd9523cf931b52a0cedac1cdee"
-    },
-    "public": true,
-    "created_at": "2026-11-22T16:52:50Z"
-  },
-  {
-    "id": "28079351005",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51394419187,
-      "ref": "refs/heads/main",
-      "head": "86a4f5ee9463b3f3c464ccbaac117e88ecc02563",
-      "before": "04b4f12b0cc7216392e73f3239aab443b7b58826"
-    },
-    "public": true,
-    "created_at": "2026-11-22T16:18:38Z"
-  },
-  {
-    "id": "28068589179",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1439826960,
-      "name": "Niumination/mira-humanoid",
-      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
-    },
-    "payload": {
-      "repository_id": 1439826960,
-      "push_id": 51269871737,
-      "ref": "refs/heads/main",
-      "head": "7a50024afcef371ecf6346db867254700357ea43",
-      "before": "cb895519eb3b5b6dfbf4ec98ccd3b32f6aa7c477"
-    },
-    "public": true,
-    "created_at": "2026-11-21T12:42:06Z"
-  },
-  {
-    "id": "28066785482",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1460921837,
-      "name": "Niumination/proofforge-3d",
-      "url": "https://api.github.com/repos/Niumination/proofforge-3d"
-    },
-    "payload": {
-      "repository_id": 1460921837,
-      "push_id": 51268232845,
-      "ref": "refs/heads/main",
-      "head": "579b75e80d737bb44461a9007b475fc92b2a24e6",
-      "before": "c72e03ff0f77bc08d8ecf9a048b57e6eacd9adc5"
-    },
-    "public": true,
-    "created_at": "2026-11-21T12:20:39Z"
-  },
-  {
-    "id": "28054156953",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1454324008,
-      "name": "Niumination/apex-humanoid-rebuild",
-      "url": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild"
-    },
-    "payload": {
-      "repository_id": 1454324008,
-      "push_id": 51287613825,
-      "ref": "refs/heads/main",
-      "head": "c38ea0d209518cae96b65fa6f0e4142944e2c022",
-      "before": "c136b57b9863e75ce8149f97850e200f13645efb"
-    },
-    "public": true,
-    "created_at": "2026-11-21T16:19:33Z"
-  },
-  {
-    "id": "28052250213",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1439826960,
-      "name": "Niumination/mira-humanoid",
-      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
-    },
-    "payload": {
-      "repository_id": 1439826960,
-      "push_id": 51285818838,
-      "ref": "refs/heads/main",
-      "head": "4d29913489f8d91754af4c72f1be93c3d36b09c2",
-      "before": "98dbe75b2c3070fa6763a5aac8af8fd3c2ff1c43"
-    },
-    "public": true,
-    "created_at": "2026-11-21T15:58:39Z"
-  },
-  {
-    "id": "28043469479",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1303073415,
-      "name": "Niumination/ecosystem-config",
-      "url": "https://api.github.com/repos/Niumination/ecosystem-config"
-    },
-    "payload": {
-      "repository_id": 1303073415,
-      "push_id": 51243943397,
-      "ref": "refs/heads/main",
-      "head": "e194fd7e2d66b2c0445d0350f7eb42c616a8d8f7",
-      "before": "f5b04d496298e3d02abaf6183b3362e7e7a8387d"
-    },
-    "public": true,
-    "created_at": "2026-11-21T06:37:30Z"
-  },
-  {
-    "id": "28037070055",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "repository_id": 1467784620,
-      "push_id": 51488763611,
-      "ref": "refs/heads/main",
-      "head": "3f0fc39b17d5183905c1fce9f8f1099add08f43b",
-      "before": "ffc59d34f63cacf5b1313437cf2846a2d9a46ce4"
-    },
-    "public": true,
-    "created_at": "2026-11-23T10:29:20Z"
-  },
-  {
-    "id": "28036166719",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "repository_id": 1467784620,
-      "push_id": 51489689723,
-      "ref": "refs/heads/main",
-      "head": "6759498136104920fa3cc89631066fd68fc38014",
-      "before": "3f0fc39b17d5183905c1fce9f8f1099add08f43b"
-    },
-    "public": true,
-    "created_at": "2026-11-23T10:37:24Z"
-  },
-  {
-    "id": "28035599469",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1439826960,
-      "name": "Niumination/mira-humanoid",
-      "url": "https://api.github.com/repos/Niumination/mira-humanoid"
-    },
-    "payload": {
-      "repository_id": 1439826960,
-      "push_id": 51268638204,
-      "ref": "refs/heads/main",
-      "head": "cb895519eb3b5b6dfbf4ec98ccd3b32f6aa7c477",
-      "before": "377485c8b2eac6125515a9b09bebbf1146f049d7"
-    },
-    "public": true,
-    "created_at": "2026-11-21T12:26:01Z"
-  },
-  {
-    "id": "28030413860",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51405006854,
-      "ref": "refs/heads/main",
-      "head": "da20fe579bd3ec9114cd16f06d718e0a7697c0ea",
-      "before": "c2b3cfaf389fdb61fa2b57d36858c448b513f152"
-    },
-    "public": true,
-    "created_at": "2026-11-22T18:22:16Z"
-  },
-  {
-    "id": "28022299937",
-    "type": "CreateEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "ref": "main",
-      "ref_type": "branch",
-      "full_ref": "refs/heads/main",
-      "master_branch": "main",
-      "description": "VFX Content Creation Project - Gratis (100% Free) - Blender + Open Source Assets",
-      "pusher_type": "user"
-    },
-    "public": true,
-    "created_at": "2026-11-22T17:01:38Z"
-  },
-  {
-    "id": "28018610802",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1466655324,
-      "name": "Niumination/watch-fit-ai",
-      "url": "https://api.github.com/repos/Niumination/watch-fit-ai"
-    },
-    "payload": {
-      "repository_id": 1466655324,
-      "push_id": 51394840543,
-      "ref": "refs/heads/main",
-      "head": "2cd1d54dcf25e4d0f3f58e17ad767225d1448d02",
-      "before": "86a4f5ee9463b3f3c464ccbaac117e88ecc02563"
-    },
-    "public": true,
-    "created_at": "2026-11-22T16:23:32Z"
-  },
-  {
-    "id": "28012459728",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1457013640,
-      "name": "Niumination/zbmaus-vela-eco",
-      "url": "https://api.github.com/repos/Niumination/zbmaus-vela-eco"
-    },
-    "payload": {
-      "repository_id": 1457013640,
-      "push_id": 51243648612,
-      "ref": "refs/heads/main",
-      "head": "078f2da05f775b16064e87c077e95113fbf49542",
-      "before": "004af1fc49d97773ab8934c3ab0732883a81577e"
-    },
-    "public": true,
-    "created_at": "2026-11-21T06:33:01Z"
-  },
-  {
-    "id": "28003637677",
-    "type": "PushEvent",
-    "actor": {
-      "id": 123625275,
-      "login": "Niumination",
-      "display_login": "Niumination",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Niumination",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123625275?"
-    },
-    "repo": {
-      "id": 1467784620,
-      "name": "Niumination/vfx-gratis",
-      "url": "https://api.github.com/repos/Niumination/vfx-gratis"
-    },
-    "payload": {
-      "repository_id": 1467784620,
-      "push_id": 51450226533,
-      "ref": "refs/heads/main",
-      "head": "ffc59d34f63cacf5b1313437cf2846a2d9a46ce4",
-      "before": "65993ecc35a4786e5449ecd2aab948341a54ba8c"
-    },
-    "public": true,
-    "created_at": "2026-11-23T03:43:37Z"
   }
 ]

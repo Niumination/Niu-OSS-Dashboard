@@ -1,0 +1,23 @@
+{
+ "generatedAt": "2026-12-07T12:26:59.094Z",
+ "repo": {
+  "name": "judol-hunter",
+  "fullName": "Niumination/judol-hunter",
+  "description": null,
+  "descriptionEn": null,
+  "url": "https://github.com/Niumination/judol-hunter",
+  "homepage": null,
+  "language": "Python",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "watchers": 0,
+  "openIssues": 0,
+  "fork": false,
+  "archived": false,
+  "license": null,
+  "sizeKb": 6948,
+  "createdAt": "2026-12-04T13:19:14Z",
+  "pushedAt": "2026-12-06T10:10:59Z"
+ }
+}
