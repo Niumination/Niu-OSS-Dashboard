@@ -181,6 +181,12 @@ const id: Dict = {
   'studies.fact.repo': 'repo',
   'studies.fact.lang': 'bahasa',
   'studies.fact.license': 'lisensi',
+  'studies.search.label': 'Cari studi kasus',
+  'studies.search.placeholder': 'Cari judul, teknologi, atau repo…',
+  'studies.filter.all': 'Semua',
+  'studies.results': '{n} studi',
+  'studies.empty': 'Tidak ada studi yang cocok. Coba kata kunci atau filter lain.',
+  'studies.clear': 'Bersihkan filter',
 
   // ── 404 / error ─────────────────────────────────────────────────
   'nf.micro': '404 // tidak ditemukan',
@@ -718,6 +724,12 @@ const en: Dict = {
   'studies.fact.repo': 'repo',
   'studies.fact.lang': 'language',
   'studies.fact.license': 'license',
+  'studies.search.label': 'Search case studies',
+  'studies.search.placeholder': 'Search title, technology, or repo…',
+  'studies.filter.all': 'All',
+  'studies.results': '{n} studies',
+  'studies.empty': 'No studies match. Try a different keyword or filter.',
+  'studies.clear': 'Clear filters',
 
   'nf.micro': '404 // not found',
   'nf.title': 'Not here.',

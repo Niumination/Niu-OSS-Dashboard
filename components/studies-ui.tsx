@@ -7,6 +7,7 @@
  */
 
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -14,8 +15,10 @@ import {
   CheckCircle2,
   ExternalLink,
   Play,
+  Search,
   Target,
   Wrench,
+  X,
 } from 'lucide-react';
 import { GithubMark } from './GithubMark';
 import type { CaseStudy } from '@/lib/case-study';
@@ -69,11 +72,71 @@ export function StudiesTeaser({ studies }: { studies: CaseStudy[] }) {
 /* ── Grid index /studies ────────────────────────────────────────── */
 export function StudiesGrid({ studies }: { studies: CaseStudy[] }) {
   const { locale } = useLocale();
+  const [query, setQuery] = useState('');
+  const [kind, setKind] = useState('all');
+  const items = studies.map((base, i) => ({ c: localizedStudy(base, locale), i }));
+  const kinds = [...new Set(items.map(({ c }) => c.kind))];
+  const filtered = items.filter(({ c }) => {
+    if (kind !== 'all' && c.kind !== kind) return false;
+    const q = query.trim().toLowerCase();
+    if (!q) return true;
+    return [c.title, c.tagline, c.repo, c.slug, c.kind, ...c.stack]
+      .join(' ')
+      .toLowerCase()
+      .includes(q);
+  });
   return (
-    <div className="mt-10 grid gap-4 lg:grid-cols-3">
-      {studies.map((base, i) => {
-        const c = localizedStudy(base, locale);
-        return (
+    <div className="mt-10">
+      <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+        <div className="relative w-full max-w-md">
+          <label htmlFor="studies-search" className="sr-only">
+            <T k="studies.search.label" />
+          </label>
+          <Search className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-cream/35" />
+          <input
+            id="studies-search"
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={translate(locale, 'studies.search.placeholder')}
+            className="h-11 w-full rounded-full border border-white/10 bg-white/[0.03] pl-11 pr-11 text-[13.5px] text-cream placeholder:text-cream/30 focus:border-ember/50 focus:outline-none"
+          />
+          {query && (
+            <button
+              type="button"
+              onClick={() => setQuery('')}
+              aria-label={translate(locale, 'studies.clear')}
+              className="absolute right-2 top-1/2 grid size-8 -translate-y-1/2 place-items-center rounded-full text-cream/50 hover:bg-white/[0.06] hover:text-cream"
+            >
+              <X className="size-4" />
+            </button>
+          )}
+        </div>
+        <div className="flex flex-wrap gap-2" role="group" aria-label={translate(locale, 'studies.filter.all')}>
+          {['all', ...kinds].map((k) => (
+            <button
+              key={k}
+              type="button"
+              aria-pressed={kind === k}
+              onClick={() => setKind(k)}
+              className={
+                kind === k
+                  ? 'flex h-11 items-center rounded-full border border-ember/50 bg-ember/15 px-4 font-mono text-[10px] uppercase tracking-wider text-cream'
+                  : 'flex h-11 items-center rounded-full border border-white/10 bg-white/[0.03] px-4 font-mono text-[10px] uppercase tracking-wider text-cream/60 transition-colors hover:border-ember/35 hover:text-cream'
+              }
+            >
+              {k === 'all' ? <T k="studies.filter.all" /> : k}
+            </button>
+          ))}
+        </div>
+      </div>
+      <p aria-live="polite" className="micro mt-4 text-cream/40">
+        <T k="studies.results" vars={{ n: filtered.length }} />
+      </p>
+      {filtered.length ? (
+        <div className="mt-6 grid gap-4 lg:grid-cols-3">
+          {filtered.map(({ c, i }) => {
+            return (
           <Link
             key={c.slug}
             href={`/studies/${c.slug}`}
@@ -122,8 +185,26 @@ export function StudiesGrid({ studies }: { studies: CaseStudy[] }) {
               <ArrowRight className="size-4 shrink-0 text-cream/40 transition-all group-hover:translate-x-0.5 group-hover:text-ember" />
             </div>
           </Link>
-        );
-      })}
+            );
+          })}
+        </div>
+      ) : (
+        <div className="mt-6 rounded-3xl border border-dashed border-white/[0.12] bg-white/[0.02] px-6 py-12 text-center">
+          <p className="text-[14px] leading-relaxed text-cream/60">
+            <T k="studies.empty" />
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery('');
+              setKind('all');
+            }}
+            className="mt-5 inline-flex h-11 items-center rounded-full border border-ember/40 px-5 font-mono text-[10px] uppercase tracking-wider text-ember transition-colors hover:bg-ember/10"
+          >
+            <T k="studies.clear" />
+          </button>
+        </div>
+      )}
     </div>
   );
 }
@@ -142,9 +223,30 @@ export function StudyView({
 }) {
   const { locale } = useLocale();
   const c = localizedStudy(base, locale);
+  const [progress, setProgress] = useState(0);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      setProgress(max > 0 ? Math.min(100, Math.max(0, (el.scrollTop / max) * 100)) : 0);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   return (
     <>
+      {/* Progress baca */}
+      <div
+        aria-hidden="true"
+        className="fixed inset-x-0 top-0 z-50 h-[3px]"
+        style={{
+          width: `${progress}%`,
+          background: `linear-gradient(90deg, ${c.accent}, #00e5ff)`,
+        }}
+      />
       {/* Hero */}
       <header className="relative mt-6 overflow-hidden rounded-4xl border border-white/10 bg-ink-2 p-7 md:p-10">
         <div
@@ -191,12 +293,29 @@ export function StudyView({
         </div>
       </header>
 
+      {/* Navigasi isi */}
+      <nav className="mt-4 flex flex-wrap gap-2" aria-label={translate(locale, 'studies.title')}>
+        {[
+          { id: 'masalah', k: 'studies.sec1.title' },
+          { id: 'pendekatan', k: 'studies.sec2.title' },
+          { id: 'hasil', k: 'studies.sec3.title' },
+        ].map(({ id, k }) => (
+          <a
+            key={id}
+            href={`#${id}`}
+            className="flex h-11 items-center rounded-full border border-white/10 bg-white/[0.03] px-4 font-mono text-[10px] uppercase tracking-wider text-cream/70 transition-colors hover:border-ember/45 hover:text-cream"
+          >
+            <T k={k} />
+          </a>
+        ))}
+      </nav>
+
       {/* Metrik */}
       <div className="mt-4 grid grid-cols-3 gap-3">
         {c.metrics.map((m) => (
           <div key={m.label} className="rounded-3xl border border-white/[0.08] bg-white/[0.03] p-4">
-            <div className="truncate font-display text-[22px] text-cream">{m.value}</div>
-            <div className="mt-1 truncate font-mono text-[8.5px] uppercase tracking-wider text-cream/40">
+            <div className="break-words font-display text-[17px] leading-tight text-cream md:text-[22px]">{m.value}</div>
+            <div className="mt-1 break-words font-mono text-[8.5px] uppercase leading-relaxed tracking-wider text-cream/40">
               {m.label}
             </div>
           </div>
@@ -204,12 +323,12 @@ export function StudyView({
       </div>
 
       {/* Masalah */}
-      <Section icon={Target} micro={<T k="studies.sec1.micro" />} title={<T k="studies.sec1.title" />}>
+      <Section id="masalah" icon={Target} micro={<T k="studies.sec1.micro" />} title={<T k="studies.sec1.title" />}>
         <p className="text-[14.5px] leading-relaxed text-cream/70">{c.problem}</p>
       </Section>
 
       {/* Pendekatan */}
-      <Section icon={Wrench} micro={<T k="studies.sec2.micro" />} title={<T k="studies.sec2.title" />}>
+      <Section id="pendekatan" icon={Wrench} micro={<T k="studies.sec2.micro" />} title={<T k="studies.sec2.title" />}>
         <ol className="space-y-4">
           {c.approach.map((a, i) => (
             <li key={a.title} className="flex gap-4">
@@ -229,7 +348,7 @@ export function StudyView({
       </Section>
 
       {/* Hasil */}
-      <Section icon={CheckCircle2} micro={<T k="studies.sec3.micro" />} title={<T k="studies.sec3.title" />}>
+      <Section id="hasil" icon={CheckCircle2} micro={<T k="studies.sec3.micro" />} title={<T k="studies.sec3.title" />}>
         <p className="text-[14.5px] leading-relaxed text-cream/70">{c.outcome}</p>
         {repo && (
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 rounded-2xl border border-white/[0.07] bg-white/[0.02] px-4 py-3 font-mono text-[10px] text-cream/40">
@@ -297,18 +416,20 @@ export function StudyView({
 }
 
 function Section({
+  id,
   icon: Icon,
   micro,
   title,
   children,
 }: {
+  id?: string;
   icon: React.ComponentType<{ className?: string }>;
   micro: React.ReactNode;
   title: React.ReactNode;
   children: React.ReactNode;
 }) {
   return (
-    <section className="mt-10">
+    <section id={id} className="mt-10 scroll-mt-24">
       <div className="micro flex items-center gap-2 text-cream/45">
         <Icon className="size-3.5 text-ember" />
         {micro}
