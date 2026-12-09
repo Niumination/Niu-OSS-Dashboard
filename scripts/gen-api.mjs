@@ -17,7 +17,7 @@
  * Server mode (npm start): app/api/v1/[...resource]/route.ts menyajikan
  * file yang sama — jadi kontrak identik di kedua mode deployment.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 /**
@@ -34,6 +34,22 @@ const generatedAt = new Date().toISOString();
 
 const readJson = (p) => JSON.parse(readFileSync(join(root, 'data', p), 'utf8'));
 
+// Studi kasus: sumber penulis = content/studies/<slug>.mdx (frontmatter JSON).
+// Pola baca yang sama dipakai lib/case-studies.ts.
+const readStudies = () => {
+  const dir = join(root, 'content', 'studies');
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.mdx'))
+    .sort()
+    .map((f) => {
+      const raw = readFileSync(join(dir, f), 'utf8');
+      const start = raw.indexOf('---\n');
+      const end = raw.indexOf('\n---\n', start + 4);
+      if (start !== 0 || end < 0) throw new Error(`frontmatter rusak: ${f}`);
+      return JSON.parse(raw.slice(start + 4, end));
+    });
+};
+
 // Overlay terjemahan EN untuk deskripsi berbahasa Indonesia.
 const descEn = readJson('repo-descriptions.en.json');
 
@@ -41,7 +57,7 @@ const rawRepos = readJson('repos.json');
 const events = readJson('events.json');
 const user = readJson('user.json');
 const uptime = readJson('uptime.json');
-const studies = readJson('studies.json');
+const studies = readStudies();
 
 /* ── repositori: raw GitHub API -> bentuk publik ringkas ────────── */
 const repo = (r) => ({

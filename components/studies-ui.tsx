@@ -18,8 +18,8 @@ import {
   Wrench,
 } from 'lucide-react';
 import { GithubMark } from './GithubMark';
-import type { CaseStudy } from '@/lib/case-studies';
-import { localizedStudy } from '@/lib/case-studies';
+import type { CaseStudy } from '@/lib/case-study';
+import { localizedStudy } from '@/lib/case-study';
 import { useLocale } from './LocaleProvider';
 
 export interface StudyFacts {

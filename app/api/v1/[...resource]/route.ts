@@ -17,7 +17,7 @@ import summary from '@/public/api/v1/summary.json';
 import uptime from '@/public/api/v1/uptime.json';
 import reposDoc from '@/public/api/v1/repos.json';
 import studiesDoc from '@/public/api/v1/studies.json';
-import studiesFull from '@/data/studies.json';
+import { CASE_STUDIES } from '@/lib/case-studies';
 
 export const dynamic = 'force-dynamic';
 
@@ -40,7 +40,7 @@ interface StudyEntry {
 const repos = (reposDoc as { repos: RepoEntry[] }).repos ?? [];
 const repoGeneratedAt = (reposDoc as { generatedAt?: string }).generatedAt;
 const studyGeneratedAt = (studiesDoc as { generatedAt?: string }).generatedAt;
-const studies = (studiesFull as StudyEntry[]) ?? [];
+const studies = CASE_STUDIES as unknown as StudyEntry[];
 
 const json = (data: unknown, status = 200) =>
   new Response(JSON.stringify(data, null, 1) + '\n', { status, headers: JSON_HEADERS });
