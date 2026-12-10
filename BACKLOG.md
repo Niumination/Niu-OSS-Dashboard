@@ -11,7 +11,7 @@
 - [x] **🔐 Upgrade `next@15.3.3`** — ~~naik ke patch Next 15~~ **SELESAI lebih jauh: `next@16.3.5` + React 19.2 + TS 7 + Vitest 5** (19 Sep 2026; CVE-2025-66478 tertutup, audit 0 temuan; lihat CHANGELOG "Stack 2026") — @niu-oss-dashboard
 - [x] **Fase 4 — Patch arena.ai v5 (`c60387f`)** — BreadcrumbList JSON-LD, avatar `next/image`, `docs/AUDIT-2026.5.md`, `CHANGELOG.md` [Stack 2026.5] (21 Sep 2026) — @niu-oss-dashboard
 - [x] **Fase 7 (parsial) — Patch arena.ai v7 (`1ad946c`)** — CSP fase 1 report-only + `/api/csp-report`, `SoftwareSourceCode` JSON-LD di `/repo/[slug]`, audit bundel (initial `/` 915 KB, three.js lazy ✓, framer+cmdk 248 KB kandidat T3), `docs/PANDUAN-OPS.md` (21 Sep 2026) — @niu-oss-dashboard
-- [ ] **Fase 5 — Studi kasus MDX + kalender kontribusi live** — migrasi `data/studies.json` → MDX, aktifkan `GITHUB_TOKEN` untuk GraphQL `contributionsCalendar`, lengkapi overlay deskripsi repo EN — @niu-oss-dashboard
+- [x] **Fase 5 — Studi kasus MDX + kalender kontribusi live** — ✅ SELESAI 10 Des 2026 via orkestrasi OpenCode→Hermes: migrasi `data/studies.json` → MDX (`3909433`), heatmap GraphQL `contributionsCalendar` + overlay deskripsi EN lengkap (`9d7c9f3`); detail di `CHANGELOG.md` [Orkestrasi OpenCode–Hermes] — @niu-oss-dashboard
 - [ ] **Fase 6 — Distribusi** — widget embed `/embed/repo/[slug]`, badge SVG ala shields, `/share` vCard + QR — @niu-oss-dashboard
 - [ ] **Fase 7 — Kualitas** — E2E Playwright alur kritis, Lighthouse per-PR, Sentry penuh, budget bundel di CI — @niu-oss-dashboard
 - [ ] **Fase 8 — Monetisasi lanjutan** — produk digital + portal klien ringan (setelah ada trafik) — @niu-oss-dashboard
@@ -23,4 +23,4 @@
 
 ---
 
-*Terakhir diperbarui: 6 Okt 2026 — Fase 4 done, Fase 5-8 pending*
+*Terakhir diperbarui: 10 Des 2026 — Fase 4–5 done (orkestrasi OpenCode–Hermes, lihat CHANGELOG [Orkestrasi OpenCode–Hermes]), Fase 6–8 pending*

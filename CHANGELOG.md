@@ -5,6 +5,44 @@ per fase pengerjaan, lengkap dengan commit yang bisa dilacak.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.);
 proyek ini tidak memakai versioning semver ketat (satu repo, satu situs).
 
+## [Orkestrasi OpenCode–Hermes] — Fase 5a/5b, perbaikan summary, upgrade keamanan, UI/UX — 2026-12-10
+
+> Seluruh rangkaian perubahan di bawah ini dikerjakan lewat **orkestrasi dari
+> OpenCode**: OpenCode berperan sebagai Router/pemimpin (membuat task,
+> membagi pekerjaan, me-review diff, mengulang verifikasi secara independen,
+> lalu menerapkan dan mengirim), Hermes mengeksekusi sebagai worker kanban
+> (profile `default`, model Muse via 9router) di worktree terisolasi, dan
+> Telegram topic 13902 menerima notifikasi dispatch/selesai lewat
+> subscription `notify+wake`. Catatan orkestrasi lengkap ada di repo
+> ekosistem: `docs/reports/ORKESTRASI-OPENCODE-HERMES-2026-12-10.md`.
+
+- **Fase 5a — migrasi studi ke MDX** (`3909433`): 7 studi kasus pindah dari
+  `data/studies.json` ke `content/studies/*.mdx` (frontmatter deep-equal
+  dengan JSON lama); loader `lib/case-studies.ts` dan `scripts/gen-api.mjs`
+  membaca MDX; API publik diregenerasi.
+- **UI/UX — pencarian & navigasi baca** (`745f4af`): grid `/studies` kini
+  punya pencarian + filter kategori (chip `aria-pressed`, hitungan
+  `aria-live`, empty state), detail studi punya progress bar baca dan nav
+  anchor Masalah/Pendekatan/Hasil, metrik responsif, dukungan
+  `prefers-reduced-motion`, serta `.stitch/DESIGN.md` hasil ekstraksi token
+  desain (skill `stitch/extract-design-md` + `taste-design` dari bank skill
+  ekosistem).
+- **Perbaikan summary** (`c4d904c`): window waktu `computeSummary` kini
+  berbatas bawah nol — timestamp masa depan tidak lagi ikut terhitung di
+  event 30 hari, commit 28 hari, dan aktivitas 90 hari; test determinisme
+  dijangkarkan ke waktu fixture.
+- **Upgrade keamanan Next.js** (`ee464b2`): 16.4.3 → **16.5.1** (same-major,
+  tanpa codemod) + `experimental.agentUpgrade: 'security'`; build pertama
+  langsung lolos tanpa security gate.
+- **Fase 5b — kalender kontribusi + overlay EN** (`9d7c9f3`): heatmap
+  GraphQL 12 bulan di `/system` via transform murni `toCalendarWeeks`
+  (fallback events tetap tanpa heatmap + catatan), overlay deskripsi EN
+  dilengkapi di mode dense `RepoGrid` dan pencarian `CommandMenu`; test
+  baru `tests/insights.test.ts`.
+- **Verification akhir**: suite penuh 70/70, typecheck bersih, build
+  produksi hijau; situs live di https://niumination.web.id terkonfirmasi
+  memuat UI baru dan heatmap (366 sel berlabel tanggal).
+
 ## [Fitur 2026.18] — Chat CS: NIU-Bot (FAQ + AI BYOK) + eskalasi manusia — 2026-10-06
 
 > Branch `feat/trtc-cs-chat`. Backend Tencent RTC Chat (paket gratis 1.000
