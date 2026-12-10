@@ -280,6 +280,8 @@ const id: Dict = {
   'ip.busy': 'hari tersibuk:',
   'ip.top': 'repo paling aktif',
   'ip.cell': '{label}: {n} kontribusi',
+  'ip.less': 'Sedikit',
+  'ip.more': 'Banyak',
   'ip.note': 'Insight dihitung dari Events API publik (±90 hari terakhir). Pasang GITHUB_TOKEN untuk kalender kontribusi penuh 12 bulan via GraphQL.',
   'donut.aria': 'Distribusi kategori repositori',
 
@@ -820,6 +822,8 @@ const en: Dict = {
   'ip.busy': 'busiest day:',
   'ip.top': 'most active repos',
   'ip.cell': '{label}: {n} contributions',
+  'ip.less': 'Less',
+  'ip.more': 'More',
   'ip.note': 'Insights are computed from the public Events API (last ±90 days). Set GITHUB_TOKEN for the full 12-month GraphQL contribution calendar.',
   'donut.aria': 'Repository category distribution',
 

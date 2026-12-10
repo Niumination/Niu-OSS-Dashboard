@@ -9,6 +9,7 @@ import RepoCard from './RepoCard';
 import { CATEGORIES, categorize, countByCategory } from '@/lib/categories';
 import type { RepoLite } from '@/lib/types';
 import { cx, formatDate } from '@/lib/utils';
+import { localizedDescription } from '@/lib/repo-i18n';
 import { useLocale } from './LocaleProvider';
 
 type SortKey = 'pushed' | 'stars' | 'name';
@@ -28,7 +29,7 @@ interface Props {
  * (berbasis language/topik/nama), filter fork, dan pengurutan.
  */
 export default function RepoGrid({ repos, offline = false, offlineDate }: Props) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const [q, setQ] = useState('');
   const [cat, setCat] = useState('all');
   const [sort, setSort] = useState<SortKey>('pushed');
@@ -316,9 +317,9 @@ export default function RepoGrid({ repos, offline = false, offlineDate }: Props)
                       </span>
                     )}
                   </span>
-                  {r.description && (
+                  {localizedDescription(r, locale) && (
                     <span className="mt-0.5 line-clamp-1 block text-[12px] text-cream/50">
-                      {r.description}
+                      {localizedDescription(r, locale)}
                     </span>
                   )}
                 </span>

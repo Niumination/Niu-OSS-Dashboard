@@ -14,12 +14,20 @@ import { useLocale } from './LocaleProvider';
 
 
 export default function InsightsPanel({ data }: { data: Contributions }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const DOW = [t('dow.0'), t('dow.1'), t('dow.2'), t('dow.3'), t('dow.4'), t('dow.5'), t('dow.6')];
   const maxMonth = Math.max(1, ...data.months.map((m) => m.count));
   const maxDow = Math.max(1, ...data.byDayOfWeek);
   const maxRepo = Math.max(1, ...data.topRepos.map((r) => r.count));
   const bestDow = data.byDayOfWeek.indexOf(maxDow);
+  const maxDay = Math.max(1, ...data.weeks.flat().map((d) => d.count));
+  const dateFmt = new Intl.DateTimeFormat(locale === 'id' ? 'id-ID' : 'en-US', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+  const heatBg = (count: number) =>
+    count === 0 ? 'rgba(255,255,255,0.06)' : `rgba(240,127,69,${0.25 + (0.75 * count) / maxDay})`;
 
   return (
     <div className="grid gap-4 lg:grid-cols-12">
@@ -58,6 +66,46 @@ export default function InsightsPanel({ data }: { data: Contributions }) {
           ))}
         </div>
       </section>
+
+      {data.weeks.length > 0 && (
+        <section className="rounded-3xl border border-white/[0.08] bg-white/[0.02] p-5 lg:col-span-12">
+          <div className="overflow-x-auto">
+            <div className="flex gap-1">
+              {data.weeks.map((week, wi) => (
+                <div key={wi} className="flex flex-col gap-1">
+                  {week.map((day) => {
+                    const label = t('ip.cell', {
+                      label: dateFmt.format(new Date(day.date)),
+                      n: day.count,
+                    });
+                    return (
+                      <span
+                        key={day.date}
+                        title={label}
+                        aria-label={label}
+                        className="size-3 rounded-[3px]"
+                        style={{ background: heatBg(day.count) }}
+                      />
+                    );
+                  })}
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="mt-3 flex items-center justify-end gap-1.5 font-mono text-[9px] text-cream/35">
+            <span>{t('ip.less')}</span>
+            {[0, 1, 2, 3, 4].map((i) => (
+              <span
+                key={i}
+                aria-hidden
+                className="size-3 rounded-[3px]"
+                style={{ background: heatBg((maxDay / 4) * i) }}
+              />
+            ))}
+            <span>{t('ip.more')}</span>
+          </div>
+        </section>
+      )}
 
       <div className="grid gap-4 lg:col-span-5">
         {/* Hari paling produktif */}

@@ -10,6 +10,11 @@ import type { Snapshot } from './types';
  * panel menampilkan catatan jujur soal cakupan datanya.
  */
 
+export interface CalendarDay {
+  date: string;
+  count: number;
+}
+
 export interface Contributions {
   total: number;
   /** 12 bulan terakhir (label singkat id-ID + jumlah). */
@@ -20,6 +25,28 @@ export interface Contributions {
   topRepos: Array<{ repo: string; count: number }>;
   /** 'graphql' = penuh 12 bulan; 'events' = fallback ±90 hari. */
   source: 'graphql' | 'events';
+  /** Minggu x hari untuk heatmap; kosong saat fallback events. */
+  weeks: CalendarDay[][];
+}
+
+type RawWeek = { contributionDays?: Array<{ date: string; contributionCount: number }> };
+
+/**
+ * Transform murni: contributionCalendar.weeks -> CalendarDay[][].
+ * Saring hari di masa depan terhadap now, pertahankan struktur minggu
+ * (minggu yang seluruh harinya di masa depan ikut hilang).
+ */
+export function toCalendarWeeks(weeks: RawWeek[] | undefined, nowMs: number): CalendarDay[][] {
+  const out: CalendarDay[][] = [];
+  for (const w of weeks ?? []) {
+    const days: CalendarDay[] = [];
+    for (const d of w.contributionDays ?? []) {
+      if (new Date(d.date).getTime() > nowMs) continue;
+      days.push({ date: d.date, count: d.contributionCount });
+    }
+    if (days.length > 0) out.push(days);
+  }
+  return out;
 }
 
 const QUERY = `query($owner: String!, $from: DateTime!, $to: DateTime!) {
@@ -86,6 +113,7 @@ function fromEvents(snap: Snapshot): Contributions {
     byDayOfWeek: byDow,
     topRepos: topReposFromEvents(snap),
     source: 'events',
+    weeks: [],
   };
 }
 
@@ -155,6 +183,7 @@ export async function getContributions(snap: Snapshot): Promise<Contributions> {
       byDayOfWeek: byDow,
       topRepos: topReposFromEvents(snap),
       source: 'graphql',
+      weeks: toCalendarWeeks(cal.weeks, nowMs),
     };
   } catch {
     return fromEvents(snap);

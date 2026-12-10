@@ -25,6 +25,7 @@ import {
 import { GithubMark } from './GithubMark';
 import { SITE } from '@/lib/site.config';
 import { categorize, CATEGORY_MAP } from '@/lib/categories';
+import { descriptionEn } from '@/lib/repo-i18n';
 import type { Snapshot } from '@/lib/types';
 import type { PaymentTab } from './ui-context';
 import { useLocale } from './LocaleProvider';
@@ -205,7 +206,7 @@ export default function CommandMenu({ open, onOpenChange, snapshot, onPayment }:
                     return (
                       <Command.Item
                         key={r.name}
-                        value={`${r.name} ${r.description ?? ''} ${(r.topics ?? []).join(' ')}`}
+                        value={`${r.name} ${r.description ?? ''} ${descriptionEn(r) ?? ''} ${(r.topics ?? []).join(' ')}`}
                         onSelect={() => {
                           close();
                           router.push(`/repo/${r.name}`);
