@@ -84,8 +84,11 @@ describe('computeSummary(snap, now) — determinisme', () => {
 
   it('now berbeda jauh mengubah window 30 hari (bukti parameter dipakai)', () => {
     const snap = snapshotFixture();
-    const a = computeSummary(snap, Date.UTC(2026, 8, 20));
-    const b = computeSummary(snap, Date.UTC(2020, 0, 1));
+    const base = Date.now();
+    const a = computeSummary(snap, base);
+    const b = computeSummary(snap, base - 100 * HARI);
+    expect(a.eventsLast30d).toBe(3); // event -1, -3, -10 hari; yang -40 hari di luar window
+    expect(b.eventsLast30d).toBe(0); // semua event fixture berada setelah 'now' b
     expect(a.eventsLast30d).not.toBe(b.eventsLast30d);
   });
 });

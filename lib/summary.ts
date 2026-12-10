@@ -46,7 +46,7 @@ export function computeSummary(snap: Snapshot, now: number = Date.now()): Summar
     if (!r.fork) originals += 1;
     if (r.homepage) live += 1;
     const age = (now - new Date(r.pushedAt).getTime()) / DAY;
-    if (age <= 90) active90 += 1;
+    if (age >= 0 && age <= 90) active90 += 1;
     if (r.language) langMap.set(r.language, (langMap.get(r.language) ?? 0) + 1);
     const cat = categorize(r);
     catCounts[cat] = (catCounts[cat] ?? 0) + 1;
@@ -65,7 +65,10 @@ export function computeSummary(snap: Snapshot, now: number = Date.now()): Summar
 
   const pushEvents = snap.events.filter((e) => e.type === 'PushEvent');
   const commitsLast4Weeks = pushEvents
-    .filter((e) => now - +new Date(e.createdAt) <= 28 * DAY)
+    .filter((e) => {
+      const age = now - +new Date(e.createdAt);
+      return age >= 0 && age <= 28 * DAY;
+    })
     .reduce((acc, e) => acc + 1, 0);
 
   return {
@@ -80,7 +83,10 @@ export function computeSummary(snap: Snapshot, now: number = Date.now()): Summar
     categoryCounts: catCounts,
     deployments,
     commitsLast4Weeks,
-    eventsLast30d: snap.events.filter((e) => now - +new Date(e.createdAt) <= 30 * DAY).length,
+    eventsLast30d: snap.events.filter((e) => {
+      const age = now - +new Date(e.createdAt);
+      return age >= 0 && age <= 30 * DAY;
+    }).length,
     mostUsedLanguage: languageCounts[0]?.lang ?? null,
   };
 }
