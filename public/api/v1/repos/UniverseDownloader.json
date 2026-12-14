@@ -1,0 +1,23 @@
+{
+ "generatedAt": "2026-12-14T18:15:51.488Z",
+ "repo": {
+  "name": "UniverseDownloader",
+  "fullName": "Niumination/UniverseDownloader",
+  "description": null,
+  "descriptionEn": null,
+  "url": "https://github.com/Niumination/UniverseDownloader",
+  "homepage": null,
+  "language": "Python",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "watchers": 0,
+  "openIssues": 0,
+  "fork": false,
+  "archived": false,
+  "license": null,
+  "sizeKb": 220,
+  "createdAt": "2026-12-10T07:17:09Z",
+  "pushedAt": "2026-12-13T06:34:35Z"
+ }
+}

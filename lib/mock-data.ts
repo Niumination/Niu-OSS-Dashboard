@@ -1,4 +1,4 @@
-// AUTO-GENERATED oleh scripts/gen-mock.mjs pada 2026-12-07T12:26:59.057Z
+// AUTO-GENERATED oleh scripts/gen-mock.mjs pada 2026-12-14T18:15:51.453Z
 // Sumber: GitHub API (fetch langsung)
 // Snapshot nyata akun GitHub — dipakai OTOMATIS saat GitHub API rate-limit
 // atau saat build static export (GitHub Pages). Regenerasi: npm run gen:mock
@@ -14,12 +14,50 @@ export const MOCK_SNAPSHOT: Snapshot = {
     "company": null,
     "blog": "https://github.com/niumination",
     "twitter": null,
-    "followers": 3,
-    "following": 22,
-    "publicRepos": 108,
+    "followers": 2,
+    "following": 23,
+    "publicRepos": 109,
     "joinedAt": "2023-01-26T08:06:49Z"
   },
   "repos": [
+    {
+      "name": "zbmaus-vela-eco",
+      "fullName": "Niumination/zbmaus-vela-eco",
+      "url": "https://github.com/Niumination/zbmaus-vela-eco",
+      "description": "Complete ecosystem snapshot for OpenMausBot (zbmaus) — bots, routines, memory, skills, connected apps, rooms, and configuration. Synced from OMB state. No secrets/credentials.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 416,
+      "createdAt": "2026-11-13T19:27:44Z",
+      "pushedAt": "2026-12-14T16:05:17Z"
+    },
+    {
+      "name": "ecosystem-config",
+      "fullName": "Niumination/ecosystem-config",
+      "url": "https://github.com/Niumination/ecosystem-config",
+      "description": "Niumination Ecosystem — orchestration/index repo: AGENTS.md, BACKLOG.md, scripts, docs. v4.0 maturity pipeline.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 49281,
+      "createdAt": "2026-07-16T17:39:24Z",
+      "pushedAt": "2026-12-14T15:25:39Z"
+    },
     {
       "name": "Niu-OSS-Dashboard",
       "fullName": "Niumination/Niu-OSS-Dashboard",
@@ -35,9 +73,9 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 2570,
+      "size": 3034,
       "createdAt": "2026-09-19T09:44:20Z",
-      "pushedAt": "2026-12-07T12:05:24Z"
+      "pushedAt": "2026-12-14T06:33:57Z"
     },
     {
       "name": "niu-gayo-agroclimate",
@@ -54,28 +92,9 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "fork": false,
       "archived": false,
       "license": "MIT",
-      "size": 1671,
+      "size": 1739,
       "createdAt": "2026-09-07T08:11:54Z",
-      "pushedAt": "2026-12-07T01:11:43Z"
-    },
-    {
-      "name": "mira-humanoid",
-      "fullName": "Niumination/mira-humanoid",
-      "url": "https://github.com/Niumination/mira-humanoid",
-      "description": "MIRA humanoid rebuild (Vite + React + TS) — satu konsep dengan Niu-Humanoid",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": "https://mira-humanoid-niu.vercel.app",
-      "fork": false,
-      "archived": false,
-      "license": "NOASSERTION",
-      "size": 127763,
-      "createdAt": "2026-10-30T14:20:38Z",
-      "pushedAt": "2026-12-06T17:18:04Z"
+      "pushedAt": "2026-12-14T01:10:57Z"
     },
     {
       "name": "Niumination",
@@ -98,16 +117,16 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 95,
+      "size": 110,
       "createdAt": "2026-07-15T10:38:11Z",
-      "pushedAt": "2026-12-06T16:52:20Z"
+      "pushedAt": "2026-12-13T23:33:17Z"
     },
     {
-      "name": "zbmaus-vela-eco",
-      "fullName": "Niumination/zbmaus-vela-eco",
-      "url": "https://github.com/Niumination/zbmaus-vela-eco",
-      "description": "Complete ecosystem snapshot for OpenMausBot (zbmaus) — bots, routines, memory, skills, connected apps, rooms, and configuration. Synced from OMB state. No secrets/credentials.",
-      "language": null,
+      "name": "UniverseDownloader",
+      "fullName": "Niumination/UniverseDownloader",
+      "url": "https://github.com/Niumination/UniverseDownloader",
+      "description": null,
+      "language": "Python",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -117,28 +136,85 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 228,
-      "createdAt": "2026-11-13T19:27:44Z",
-      "pushedAt": "2026-12-06T16:06:11Z"
+      "size": 220,
+      "createdAt": "2026-12-10T07:17:09Z",
+      "pushedAt": "2026-12-13T06:34:35Z"
     },
     {
-      "name": "ecosystem-config",
-      "fullName": "Niumination/ecosystem-config",
-      "url": "https://github.com/Niumination/ecosystem-config",
-      "description": "Niumination Ecosystem — orchestration/index repo: AGENTS.md, BACKLOG.md, scripts, docs. v4.0 maturity pipeline.",
+      "name": "mata-aihackfest-2026",
+      "fullName": "Niumination/mata-aihackfest-2026",
+      "url": "https://github.com/Niumination/mata-aihackfest-2026",
+      "description": "MATA — Watchdog Akuntabilitas Pengadaan. AI HackFest 2026 Batch 3 (Productivity & Personal AI).",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": "https://watchdog-mata.niumination.web.id",
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 5893,
+      "createdAt": "2026-09-11T08:10:53Z",
+      "pushedAt": "2026-12-10T17:07:23Z"
+    },
+    {
+      "name": "VirtualAssistance",
+      "fullName": "Niumination/VirtualAssistance",
+      "url": "https://github.com/Niumination/VirtualAssistance",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": "https://virtual-assistance-pi.vercel.app",
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 120,
+      "createdAt": "2026-06-03T15:44:28Z",
+      "pushedAt": "2026-12-10T07:13:53Z"
+    },
+    {
+      "name": "zb-humanoid",
+      "fullName": "Niumination/zb-humanoid",
+      "url": "https://github.com/Niumination/zb-humanoid",
+      "description": "Humanoid interface project",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
       "topics": [],
-      "homepage": null,
+      "homepage": "https://zb-humanoid.vercel.app",
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 49183,
-      "createdAt": "2026-07-16T17:39:24Z",
-      "pushedAt": "2026-12-06T15:27:18Z"
+      "size": 28657,
+      "createdAt": "2026-10-30T13:22:07Z",
+      "pushedAt": "2026-12-09T15:43:00Z"
+    },
+    {
+      "name": "mira-humanoid",
+      "fullName": "Niumination/mira-humanoid",
+      "url": "https://github.com/Niumination/mira-humanoid",
+      "description": "MIRA humanoid rebuild (Vite + React + TS) — satu konsep dengan Niu-Humanoid",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": "https://mira-humanoid-niu.vercel.app",
+      "fork": false,
+      "archived": false,
+      "license": "NOASSERTION",
+      "size": 127763,
+      "createdAt": "2026-10-30T14:20:38Z",
+      "pushedAt": "2026-12-06T17:18:04Z"
     },
     {
       "name": "proofforge-3d",
@@ -160,25 +236,6 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "pushedAt": "2026-12-06T12:16:31Z"
     },
     {
-      "name": "mata-aihackfest-2026",
-      "fullName": "Niumination/mata-aihackfest-2026",
-      "url": "https://github.com/Niumination/mata-aihackfest-2026",
-      "description": "MATA — Watchdog Akuntabilitas Pengadaan. AI HackFest 2026 Batch 3 (Productivity & Personal AI).",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": "https://watchdog-mata.niumination.web.id",
-      "fork": false,
-      "archived": false,
-      "license": null,
-      "size": 5881,
-      "createdAt": "2026-09-11T08:10:53Z",
-      "pushedAt": "2026-12-06T12:11:29Z"
-    },
-    {
       "name": "judol-hunter",
       "fullName": "Niumination/judol-hunter",
       "url": "https://github.com/Niumination/judol-hunter",
@@ -191,7 +248,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 6948,
       "createdAt": "2026-12-04T13:19:14Z",
@@ -559,25 +616,6 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "pushedAt": "2026-11-03T08:49:16Z"
     },
     {
-      "name": "zb-humanoid",
-      "fullName": "Niumination/zb-humanoid",
-      "url": "https://github.com/Niumination/zb-humanoid",
-      "description": "Humanoid interface project",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": "https://zb-humanoid.vercel.app",
-      "fork": false,
-      "archived": false,
-      "license": null,
-      "size": 1107,
-      "createdAt": "2026-10-30T13:22:07Z",
-      "pushedAt": "2026-11-02T07:29:56Z"
-    },
-    {
       "name": "pabrik-aplikasi-gas",
       "fullName": "Niumination/pabrik-aplikasi-gas",
       "url": "https://github.com/Niumination/pabrik-aplikasi-gas",
@@ -934,7 +972,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 2772,
       "createdAt": "2026-06-23T06:36:58Z",
@@ -953,7 +991,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 183,
       "createdAt": "2026-09-08T16:58:08Z",
@@ -972,7 +1010,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 183,
       "createdAt": "2026-09-05T10:08:31Z",
@@ -991,7 +1029,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 156,
       "createdAt": "2026-09-05T08:06:40Z",
@@ -1010,7 +1048,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 312,
       "createdAt": "2026-08-30T08:38:08Z",
@@ -1029,7 +1067,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://apex-ui-xi.vercel.app",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 107,
       "createdAt": "2026-08-20T14:04:21Z",
@@ -1048,7 +1086,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 3319,
       "createdAt": "2026-07-27T09:47:22Z",
@@ -1067,7 +1105,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 117,
       "createdAt": "2026-06-21T16:01:17Z",
@@ -1086,7 +1124,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 34,
       "createdAt": "2026-06-21T15:44:00Z",
@@ -1105,7 +1143,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://shrey113.github.io/Android-Dex/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 141776,
       "createdAt": "2026-08-05T08:41:42Z",
@@ -1124,7 +1162,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://airi.moeru.ai/docs/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 519728,
       "createdAt": "2026-07-27T12:22:30Z",
@@ -1143,7 +1181,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://sickn33.github.io/agentic-awesome-skills/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 111656,
       "createdAt": "2026-07-27T10:02:51Z",
@@ -1162,7 +1200,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://opendataloader.org",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "Apache-2.0",
       "size": 87651,
       "createdAt": "2026-07-27T09:55:52Z",
@@ -1181,7 +1219,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://opencode.ai",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 414981,
       "createdAt": "2026-07-18T11:02:44Z",
@@ -1200,7 +1238,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://github.com/Niumination/didong-code",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 130,
       "createdAt": "2026-07-07T17:02:32Z",
@@ -1219,7 +1257,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 5,
       "createdAt": "2026-06-21T17:44:50Z",
@@ -1238,7 +1276,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 27,
       "createdAt": "2026-05-20T08:50:45Z",
@@ -1257,7 +1295,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 8,
       "createdAt": "2026-06-06T04:09:05Z",
@@ -1276,30 +1314,11 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://niumination.github.io/niu-private/",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 130,
       "createdAt": "2026-06-06T06:52:57Z",
       "pushedAt": "2026-06-08T05:25:27Z"
-    },
-    {
-      "name": "VirtualAssistance",
-      "fullName": "Niumination/VirtualAssistance",
-      "url": "https://github.com/Niumination/VirtualAssistance",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": "https://virtual-assistance-pi.vercel.app",
-      "fork": false,
-      "archived": false,
-      "license": null,
-      "size": 113,
-      "createdAt": "2026-06-03T15:44:28Z",
-      "pushedAt": "2026-06-03T16:51:00Z"
     },
     {
       "name": "flame-code",
@@ -1314,7 +1333,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 1541,
       "createdAt": "2026-05-31T17:17:37Z",
@@ -1333,7 +1352,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://terax.app",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "Apache-2.0",
       "size": 12345,
       "createdAt": "2026-05-20T07:36:30Z",
@@ -1352,7 +1371,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 278,
       "createdAt": "2026-05-29T07:45:29Z",
@@ -1371,7 +1390,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 381348,
       "createdAt": "2026-05-17T14:19:36Z",
@@ -1390,7 +1409,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 200,
       "createdAt": "2026-05-18T11:53:28Z",
@@ -1409,7 +1428,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 9,
       "createdAt": "2026-04-26T12:09:09Z",
@@ -1428,7 +1447,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "AGPL-3.0",
       "size": 1078,
       "createdAt": "2026-05-25T04:16:03Z",
@@ -1447,7 +1466,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 1978,
       "createdAt": "2026-05-29T01:44:06Z",
@@ -1466,7 +1485,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 107636,
       "createdAt": "2026-05-24T18:11:08Z",
@@ -1485,7 +1504,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 754527,
       "createdAt": "2026-02-11T02:34:23Z",
@@ -1504,7 +1523,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 320259,
       "createdAt": "2026-05-25T17:22:05Z",
@@ -1523,7 +1542,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 0,
       "createdAt": "2025-11-17T04:34:00Z",
@@ -1542,7 +1561,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 0,
       "createdAt": "2025-11-08T06:58:00Z",
@@ -1561,7 +1580,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 0,
       "createdAt": "2025-10-26T17:07:37Z",
@@ -1580,7 +1599,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "GPL-3.0",
       "size": 230669,
       "createdAt": "2025-10-26T07:49:14Z",
@@ -1599,7 +1618,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://niumination.github.io/Niu-Startpage/",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 156,
       "createdAt": "2025-10-20T06:59:34Z",
@@ -1618,7 +1637,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://niu-cyber.vercel.app",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 236,
       "createdAt": "2025-10-22T03:04:33Z",
@@ -1637,7 +1656,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://niumination.github.io/zaryu.startpage/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 65907,
       "createdAt": "2024-12-07T05:01:56Z",
@@ -1656,7 +1675,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://niumination.github.io/NiuHomePage/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 16593,
       "createdAt": "2025-09-18T15:05:52Z",
@@ -1675,7 +1694,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "NOASSERTION",
       "size": 220,
       "createdAt": "2025-10-07T14:06:51Z",
@@ -1694,7 +1713,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 2168552,
       "createdAt": "2025-10-04T16:07:00Z",
@@ -1713,7 +1732,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://end-4.github.io/dots-hyprland-wiki/en/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "GPL-3.0",
       "size": 19628,
       "createdAt": "2025-09-29T11:02:27Z",
@@ -1732,7 +1751,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 0,
       "createdAt": "2025-09-26T12:23:33Z",
@@ -1751,7 +1770,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://www.cursor.com/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "NOASSERTION",
       "size": 12241,
       "createdAt": "2025-10-27T01:54:22Z",
@@ -1770,7 +1789,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 35,
       "createdAt": "2025-10-07T10:15:42Z",
@@ -1789,7 +1808,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 15165,
       "createdAt": "2025-09-11T08:18:35Z",
@@ -1808,7 +1827,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "GPL-3.0",
       "size": 1869,
       "createdAt": "2025-09-10T15:13:58Z",
@@ -1827,7 +1846,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 73283,
       "createdAt": "2025-07-02T09:02:09Z",
@@ -1846,7 +1865,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 669,
       "createdAt": "2026-04-20T17:21:04Z",
@@ -1865,7 +1884,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://hyprluna.org",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 203755,
       "createdAt": "2025-06-12T04:13:23Z",
@@ -1884,7 +1903,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "https://cyb3rgh0u1.github.io/",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "MIT",
       "size": 975,
       "createdAt": "2025-07-04T10:40:26Z",
@@ -1903,7 +1922,7 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": "",
       "fork": true,
-      "archived": false,
+      "archived": true,
       "license": "GPL-3.0",
       "size": 1302316,
       "createdAt": "2024-12-02T09:14:56Z",
@@ -1922,33 +1941,630 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "topics": [],
       "homepage": null,
       "fork": false,
-      "archived": false,
+      "archived": true,
       "license": null,
       "size": 151241,
       "createdAt": "2025-05-26T14:36:55Z",
       "pushedAt": "2025-05-28T11:00:08Z"
-    },
-    {
-      "name": "win11-dotfiles",
-      "fullName": "Niumination/win11-dotfiles",
-      "url": "https://github.com/Niumination/win11-dotfiles",
-      "description": "my current desktop dotfiles",
-      "language": "CSS",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": null,
-      "fork": true,
-      "archived": false,
-      "license": null,
-      "size": 88289,
-      "createdAt": "2025-02-20T08:25:29Z",
-      "pushedAt": "2025-05-06T04:11:02Z"
     }
   ],
   "events": [
+    {
+      "id": "30153222319",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-14T10:23:23Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30142792064",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-14T08:52:58Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30140663184",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-13T16:10:19Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30131160223",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-13T18:12:17Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30123869552",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-13T18:13:56Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30123350459",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-14T06:31:02Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30123305050",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-14T06:30:42Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30121704518",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-13T16:33:10Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30121638652",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-14T06:15:14Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30073115687",
+      "type": "PushEvent",
+      "repo": "Niumination/niu-gayo-agroclimate",
+      "repoUrl": "https://api.github.com/repos/Niumination/niu-gayo-agroclimate",
+      "createdAt": "2026-12-13T08:41:16Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30063932256",
+      "type": "PushEvent",
+      "repo": "Niumination/niu-gayo-agroclimate",
+      "repoUrl": "https://api.github.com/repos/Niumination/niu-gayo-agroclimate",
+      "createdAt": "2026-12-12T18:29:28Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30058369477",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-13T05:49:46Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30055122391",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-13T06:28:29Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30054323934",
+      "type": "PushEvent",
+      "repo": "Niumination/UniverseDownloader",
+      "repoUrl": "https://api.github.com/repos/Niumination/UniverseDownloader",
+      "createdAt": "2026-12-13T06:17:16Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30053876996",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-13T06:10:59Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30050153269",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:11:21Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30046139642",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-12T15:26:31Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30026730019",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-12T16:59:50Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30024310829",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-12T16:36:11Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30022013154",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:13:09Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30014608680",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:12:36Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30008344468",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:13:11Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30008178235",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:11:19Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30001486190",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:12:52Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29995470094",
+      "type": "PushEvent",
+      "repo": "Niumination/niu-gayo-agroclimate",
+      "repoUrl": "https://api.github.com/repos/Niumination/niu-gayo-agroclimate",
+      "createdAt": "2026-12-12T18:12:19Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29991297010",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:12:31Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29985735148",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:15:45Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29985477523",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:12:50Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29985464291",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:12:37Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29985384092",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-12T16:11:23Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "23251369865",
+      "type": "WatchEvent",
+      "repo": "51bodila/all-uncensored-ai",
+      "repoUrl": "https://api.github.com/repos/51bodila/all-uncensored-ai",
+      "createdAt": "2026-12-13T00:10:25Z",
+      "summary": "dipantau (watch)"
+    },
+    {
+      "id": "23251072790",
+      "type": "WatchEvent",
+      "repo": "ceorkm/mobile-app-ui-design",
+      "repoUrl": "https://api.github.com/repos/ceorkm/mobile-app-ui-design",
+      "createdAt": "2026-12-13T00:04:46Z",
+      "summary": "dipantau (watch)"
+    },
+    {
+      "id": "29950742943",
+      "type": "PushEvent",
+      "repo": "Niumination/UniverseDownloader",
+      "repoUrl": "https://api.github.com/repos/Niumination/UniverseDownloader",
+      "createdAt": "2026-12-11T20:06:51Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "23227483217",
+      "type": "WatchEvent",
+      "repo": "run-llama/liteparse",
+      "repoUrl": "https://api.github.com/repos/run-llama/liteparse",
+      "createdAt": "2026-12-12T17:10:45Z",
+      "summary": "dipantau (watch)"
+    },
+    {
+      "id": "29914397123",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-11T20:09:04Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "23208601264",
+      "type": "WatchEvent",
+      "repo": "Jakeschincariol/replica-skill",
+      "repoUrl": "https://api.github.com/repos/Jakeschincariol/replica-skill",
+      "createdAt": "2026-12-12T11:38:44Z",
+      "summary": "dipantau (watch)"
+    },
+    {
+      "id": "29904526219",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-11T19:56:40Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29901418628",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-10T16:07:08Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29892304856",
+      "type": "PushEvent",
+      "repo": "Niumination/UniverseDownloader",
+      "repoUrl": "https://api.github.com/repos/Niumination/UniverseDownloader",
+      "createdAt": "2026-12-11T21:28:36Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29889651150",
+      "type": "PushEvent",
+      "repo": "Niumination/UniverseDownloader",
+      "repoUrl": "https://api.github.com/repos/Niumination/UniverseDownloader",
+      "createdAt": "2026-12-11T21:05:57Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29881772731",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-11T20:05:47Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29878551858",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-11T19:30:58Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29873918605",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-11T16:08:36Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29851801215",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-10T16:07:03Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "23155232995",
+      "type": "WatchEvent",
+      "repo": "wrong-nebula/sculta",
+      "repoUrl": "https://api.github.com/repos/wrong-nebula/sculta",
+      "createdAt": "2026-12-11T21:19:51Z",
+      "summary": "dipantau (watch)"
+    },
+    {
+      "id": "29829514630",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-10T07:29:23Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29827966189",
+      "type": "PushEvent",
+      "repo": "Niumination/VirtualAssistance",
+      "repoUrl": "https://api.github.com/repos/Niumination/VirtualAssistance",
+      "createdAt": "2026-12-10T07:13:53Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29814558452",
+      "type": "PushEvent",
+      "repo": "Niumination/Niu-OSS-Dashboard",
+      "repoUrl": "https://api.github.com/repos/Niumination/Niu-OSS-Dashboard",
+      "createdAt": "2026-12-10T04:49:31Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29802087817",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-11T04:12:54Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29795368930",
+      "type": "PushEvent",
+      "repo": "Niumination/Niu-OSS-Dashboard",
+      "repoUrl": "https://api.github.com/repos/Niumination/Niu-OSS-Dashboard",
+      "createdAt": "2026-12-10T03:40:33Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29766346255",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-10T05:35:19Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29761616208",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-10T04:47:44Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29757388812",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-10T16:07:10Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29757361772",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-10T16:07:01Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29754676920",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-10T03:37:46Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29754540527",
+      "type": "PushEvent",
+      "repo": "Niumination/Niu-OSS-Dashboard",
+      "repoUrl": "https://api.github.com/repos/Niumination/Niu-OSS-Dashboard",
+      "createdAt": "2026-12-10T03:36:24Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29736657317",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-09T17:33:10Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29724826120",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-09T16:11:39Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29720701711",
+      "type": "PushEvent",
+      "repo": "Niumination/Niu-OSS-Dashboard",
+      "repoUrl": "https://api.github.com/repos/Niumination/Niu-OSS-Dashboard",
+      "createdAt": "2026-12-09T17:05:27Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29712677850",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-09T16:11:27Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29663277516",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-08T11:22:51Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29632097284",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-08T11:56:29Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "22846319820",
+      "type": "WatchEvent",
+      "repo": "google-labs-code/stitch-skills",
+      "repoUrl": "https://api.github.com/repos/google-labs-code/stitch-skills",
+      "createdAt": "2026-12-09T16:33:57Z",
+      "summary": "dipantau (watch)"
+    },
+    {
+      "id": "29614254285",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-08T09:14:53Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29610570142",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-08T10:23:50Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29588370645",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-08T05:29:39Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29526412572",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-07T16:10:21Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29514630620",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-08T11:51:21Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29491066235",
+      "type": "PushEvent",
+      "repo": "Niumination/judol-hunter",
+      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
+      "createdAt": "2026-12-06T10:11:00Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29480632085",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-06T07:40:18Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29473214985",
+      "type": "PushEvent",
+      "repo": "Niumination/mira-humanoid",
+      "repoUrl": "https://api.github.com/repos/Niumination/mira-humanoid",
+      "createdAt": "2026-12-06T17:18:04Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29469444553",
+      "type": "DeleteEvent",
+      "repo": "Niumination/judol-hunter",
+      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
+      "createdAt": "2026-12-06T05:08:12Z",
+      "summary": "menghapus docs/baseline-precheck"
+    },
+    {
+      "id": "29468912670",
+      "type": "PushEvent",
+      "repo": "Niumination/judol-hunter",
+      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
+      "createdAt": "2026-12-06T04:56:33Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29466273252",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-06T16:06:12Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29433296889",
+      "type": "PushEvent",
+      "repo": "Niumination/judol-hunter",
+      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
+      "createdAt": "2026-12-05T21:11:49Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29422262569",
+      "type": "PushEvent",
+      "repo": "Niumination/judol-hunter",
+      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
+      "createdAt": "2026-12-06T07:26:36Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "29421009561",
+      "type": "DeleteEvent",
+      "repo": "Niumination/judol-hunter",
+      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
+      "createdAt": "2026-12-06T07:09:39Z",
+      "summary": "menghapus fix/claim-selection-v2"
+    },
     {
       "id": "29413638465",
       "type": "PushEvent",
@@ -2132,626 +2748,10 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
       "createdAt": "2026-12-06T06:23:32Z",
       "summary": "0 commit"
-    },
-    {
-      "id": "22426766387",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T07:09:37Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22426763250",
-      "type": "IssueCommentEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T07:09:33Z",
-      "summary": "issuecomment"
-    },
-    {
-      "id": "29294340308",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T04:56:18Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "22426601607",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T06:19:45Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22426600942",
-      "type": "IssueCommentEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T07:05:49Z",
-      "summary": "issuecomment"
-    },
-    {
-      "id": "22426592291",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T07:05:38Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "29290874142",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T04:57:53Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "22424601337",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T06:19:45Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22423256653",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T05:48:22Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22423253256",
-      "type": "IssueCommentEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T05:48:18Z",
-      "summary": "issuecomment"
-    },
-    {
-      "id": "29287856957",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-12-04T17:23:13Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "22422745009",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T05:36:08Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22421536893",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T05:08:09Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22421533161",
-      "type": "IssueCommentEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T05:08:05Z",
-      "summary": "issuecomment"
-    },
-    {
-      "id": "22421342220",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T05:03:44Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22421083444",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T04:57:52Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22421080516",
-      "type": "IssueCommentEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T04:57:48Z",
-      "summary": "issuecomment"
-    },
-    {
-      "id": "22420951115",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-06T04:54:46Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "29278307500",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T19:07:22Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29277307409",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-12-04T16:04:18Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29277302326",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-12-04T16:04:16Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29257648958",
-      "type": "DeleteEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T21:09:54Z",
-      "summary": "menghapus feat/accuracy-payment"
-    },
-    {
-      "id": "29252191944",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T17:12:29Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "22398622115",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T21:09:52Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "22398617291",
-      "type": "IssueCommentEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T21:09:47Z",
-      "summary": "issuecomment"
-    },
-    {
-      "id": "29249626265",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-04T20:55:53Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29249046861",
-      "type": "CreateEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T19:31:57Z",
-      "summary": "membuat branch “feat/accuracy-payment”"
-    },
-    {
-      "id": "29247077987",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-12-05T16:10:05Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "22393525297",
-      "type": "PullRequestEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T19:35:17Z",
-      "summary": "aktivitas PR"
-    },
-    {
-      "id": "29237402590",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T17:19:09Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29236497504",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-05T17:04:07Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29229839818",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-04T18:11:06Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29213583328",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-12-04T16:04:20Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29160589116",
-      "type": "PushEvent",
-      "repo": "Niumination/judol-hunter",
-      "repoUrl": "https://api.github.com/repos/Niumination/judol-hunter",
-      "createdAt": "2026-12-04T21:25:08Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29133624425",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-12-04T17:26:01Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29133414633",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-12-04T17:24:17Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "22250554345",
-      "type": "WatchEvent",
-      "repo": "deepseek-ai/dsh-superagent-prototype",
-      "repoUrl": "https://api.github.com/repos/deepseek-ai/dsh-superagent-prototype",
-      "createdAt": "2026-12-04T09:49:42Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "29034533633",
-      "type": "PushEvent",
-      "repo": "Niumination/mira-humanoid",
-      "repoUrl": "https://api.github.com/repos/Niumination/mira-humanoid",
-      "createdAt": "2026-12-02T17:26:15Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29018685263",
-      "type": "PushEvent",
-      "repo": "Niumination/Niu-Humanoid",
-      "repoUrl": "https://api.github.com/repos/Niumination/Niu-Humanoid",
-      "createdAt": "2026-12-02T08:25:01Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "29011424464",
-      "type": "PushEvent",
-      "repo": "Niumination/mira-humanoid",
-      "repoUrl": "https://api.github.com/repos/Niumination/mira-humanoid",
-      "createdAt": "2026-12-02T14:47:49Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28996383293",
-      "type": "PushEvent",
-      "repo": "Niumination/Niu-Humanoid",
-      "repoUrl": "https://api.github.com/repos/Niumination/Niu-Humanoid",
-      "createdAt": "2026-12-02T04:05:16Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28994551364",
-      "type": "PushEvent",
-      "repo": "Niumination/apex-humanoid-rebuild",
-      "repoUrl": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild",
-      "createdAt": "2026-12-02T06:51:59Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28979017292",
-      "type": "PushEvent",
-      "repo": "Niumination/Niu-Humanoid",
-      "repoUrl": "https://api.github.com/repos/Niumination/Niu-Humanoid",
-      "createdAt": "2026-12-02T06:51:53Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28966898082",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-12-02T02:20:11Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28945199974",
-      "type": "PushEvent",
-      "repo": "Niumination/apex-humanoid-rebuild",
-      "repoUrl": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild",
-      "createdAt": "2026-12-02T04:05:22Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28922893058",
-      "type": "PushEvent",
-      "repo": "Niumination/mata-aihackfest-2026",
-      "repoUrl": "https://api.github.com/repos/Niumination/mata-aihackfest-2026",
-      "createdAt": "2026-12-01T15:50:52Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "21961702617",
-      "type": "WatchEvent",
-      "repo": "kalil0321/reverse-api-engineer",
-      "repoUrl": "https://api.github.com/repos/kalil0321/reverse-api-engineer",
-      "createdAt": "2026-12-02T05:19:37Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "28866060034",
-      "type": "PushEvent",
-      "repo": "Niumination/mata-aihackfest-2026",
-      "repoUrl": "https://api.github.com/repos/Niumination/mata-aihackfest-2026",
-      "createdAt": "2026-12-01T15:07:47Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28846900211",
-      "type": "PushEvent",
-      "repo": "Niumination/mata-aihackfest-2026",
-      "repoUrl": "https://api.github.com/repos/Niumination/mata-aihackfest-2026",
-      "createdAt": "2026-12-01T14:04:17Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "21878186267",
-      "type": "WatchEvent",
-      "repo": "anomalyco/rune",
-      "repoUrl": "https://api.github.com/repos/anomalyco/rune",
-      "createdAt": "2026-12-01T14:56:15Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "21877913362",
-      "type": "WatchEvent",
-      "repo": "anomalyco/opencode-rune",
-      "repoUrl": "https://api.github.com/repos/anomalyco/opencode-rune",
-      "createdAt": "2026-12-01T14:53:47Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "28821579036",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-11-29T11:11:52Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28815214931",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-11-29T09:45:41Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "21814344776",
-      "type": "WatchEvent",
-      "repo": "FormidableLabs/victory",
-      "repoUrl": "https://api.github.com/repos/FormidableLabs/victory",
-      "createdAt": "2026-12-01T03:03:18Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "21814285304",
-      "type": "WatchEvent",
-      "repo": "Nutlope/hallmark",
-      "repoUrl": "https://api.github.com/repos/Nutlope/hallmark",
-      "createdAt": "2026-12-01T03:02:26Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "28758986856",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:05:50Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28758719996",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:08:00Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28758547636",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:05:43Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28756740831",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-29T16:12:11Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28750973162",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-29T16:11:53Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28737516514",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:06:12Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28724097900",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-11-29T11:16:44Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28709721562",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-27T16:14:56Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28708953154",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-27T16:08:45Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28697784876",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-29T16:12:07Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28697761868",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-29T16:11:54Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28652248320",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-27T16:08:23Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28648145367",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-27T16:08:00Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28629745061",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:07:58Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28629562248",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:05:54Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28599332043",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-11-28T10:21:47Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28588716752",
-      "type": "PushEvent",
-      "repo": "Niumination/apex-humanoid-rebuild",
-      "repoUrl": "https://api.github.com/repos/Niumination/apex-humanoid-rebuild",
-      "createdAt": "2026-11-28T17:36:58Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28580330730",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-11-28T16:05:41Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28562964862",
-      "type": "PushEvent",
-      "repo": "Niumination/vfx-gratis",
-      "repoUrl": "https://api.github.com/repos/Niumination/vfx-gratis",
-      "createdAt": "2026-11-26T19:28:29Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "28552573832",
-      "type": "PushEvent",
-      "repo": "Niumination/vfx-gratis",
-      "repoUrl": "https://api.github.com/repos/Niumination/vfx-gratis",
-      "createdAt": "2026-11-26T19:24:52Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "21570919446",
-      "type": "WatchEvent",
-      "repo": "alesha-pro/project-maya",
-      "repoUrl": "https://api.github.com/repos/alesha-pro/project-maya",
-      "createdAt": "2026-11-28T11:05:43Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "21570860307",
-      "type": "WatchEvent",
-      "repo": "alesha-pro/redcast",
-      "repoUrl": "https://api.github.com/repos/alesha-pro/redcast",
-      "createdAt": "2026-11-28T11:04:24Z",
-      "summary": "dipantau (watch)"
     }
   ],
   "live": false,
   "rateLimited": false,
-  "updatedAt": "2026-12-07T12:26:59.057Z",
+  "updatedAt": "2026-12-14T18:15:51.453Z",
   "source": "fallback-cache"
 };

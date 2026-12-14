@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "RyuDE",
   "fullName": "Niumination/RyuDE",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": false,
-  "archived": false,
+  "archived": true,
   "license": null,
   "sizeKb": 151241,
   "createdAt": "2025-05-26T14:36:55Z",

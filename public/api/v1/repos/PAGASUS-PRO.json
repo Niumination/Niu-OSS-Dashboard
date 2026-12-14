@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "PAGASUS-PRO",
   "fullName": "Niumination/PAGASUS-PRO",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": true,
-  "archived": false,
+  "archived": true,
   "license": "NOASSERTION",
   "sizeKb": 220,
   "createdAt": "2025-10-07T14:06:51Z",

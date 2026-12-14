@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "terax-ai",
   "fullName": "Niumination/terax-ai",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": true,
-  "archived": false,
+  "archived": true,
   "license": "Apache-2.0",
   "sizeKb": 12345,
   "createdAt": "2026-05-20T07:36:30Z",

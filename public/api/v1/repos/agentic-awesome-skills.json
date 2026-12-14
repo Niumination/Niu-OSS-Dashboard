@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "agentic-awesome-skills",
   "fullName": "Niumination/agentic-awesome-skills",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": true,
-  "archived": false,
+  "archived": true,
   "license": "MIT",
   "sizeKb": 111656,
   "createdAt": "2026-07-27T10:02:51Z",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "airi",
   "fullName": "Niumination/airi",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": true,
-  "archived": false,
+  "archived": true,
   "license": "MIT",
   "sizeKb": 519728,
   "createdAt": "2026-07-27T12:22:30Z",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "jcode",
   "fullName": "Niumination/jcode",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": true,
-  "archived": false,
+  "archived": true,
   "license": "MIT",
   "sizeKb": 381348,
   "createdAt": "2026-05-17T14:19:36Z",

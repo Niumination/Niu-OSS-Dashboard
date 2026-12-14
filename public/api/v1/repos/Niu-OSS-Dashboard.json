@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "Niu-OSS-Dashboard",
   "fullName": "Niumination/Niu-OSS-Dashboard",
@@ -16,8 +16,8 @@
   "fork": false,
   "archived": false,
   "license": null,
-  "sizeKb": 2570,
+  "sizeKb": 3034,
   "createdAt": "2026-09-19T09:44:20Z",
-  "pushedAt": "2026-12-07T12:05:24Z"
+  "pushedAt": "2026-12-14T06:33:57Z"
  }
 }

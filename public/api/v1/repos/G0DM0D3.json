@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T12:26:59.094Z",
+ "generatedAt": "2026-12-14T18:15:51.488Z",
  "repo": {
   "name": "G0DM0D3",
   "fullName": "Niumination/G0DM0D3",
@@ -14,7 +14,7 @@
   "watchers": 0,
   "openIssues": 0,
   "fork": true,
-  "archived": false,
+  "archived": true,
   "license": "AGPL-3.0",
   "sizeKb": 1078,
   "createdAt": "2026-05-25T04:16:03Z",
