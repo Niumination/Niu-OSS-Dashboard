@@ -3,9 +3,11 @@ import {
   Activity,
   ArrowRight,
   BookOpen,
+  Boxes,
   Code2,
   Coffee,
   Heart,
+  Info,
   MessagesSquare,
   Rocket,
   Stethoscope,
@@ -18,6 +20,7 @@ import Hero3D from '@/components/Hero3D';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import RepoCard from '@/components/RepoCard';
 import SectionHead from '@/components/SectionHead';
+import { ProdukCards } from '@/components/produk-ui';
 import { getGithubSnapshot, getRecentReleases } from '@/lib/github';
 import { CASE_STUDIES } from '@/lib/case-studies';
 import { StudiesTeaser } from '@/components/studies-ui';
@@ -114,6 +117,24 @@ export default async function Home() {
             ))}
           </div>
         </div>
+
+        {/* Produk unggulan — kandidat demo (bukan penjualan) */}
+        <section className="mt-14">
+          <SectionHead
+            icon={Boxes}
+            micro={<T k="produk.micro" />}
+            title={<T k="produk.title" />}
+            sub={<T k="produk.sub" />}
+            action={{ href: '/produk', label: <T k="produk.cta" /> }}
+          />
+          <div className="mt-4 flex items-start gap-2.5 rounded-2xl border border-ember/25 bg-ember/[0.07] px-4 py-3 text-[12px] leading-relaxed text-cream/70">
+            <Info className="mt-0.5 size-4 shrink-0 text-ember" />
+            <span>
+              <T k="produk.notice" />
+            </span>
+          </div>
+          <ProdukCards />
+        </section>
 
         {/* Featured work */}
         <section className="mt-14">

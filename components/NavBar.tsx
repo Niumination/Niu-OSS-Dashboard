@@ -14,8 +14,9 @@ import { useLocale } from './LocaleProvider';
 const TABS = [
   { href: '/', key: 'nav.home', num: '01' },
   { href: '/repositories', key: 'nav.repos', num: '02' },
-  { href: '/services', key: 'nav.services', num: '03' },
-  { href: '/system', key: 'nav.system', num: '04' },
+  { href: '/produk', key: 'nav.produk', num: '03' },
+  { href: '/services', key: 'nav.services', num: '04' },
+  { href: '/system', key: 'nav.system', num: '05' },
 ];
 
 export default function NavBar({ user }: { user: UserLite }) {

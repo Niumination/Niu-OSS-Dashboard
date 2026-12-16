@@ -12,8 +12,8 @@
  *  - rule yang by-design tak berlaku untuk situs ini dimatikan eksplisit
  *    di bawah (beserta alasannya) — bukan dihilangkan diam-diam.
  *
- * Tambahan: 2 rute utama dipindai JUGA dalam bahasa EN (toggle locale
- * diklik) — i18n penuh 2026.16 berarti string EN ikut diaudit.
+ * Rute utama dan permukaan monitor repo/aktivitas dipindai JUGA dalam EN
+ * (toggle locale diklik), agar label baru diuji di kedua bahasa.
  *
  * Pemakaian:
  *  E2E_BASE_URL=http://localhost:3000 node tests/e2e/a11y.mjs
@@ -49,8 +49,8 @@ async function waitReady() {
   throw new Error(`Server tidak siap di ${BASE} setelah 60 dtk`);
 }
 
-async function analyzeRoute(browser, path, { label } = {}) {
-  const context = await browser.newContext();
+async function analyzeRoute(browser, path, { label, viewport } = {}) {
+  const context = await browser.newContext({ viewport });
   const page = await context.newPage();
   // Perangkat "kuat" agar jalur 3D penuh ikut diaudit (bukan auto-lite).
   await page.addInitScript(() => {
@@ -61,7 +61,8 @@ async function analyzeRoute(browser, path, { label } = {}) {
   let soft = 0;
   const softLines = [];
   try {
-    await page.goto(BASE + path, { waitUntil: 'load', timeout: 60_000 });
+    const response = await page.goto(BASE + path, { waitUntil: 'load', timeout: 60_000 });
+    if (!response?.ok()) throw new Error(`HTTP ${response?.status() ?? 'tanpa respons'}`);
     await page.waitForTimeout(1_800); // hidrasi + animasi masuk + hero 3D
 
     if (label === 'en') {
@@ -112,7 +113,7 @@ async function main() {
   const browser = await chromium.launch({ args: LAUNCH_ARGS });
 
   /* Rute utama + dinamis (slug ditemukan otomatis — tanpa hardcode). */
-  const routes = ['/', '/repositories', '/studies', '/services', '/system', '/status', '/developers', '/offline', '/share'];
+  const routes = ['/', '/produk', '/repositories', '/studies', '/services', '/system', '/now', '/status', '/developers', '/offline', '/share'];
   try {
     const res = await fetch(`${BASE}/api/v1/repos.json`);
     const data = await res.json();

@@ -18,6 +18,7 @@ import {
   LayoutDashboard,
   Mail,
   MessageSquare,
+  Package,
   Search,
   Stethoscope,
   Wrench,
@@ -98,6 +99,7 @@ export default function CommandMenu({ open, onOpenChange, snapshot, onPayment }:
   const navItems = [
     { value: 'nav-overview', label: t('cm.nav.overview'), icon: LayoutDashboard, href: '/' },
     { value: 'nav-repos', label: t('cm.nav.repos'), icon: FolderGit2, href: '/repositories' },
+    { value: 'nav-produk', label: t('cm.nav.produk'), icon: Package, href: '/produk' },
     { value: 'nav-services', label: t('cm.nav.services'), icon: Wrench, href: '/services' },
     { value: 'nav-system', label: t('cm.nav.system'), icon: Activity, href: '/system' },
     { value: 'nav-status', label: t('cm.nav.status'), icon: Activity, href: '/status' },

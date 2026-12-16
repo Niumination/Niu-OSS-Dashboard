@@ -10,6 +10,7 @@ const NAV = [
   { href: '/', key: 'footer.nav.home' },
   { href: '/repositories', key: 'footer.nav.repos' },
   { href: '/studies', key: 'footer.nav.studies' },
+  { href: '/produk', key: 'footer.nav.produk' },
   { href: '/services', key: 'footer.nav.services' },
   { href: '/system', key: 'footer.nav.system' },
   { href: '/now', key: 'footer.nav.now' },
