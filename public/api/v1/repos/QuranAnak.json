@@ -1,0 +1,23 @@
+{
+ "generatedAt": "2026-12-21T09:56:29.940Z",
+ "repo": {
+  "name": "QuranAnak",
+  "fullName": "Niumination/QuranAnak",
+  "description": "Aplikasi Android belajar Quran anak: baca, hafal, pahami makna — fondasi v0.1",
+  "descriptionEn": null,
+  "url": "https://github.com/Niumination/QuranAnak",
+  "homepage": null,
+  "language": "Kotlin",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "watchers": 0,
+  "openIssues": 0,
+  "fork": false,
+  "archived": false,
+  "license": null,
+  "sizeKb": 2201,
+  "createdAt": "2026-12-14T17:34:12Z",
+  "pushedAt": "2026-12-18T16:38:35Z"
+ }
+}

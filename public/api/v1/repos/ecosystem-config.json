@@ -1,14 +1,20 @@
 {
- "generatedAt": "2026-12-14T18:15:51.488Z",
+ "generatedAt": "2026-12-21T09:56:29.940Z",
  "repo": {
   "name": "ecosystem-config",
   "fullName": "Niumination/ecosystem-config",
-  "description": "Niumination Ecosystem — orchestration/index repo: AGENTS.md, BACKLOG.md, scripts, docs. v4.0 maturity pipeline.",
+  "description": "SSOT ekosistem Niumination: 5 devices, 20 services, 9 domains tervalidasi — Lightvela prod 24/7, zb-vela hub SSOT/config (D-2026-1214-11)",
   "descriptionEn": null,
   "url": "https://github.com/Niumination/ecosystem-config",
-  "homepage": null,
+  "homepage": "https://niumination.web.id/repo/ecosystem-config",
   "language": "JavaScript",
-  "topics": [],
+  "topics": [
+   "cloudflare-tunnel",
+   "hermes",
+   "infrastructure",
+   "niumination",
+   "ssot"
+  ],
   "stars": 0,
   "forks": 0,
   "watchers": 0,
@@ -16,8 +22,8 @@
   "fork": false,
   "archived": false,
   "license": null,
-  "sizeKb": 49281,
+  "sizeKb": 50318,
   "createdAt": "2026-07-16T17:39:24Z",
-  "pushedAt": "2026-12-14T15:25:39Z"
+  "pushedAt": "2026-12-17T17:34:44Z"
  }
 }
