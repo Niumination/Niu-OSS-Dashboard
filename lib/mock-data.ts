@@ -1,4 +1,4 @@
-// AUTO-GENERATED oleh scripts/gen-mock.mjs pada 2026-12-21T09:56:29.891Z
+// AUTO-GENERATED oleh scripts/gen-mock.mjs pada 2026-12-28T10:40:49.603Z
 // Sumber: GitHub API (fetch langsung)
 // Snapshot nyata akun GitHub — dipakai OTOMATIS saat GitHub API rate-limit
 // atau saat build static export (GitHub Pages). Regenerasi: npm run gen:mock
@@ -35,28 +35,53 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 2297,
+      "size": 2072,
       "createdAt": "2026-09-19T09:44:20Z",
-      "pushedAt": "2026-12-21T09:48:41Z"
+      "pushedAt": "2026-12-28T06:24:15Z"
     },
     {
-      "name": "watch-fit-ai",
-      "fullName": "Niumination/watch-fit-ai",
-      "url": "https://github.com/Niumination/watch-fit-ai",
-      "description": null,
-      "language": "Python",
+      "name": "mata-aihackfest-2026",
+      "fullName": "Niumination/mata-aihackfest-2026",
+      "url": "https://github.com/Niumination/mata-aihackfest-2026",
+      "description": "MATA — Watchdog Akuntabilitas Pengadaan. AI HackFest 2026 Batch 3 (Productivity & Personal AI).",
+      "language": "HTML",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
       "topics": [],
-      "homepage": null,
+      "homepage": "https://watchdog-mata.niumination.web.id",
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 246,
-      "createdAt": "2026-11-21T15:01:42Z",
-      "pushedAt": "2026-12-20T17:44:17Z"
+      "size": 5901,
+      "createdAt": "2026-09-11T08:10:53Z",
+      "pushedAt": "2026-12-28T03:13:37Z"
+    },
+    {
+      "name": "ecosystem-config",
+      "fullName": "Niumination/ecosystem-config",
+      "url": "https://github.com/Niumination/ecosystem-config",
+      "description": "SSOT ekosistem Niumination: 5 devices, 20 services, 9 domains tervalidasi — Lightvela prod 24/7, zb-vela hub SSOT/config (D-2026-1214-11)",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [
+        "cloudflare-tunnel",
+        "hermes",
+        "infrastructure",
+        "niumination",
+        "ssot"
+      ],
+      "homepage": "https://niumination.web.id/repo/ecosystem-config",
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 50487,
+      "createdAt": "2026-07-16T17:39:24Z",
+      "pushedAt": "2026-12-28T02:42:33Z"
     },
     {
       "name": "Niumination",
@@ -79,9 +104,66 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "fork": false,
       "archived": false,
       "license": null,
-      "size": 118,
+      "size": 126,
       "createdAt": "2026-07-15T10:38:11Z",
-      "pushedAt": "2026-12-20T14:08:35Z"
+      "pushedAt": "2026-12-27T15:08:31Z"
+    },
+    {
+      "name": "zbmaus-vela-eco",
+      "fullName": "Niumination/zbmaus-vela-eco",
+      "url": "https://github.com/Niumination/zbmaus-vela-eco",
+      "description": "Complete ecosystem snapshot for OpenMausBot (zbmaus) — bots, routines, memory, skills, connected apps, rooms, and configuration. Synced from OMB state. No secrets/credentials.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 495,
+      "createdAt": "2026-11-13T19:27:44Z",
+      "pushedAt": "2026-12-25T16:06:08Z"
+    },
+    {
+      "name": "hermes-office",
+      "fullName": "Niumination/hermes-office",
+      "url": "https://github.com/Niumination/hermes-office",
+      "description": "Pixel-art real-time virtual office visualizing the Niumination Hermes Agent ecosystem (Cloud + Mac). Adapted from Claude-Office (MIT).",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 3,
+      "topics": [],
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "license": "NOASSERTION",
+      "size": 100952,
+      "createdAt": "2026-10-03T12:38:13Z",
+      "pushedAt": "2026-12-25T14:24:05Z"
+    },
+    {
+      "name": "watch-fit-ai",
+      "fullName": "Niumination/watch-fit-ai",
+      "url": "https://github.com/Niumination/watch-fit-ai",
+      "description": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "topics": [],
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "license": null,
+      "size": 246,
+      "createdAt": "2026-11-21T15:01:42Z",
+      "pushedAt": "2026-12-20T17:44:17Z"
     },
     {
       "name": "mira-humanoid",
@@ -122,31 +204,6 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "pushedAt": "2026-12-18T16:38:35Z"
     },
     {
-      "name": "ecosystem-config",
-      "fullName": "Niumination/ecosystem-config",
-      "url": "https://github.com/Niumination/ecosystem-config",
-      "description": "SSOT ekosistem Niumination: 5 devices, 20 services, 9 domains tervalidasi — Lightvela prod 24/7, zb-vela hub SSOT/config (D-2026-1214-11)",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [
-        "cloudflare-tunnel",
-        "hermes",
-        "infrastructure",
-        "niumination",
-        "ssot"
-      ],
-      "homepage": "https://niumination.web.id/repo/ecosystem-config",
-      "fork": false,
-      "archived": false,
-      "license": null,
-      "size": 50318,
-      "createdAt": "2026-07-16T17:39:24Z",
-      "pushedAt": "2026-12-17T17:34:44Z"
-    },
-    {
       "name": "Niu-Humanoid",
       "fullName": "Niumination/Niu-Humanoid",
       "url": "https://github.com/Niumination/Niu-Humanoid",
@@ -164,25 +221,6 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "size": 279401,
       "createdAt": "2026-10-29T18:48:05Z",
       "pushedAt": "2026-12-17T14:01:39Z"
-    },
-    {
-      "name": "zbmaus-vela-eco",
-      "fullName": "Niumination/zbmaus-vela-eco",
-      "url": "https://github.com/Niumination/zbmaus-vela-eco",
-      "description": "Complete ecosystem snapshot for OpenMausBot (zbmaus) — bots, routines, memory, skills, connected apps, rooms, and configuration. Synced from OMB state. No secrets/credentials.",
-      "language": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": null,
-      "fork": false,
-      "archived": false,
-      "license": null,
-      "size": 466,
-      "createdAt": "2026-11-13T19:27:44Z",
-      "pushedAt": "2026-12-15T16:12:23Z"
     },
     {
       "name": "niu-gayo-agroclimate",
@@ -221,25 +259,6 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "size": 220,
       "createdAt": "2026-12-10T07:17:09Z",
       "pushedAt": "2026-12-13T06:34:35Z"
-    },
-    {
-      "name": "mata-aihackfest-2026",
-      "fullName": "Niumination/mata-aihackfest-2026",
-      "url": "https://github.com/Niumination/mata-aihackfest-2026",
-      "description": "MATA — Watchdog Akuntabilitas Pengadaan. AI HackFest 2026 Batch 3 (Productivity & Personal AI).",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "topics": [],
-      "homepage": "https://watchdog-mata.niumination.web.id",
-      "fork": false,
-      "archived": false,
-      "license": null,
-      "size": 5893,
-      "createdAt": "2026-09-11T08:10:53Z",
-      "pushedAt": "2026-12-10T17:07:23Z"
     },
     {
       "name": "zb-humanoid",
@@ -297,25 +316,6 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "size": 6948,
       "createdAt": "2026-12-04T13:19:14Z",
       "pushedAt": "2026-12-06T10:10:59Z"
-    },
-    {
-      "name": "hermes-office",
-      "fullName": "Niumination/hermes-office",
-      "url": "https://github.com/Niumination/hermes-office",
-      "description": "Pixel-art real-time virtual office visualizing the Niumination Hermes Agent ecosystem (Cloud + Mac). Adapted from Claude-Office (MIT).",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 3,
-      "topics": [],
-      "homepage": null,
-      "fork": false,
-      "archived": false,
-      "license": "NOASSERTION",
-      "size": 100951,
-      "createdAt": "2026-10-03T12:38:13Z",
-      "pushedAt": "2026-12-04T14:24:30Z"
     },
     {
       "name": "apex-humanoid-rebuild",
@@ -1956,6 +1956,54 @@ export const MOCK_SNAPSHOT: Snapshot = {
   ],
   "events": [
     {
+      "id": "31505635760",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-26T15:03:47Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "31466088941",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-26T14:59:35Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "31404747424",
+      "type": "PushEvent",
+      "repo": "Niumination/ecosystem-config",
+      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
+      "createdAt": "2026-12-26T15:06:41Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "31364878867",
+      "type": "PushEvent",
+      "repo": "Niumination/zbmaus-vela-eco",
+      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
+      "createdAt": "2026-12-25T16:06:09Z",
+      "summary": "0 commit"
+    },
+    {
+      "id": "30870290427",
+      "type": "CreateEvent",
+      "repo": "Niumination/watch-fit-ai",
+      "repoUrl": "https://api.github.com/repos/Niumination/watch-fit-ai",
+      "createdAt": "2026-12-20T17:44:18Z",
+      "summary": "membuat branch “arena/bf8421c1-watch-fit-ai”"
+    },
+    {
+      "id": "30860635766",
+      "type": "PushEvent",
+      "repo": "Niumination/mira-humanoid",
+      "repoUrl": "https://api.github.com/repos/Niumination/mira-humanoid",
+      "createdAt": "2026-12-19T17:38:32Z",
+      "summary": "0 commit"
+    },
+    {
       "id": "30824412676",
       "type": "CreateEvent",
       "repo": "Niumination/mira-humanoid",
@@ -2706,58 +2754,10 @@ export const MOCK_SNAPSHOT: Snapshot = {
       "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
       "createdAt": "2026-12-12T16:12:37Z",
       "summary": "0 commit"
-    },
-    {
-      "id": "29985384092",
-      "type": "PushEvent",
-      "repo": "Niumination/zbmaus-vela-eco",
-      "repoUrl": "https://api.github.com/repos/Niumination/zbmaus-vela-eco",
-      "createdAt": "2026-12-12T16:11:23Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "23251369865",
-      "type": "WatchEvent",
-      "repo": "51bodila/all-uncensored-ai",
-      "repoUrl": "https://api.github.com/repos/51bodila/all-uncensored-ai",
-      "createdAt": "2026-12-13T00:10:25Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "23251072790",
-      "type": "WatchEvent",
-      "repo": "ceorkm/mobile-app-ui-design",
-      "repoUrl": "https://api.github.com/repos/ceorkm/mobile-app-ui-design",
-      "createdAt": "2026-12-13T00:04:46Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "29950742943",
-      "type": "PushEvent",
-      "repo": "Niumination/UniverseDownloader",
-      "repoUrl": "https://api.github.com/repos/Niumination/UniverseDownloader",
-      "createdAt": "2026-12-11T20:06:51Z",
-      "summary": "0 commit"
-    },
-    {
-      "id": "23227483217",
-      "type": "WatchEvent",
-      "repo": "run-llama/liteparse",
-      "repoUrl": "https://api.github.com/repos/run-llama/liteparse",
-      "createdAt": "2026-12-12T17:10:45Z",
-      "summary": "dipantau (watch)"
-    },
-    {
-      "id": "29914397123",
-      "type": "PushEvent",
-      "repo": "Niumination/ecosystem-config",
-      "repoUrl": "https://api.github.com/repos/Niumination/ecosystem-config",
-      "createdAt": "2026-12-11T20:09:04Z",
-      "summary": "0 commit"
     }
   ],
   "live": false,
   "rateLimited": false,
-  "updatedAt": "2026-12-21T09:56:29.891Z",
+  "updatedAt": "2026-12-28T10:40:49.603Z",
   "source": "fallback-cache"
 };
