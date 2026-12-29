@@ -19,6 +19,7 @@
  */
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { mapPublicEvent } from './github-activity.mjs';
 
 /**
  * --only <resource> : tulis HANYA file tersebut (dipakai uptime.yml agar
@@ -99,6 +100,11 @@ for (const r of repos) {
 const top = (m, n) =>
   [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, c]) => ({ name: k, count: c }));
 
+// Subscriber hanya dari angka nyata `subscribers_count`; `watchers_count`
+// GitHub = stars, bukan watcher. Total null bila cakupan tidak lengkap.
+const knownWatchers = rawRepos.filter((r) => Number.isInteger(r.subscribers_count) && r.subscribers_count >= 0);
+const watchersComplete = rawRepos.length > 0 && knownWatchers.length === rawRepos.length;
+
 const summary = {
   generatedAt,
   totals: {
@@ -108,6 +114,8 @@ const summary = {
     forks,
     followers: user.followers ?? null,
     withHomepage: repos.filter((r) => r.homepage).length,
+    watchers: watchersComplete ? knownWatchers.reduce((s, r) => s + r.subscribers_count, 0) : null,
+    watchersKnownRepos: knownWatchers.length,
   },
   topLanguages: top(langCount, 10),
   topTopics: top(topicCount, 15),
@@ -141,16 +149,13 @@ const uptimeApi = {
 };
 
 /* ── events: 100 terakhir ────────────────────────────────────────── */
+// Sumber = events.json raw GitHub. Bentuk `repo` bersarang dipertahankan
+// (kontrak live), createdAt/summary kini benar-benar terisi, dan push hanya
+// membawa metadata SHA (subjek commit tetap dirender runtime UI).
 const eventsApi = {
   generatedAt,
   count: Math.min(events.length, 100),
-  events: events.slice(0, 100).map((e) => ({
-    id: e.id,
-    type: e.type,
-    repo: e.repo,
-    summary: e.summary,
-    createdAt: e.createdAt,
-  })),
+  events: events.slice(0, 100).filter((e) => e?.repo?.name).map(mapPublicEvent),
 };
 
 /* ── user: profil publik ─────────────────────────────────────────── */

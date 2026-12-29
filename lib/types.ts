@@ -20,6 +20,8 @@ export interface RepoLite {
   size: number;
   createdAt: string;
   pushedAt: string;
+  /** Jumlah subscriber GitHub yang terverifikasi; tidak ada bila unknown. */
+  subscribers?: number;
 }
 
 export interface UserLite {
@@ -37,6 +39,12 @@ export interface UserLite {
   joinedAt: string;
 }
 
+export interface GhCommit {
+  sha: string;
+  message: string;
+  author?: string;
+}
+
 export interface Ghevent {
   id: string;
   type: string;
@@ -45,6 +53,10 @@ export interface Ghevent {
   createdAt: string;
   /** Ringkasan aksi manusia, mis. "3 commits", "released v1.0.0". */
   summary: string;
+  /** Ujung push (40 hex) dari payload modern; bukan bukti jumlah commit. */
+  headSha?: string;
+  /** Commit yang benar-benar dikirim payload lama; dibatasi dan opsional. */
+  commits?: GhCommit[];
 }
 
 export interface Snapshot {

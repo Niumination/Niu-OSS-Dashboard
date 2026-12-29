@@ -15,6 +15,10 @@ export interface Summary {
   commitsLast4Weeks: number;
   eventsLast30d: number;
   mostUsedLanguage: string | null;
+  /** Total subscriber GitHub hanya bila semua repo punya angka nyata; selain itu null. */
+  totalWatchers: number | null;
+  /** Jumlah repo dengan subscriber terverifikasi (cakupan, bukan tebakan). */
+  watchersKnownRepos: number;
 }
 
 /**
@@ -63,6 +67,14 @@ export function computeSummary(snap: Snapshot, now: number = Date.now()): Summar
     .slice(0, 10)
     .map((r) => ({ repo: r.name, url: r.homepage as string, pushedAt: r.pushedAt }));
 
+  const knownSubscribers = repos.filter(
+    (r) => Number.isInteger(r.subscribers) && (r.subscribers as number) >= 0,
+  );
+  const totalWatchers =
+    repos.length > 0 && knownSubscribers.length === repos.length
+      ? knownSubscribers.reduce((acc, r) => acc + (r.subscribers as number), 0)
+      : null;
+
   const pushEvents = snap.events.filter((e) => e.type === 'PushEvent');
   const commitsLast4Weeks = pushEvents
     .filter((e) => {
@@ -88,5 +100,7 @@ export function computeSummary(snap: Snapshot, now: number = Date.now()): Summar
       return age >= 0 && age <= 30 * DAY;
     }).length,
     mostUsedLanguage: languageCounts[0]?.lang ?? null,
+    totalWatchers,
+    watchersKnownRepos: knownSubscribers.length,
   };
 }

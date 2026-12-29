@@ -14,6 +14,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { normalizeHeadSha, normalizePushCommits, pushSummary } from './github-activity.mjs';
 
 const OWNER = process.env.GITHUB_OWNER?.trim() || 'Niumination';
 const FRESH = process.argv.includes('--fresh');
@@ -70,8 +71,8 @@ if (FRESH) {
   console.log('✔ data/*.json diperbarui dari API');
 }
 
-function eventSummary(type, payload) {
-  if (type === 'PushEvent') return `${payload?.size?.total ?? 0} commit`;
+function eventSummary(type, payload, rawCommits = []) {
+  if (type === 'PushEvent') return pushSummary(payload, rawCommits);
   if (type === 'CreateEvent') return `membuat ${payload?.ref_type ?? 'repo'} “${payload?.ref ?? ''}”`;
   if (type === 'ReleaseEvent') return `rilis ${payload?.release?.tag_name ?? payload?.release?.name ?? 'baru'}`;
   if (type === 'DeleteEvent') return `menghapus ${payload?.ref ?? 'referensi'}`;
@@ -120,14 +121,21 @@ const snapshot = {
   // Catatan: pada Events API, repo.name sudah berupa full_name "owner/repo".
   events: events
     .filter((e) => e.repo && e.repo.name)
-    .map((e) => ({
-      id: e.id,
-      type: e.type,
-      repo: e.repo.name,
-      repoUrl: e.repo.url,
-      createdAt: e.created_at,
-      summary: eventSummary(e.type, e.payload),
-    })),
+    .map((e) => {
+      const rawCommits = e.type === 'PushEvent' && Array.isArray(e.payload?.commits) ? e.payload.commits : [];
+      const commits = normalizePushCommits(rawCommits);
+      const headSha = e.type === 'PushEvent' ? normalizeHeadSha(e.payload?.head) : undefined;
+      return {
+        id: e.id,
+        type: e.type,
+        repo: e.repo.name,
+        repoUrl: e.repo.url,
+        createdAt: e.created_at,
+        summary: eventSummary(e.type, e.payload, rawCommits),
+        ...(headSha ? { headSha } : {}),
+        ...(commits.length > 0 ? { commits } : {}),
+      };
+    }),
   live: false,
   rateLimited: false,
   updatedAt: new Date().toISOString(),

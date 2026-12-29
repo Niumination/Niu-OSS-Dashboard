@@ -60,7 +60,7 @@ async function main() {
   let failures = 0;
 
   /* ---------- 1. Temukan rute dinamis tanpa hardcode ---------- */
-  const routes = ['/', '/repositories', '/developers', '/status', '/studies', '/services', '/system', '/offline'];
+  const routes = ['/', '/repositories', '/developers', '/status', '/studies', '/services', '/system', '/now', '/offline'];
   try {
     const res = await fetch(`${BASE}/api/v1/repos.json`);
     const data = await res.json();
@@ -88,7 +88,8 @@ async function main() {
     const errs = [];
     attachErrorCollectors(page, errs);
     try {
-      await page.goto(BASE + path, { waitUntil: 'load', timeout: 60_000 });
+      const response = await page.goto(BASE + path, { waitUntil: 'load', timeout: 60_000 });
+      if (!response?.ok()) throw new Error(`HTTP ${response?.status() ?? 'tanpa respons'}`);
       await page.waitForTimeout(2_500);
     } catch (e) {
       errs.push(`navigasi gagal: ${String(e).slice(0, 120)}`);

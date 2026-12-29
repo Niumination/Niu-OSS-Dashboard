@@ -117,7 +117,10 @@ export default async function RepoPage({ params }: { params: Promise<{ slug: str
   const stats: Array<{ icon: React.ComponentType<{ className?: string }>; label: string; value: string }> = [
     { icon: Star, label: 'stars', value: formatNumber(repo.stars) },
     { icon: GitFork, label: 'forks', value: formatNumber(repo.forks) },
-    { icon: Eye, label: 'rd.stat.watchers', value: formatNumber(repo.watchers) },
+    // Watchers hanya dari subscriber nyata; `watchers_count` GitHub = stars.
+    ...(repo.subscribers === undefined
+      ? []
+      : [{ icon: Eye, label: 'rd.stat.watchers', value: formatNumber(repo.subscribers) }]),
     { icon: GitBranch, label: 'rd.stat.issues', value: formatNumber(repo.openIssues) },
     { icon: HardDrive, label: 'rd.stat.size', value: formatSize(repo.size) },
     { icon: Package, label: 'rd.stat.license', value: repo.license ?? '—' },

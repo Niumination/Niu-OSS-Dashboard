@@ -70,3 +70,37 @@ describe('lib/now — computeNow', () => {
     expect(shortDay('oops')).toBe('oops');
   });
 });
+
+describe('lib/now — urutan & baris detail', () => {
+  const head = 'd'.repeat(40);
+  const snap2 = {
+    repos: [],
+    events: [
+      ev('lama', '2026-09-20T10:00:00Z'),
+      { ...ev('baru', '2026-09-22T10:00:00Z'), headSha: head },
+      ev('lebih-baru', '2026-09-23T10:00:00Z', 'WatchEvent'),
+    ],
+    live: false,
+    rateLimited: false,
+    updatedAt: '2026-09-23T12:00:00Z',
+    source: 'static-build',
+  } as unknown as Snapshot;
+  const data = computeNow(snap2, Date.parse('2026-09-24T00:00:00Z'));
+
+  it('timeline hari terbaru dulu meski masukan tidak urut', () => {
+    expect(data.timeline.map((d) => d.date)).toEqual(['2026-09-23', '2026-09-22', '2026-09-20']);
+  });
+
+  it('push dengan head -> baris push-head SHA 7 karakter', () => {
+    const item = data.timeline.find((d) => d.date === '2026-09-22')?.items[0];
+    expect(item?.rows[0].kind).toBe('push-head');
+    expect(item?.rows[0].shortSha).toBe('ddddddd');
+  });
+
+  it('repo luar snapshot -> tautan GitHub; satu item per event', () => {
+    const day = data.timeline.find((d) => d.date === '2026-09-22');
+    expect(day?.items).toHaveLength(1);
+    expect(day?.items[0].rows[0].internalRepo).toBe(false);
+    expect(day?.items[0].rows[0].repoHref).toBe('https://github.com/Niumination/baru');
+  });
+});

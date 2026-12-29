@@ -5,6 +5,37 @@ per fase pengerjaan, lengkap dengan commit yang bisa dilacak.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.);
 proyek ini tidak memakai versioning semver ketat (satu repo, satu situs).
 
+## [Monitor aktivitas + kesegaran repo] — 2026-12-11
+
+- **Devlog publik** (`lib/devlog.ts`, `components/DevlogPanel.tsx`): push modern
+  hanya membawa `head` → satu baris *push-head* ber-SHA 7 karakter, **bukan**
+  bukti jumlah commit; daftar commit hanya dari payload lama (maks 3 per event,
+  dedup repo+SHA, batas 50 baris). Non-push tetap satu baris event. Tautan repo
+  internal hanya bila nama benar-benar ada di snapshot (ejaan snapshot); URL
+  commit GitHub dibangun dari owner/repo tervalidasi + SHA 40 hex.
+- **`/system`**: kolom lima event terbaru diganti pratinjau Devlog (10 baris) +
+  tautan ke `/now`; peringkat repo teratas diperluas 5 → 8 dengan bar relatif
+  nol-aman; tile *Watchers* hanya muncul bila total subscriber nyata tersedia.
+- **`/now`**: event diurutkan terbaru dulu sebelum dikelompokkan per hari; tiap
+  item membawa baris detail (push-head/commit), tautan repo tervalidasi, dan
+  `<time>` UTC deterministik. Semantik jumlah tetap **per event push**, bukan
+  per commit.
+- **Kesegaran repo** (`lib/repo-freshness.ts`, `RepoFreshnessBadge`): aktif
+  <30 hari, idle 30–<180, dormant ≥180 relatif ke `snapshot.updatedAt` (bukan
+  jam klien); tanggal invalid/masa depan = unknown; badge arsip menang.
+- **Subscriber nyata** (`lib/github.ts`, `lib/summary.ts`): `RepoLite.subscribers`
+  hanya dari `subscribers_count`; `subscribers_count` tidak ada di snapshot
+  sekarang → total `null`/cakupan 0, bukan nol palsu (`watchers_count` GitHub =
+  stars). Tile watchers di detail repo ikut aturan yang sama.
+- **API publik v1 `events.json`**: memperbaiki field `createdAt`/`summary` yang
+  selama ini hilang (generator membaca field normalisasi dari data raw);
+  bentuk `repo` bersarang dipertahankan; menambah `headSha` dan metadata SHA
+  commit (tanpa pesan/author). `summary.json` menambah `totals.watchers` (null
+  bila cakupan tak lengkap) + `watchersKnownRepos`.
+- **Verifikasi**: unit 95/95 (vitest), `tsc --noEmit` bersih, `next build`
+  sukses, guard #418 lolos (235 rute diperiksa); E2E hidrasi memuat `/now` dan
+  a11y memindai `/now`; skrip E2E kini gagal pada respons HTTP non-OK.
+
 ## [Orkestrasi OpenCode–Hermes] — Fase 5a/5b, perbaikan summary, upgrade keamanan, UI/UX — 2026-12-10
 
 > Seluruh rangkaian perubahan di bawah ini dikerjakan lewat **orkestrasi dari

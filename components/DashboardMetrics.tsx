@@ -12,8 +12,6 @@ import {
   GitFork,
   Languages,
   MonitorPlay,
-  Package,
-  Sparkles,
   Star,
   Timer,
   Trophy,
@@ -21,31 +19,11 @@ import {
 } from 'lucide-react';
 import { computeSummary } from '@/lib/summary';
 import type { Ghevent, Snapshot } from '@/lib/types';
+import { buildDevlog } from '@/lib/devlog';
 import { formatNumber, langColor } from '@/lib/utils';
 import CategoryDonut from './CategoryDonut';
+import DevlogPanel from './DevlogPanel';
 import { useLocale } from './LocaleProvider';
-
-/** Ikon & warna per jenis event GitHub (feed aktivitas). */
-const EVENT_ICON: Record<string, React.ComponentType<{ className?: string }>> = {
-  PushEvent: GitCommitHorizontal,
-  CreateEvent: Sparkles,
-  ReleaseEvent: Package,
-  ForkEvent: GitFork,
-  WatchEvent: Eye,
-  IssuesEvent: Activity,
-  PullRequestEvent: GitBranch,
-  PublicEvent: Sparkles,
-};
-const EVENT_COLOR: Record<string, string> = {
-  PushEvent: 'text-ember',
-  CreateEvent: 'text-spotlight',
-  ReleaseEvent: 'text-success',
-  ForkEvent: 'text-cream/60',
-  WatchEvent: 'text-warn',
-  IssuesEvent: 'text-ember',
-  PullRequestEvent: 'text-spotlight',
-  PublicEvent: 'text-success',
-};
 
 /*
  * DashboardMetrics — metrik aktivitas terintegrasi:
@@ -74,12 +52,17 @@ export default function DashboardMetrics({ snapshot }: { snapshot: Snapshot }) {
     { icon: Timer, label: t('dash.stat.active'), value: s.activeLast90d, hint: t('dash.stat.activeHint') },
     { icon: MonitorPlay, label: t('dash.stat.demo'), value: s.withLiveDemo, hint: t('dash.stat.demoHint') },
   ];
+  // Watcher hanya bila total nyata tersedia untuk semua repo (bukan stars).
+  if (s.totalWatchers !== null) {
+    stats.push({ icon: Eye, label: t('dash.stat.watchers'), value: s.totalWatchers });
+  }
 
   const topRepos = useMemo(
-    () => [...snapshot.repos].sort((a, b) => b.stars - a.stars || +new Date(b.pushedAt) - +new Date(a.pushedAt)).slice(0, 5),
+    () => [...snapshot.repos].sort((a, b) => b.stars - a.stars || +new Date(b.pushedAt) - +new Date(a.pushedAt)).slice(0, 8),
     [snapshot.repos],
   );
-  const recent = useMemo(() => snapshot.events.slice(0, 5), [snapshot.events]);
+  const maxStars = Math.max(1, ...topRepos.map((r) => r.stars));
+  const devlog = useMemo(() => buildDevlog(snapshot, { limit: 10 }), [snapshot]);
 
   return (
     <div>
@@ -153,6 +136,12 @@ export default function DashboardMetrics({ snapshot }: { snapshot: Snapshot }) {
                   {r.language && (
                     <span className="size-2 shrink-0 rounded-full" style={{ background: langColor(r.language) }} />
                   )}
+                  <span className="hidden h-1.5 w-24 shrink-0 overflow-hidden rounded-full bg-white/[0.05] sm:block" aria-hidden>
+                    <span
+                      className="block h-full rounded-full bg-gradient-to-r from-spotlight to-ember"
+                      style={{ width: `${(r.stars / maxStars) * 100}%` }}
+                    />
+                  </span>
                   <span className="flex shrink-0 items-center gap-1 font-mono text-[10.5px] text-cream/50">
                     <Star className="size-3 text-warn" />
                     {formatNumber(r.stars)}
@@ -160,22 +149,14 @@ export default function DashboardMetrics({ snapshot }: { snapshot: Snapshot }) {
                 </Link>
               ))}
             </div>
-            <div className="space-y-1.5">
-              {recent.map((e) => {
-                const EvIcon = EVENT_ICON[e.type] ?? Activity;
-                const evColor = EVENT_COLOR[e.type] ?? 'text-ember';
-                return (
-                  <div key={e.id} className="flex items-center gap-3 rounded-2xl border border-white/[0.06] bg-white/[0.02] px-3.5 py-2.5">
-                    <span className={`grid size-7 shrink-0 place-items-center rounded-lg bg-white/[0.04] ${evColor}`}>
-                      <EvIcon className="size-3.5" />
-                    </span>
-                    <div className="min-w-0 flex-1">
-                      <div className="truncate text-[12px] text-cream/80">{e.summary}</div>
-                      <div className="truncate font-mono text-[9.5px] text-cream/35">{e.repo}</div>
-                    </div>
-                  </div>
-                );
-              })}
+            <div className="min-w-0">
+              <DevlogPanel items={devlog} compact />
+              <Link
+                href="/now"
+                className="mt-3 inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider text-cream/45 transition-colors hover:text-ember"
+              >
+                {t('devlog.all')}
+              </Link>
             </div>
           </div>
         </Panel>

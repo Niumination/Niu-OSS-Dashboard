@@ -135,6 +135,30 @@ describe('computeSummary()', () => {
   });
 });
 
+describe('watchers/subscribers', () => {
+  it('cakupan sebagian -> total null, jumlah diketahui dihitung', () => {
+    const snap = snapshotFixture();
+    snap.repos[0] = { ...snap.repos[0], subscribers: 4 };
+    const s = computeSummary(snap);
+    expect(s.totalWatchers).toBeNull();
+    expect(s.watchersKnownRepos).toBe(1);
+  });
+
+  it('semua diketahui -> total nyata, nol tetap angka', () => {
+    const snap = snapshotFixture();
+    snap.repos = snap.repos.map((r, i) => ({ ...r, subscribers: i }));
+    const s = computeSummary(snap);
+    expect(s.totalWatchers).toBe(3);
+    expect(s.watchersKnownRepos).toBe(3);
+  });
+
+  it('tanpa subscriber -> null, bukan nol palsu', () => {
+    const s = computeSummary(snapshotFixture());
+    expect(s.totalWatchers).toBeNull();
+    expect(s.watchersKnownRepos).toBe(0);
+  });
+});
+
 describe('konsistensi kategori & summary', () => {
   it('jumlah kategori sama dengan total repositori', () => {
     const snap = snapshotFixture();

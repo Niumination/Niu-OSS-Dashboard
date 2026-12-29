@@ -11,6 +11,7 @@ import type { RepoLite } from '@/lib/types';
 import { cx, formatDate } from '@/lib/utils';
 import { localizedDescription } from '@/lib/repo-i18n';
 import { useLocale } from './LocaleProvider';
+import RepoFreshnessBadge from './RepoFreshnessBadge';
 
 type SortKey = 'pushed' | 'stars' | 'name';
 type ForkFilter = 'all' | 'original' | 'fork';
@@ -20,6 +21,8 @@ interface Props {
   /** true saat data berasal dari fallback snapshot (rate-limit / offline). */
   offline?: boolean;
   offlineDate?: string;
+  /** Instan snapshot (ISO) untuk klasifikasi kesegaran repo. */
+  referenceTime?: string;
 }
 
 
@@ -28,7 +31,7 @@ interface Props {
  * Aggregator repositori: pencarian real-time, pengelompokan kategori otomatis
  * (berbasis language/topik/nama), filter fork, dan pengurutan.
  */
-export default function RepoGrid({ repos, offline = false, offlineDate }: Props) {
+export default function RepoGrid({ repos, offline = false, offlineDate, referenceTime }: Props) {
   const { t, locale } = useLocale();
   const [q, setQ] = useState('');
   const [cat, setCat] = useState('all');
@@ -311,10 +314,14 @@ export default function RepoGrid({ repos, offline = false, offlineDate }: Props)
                     {r.language && (
                       <span className="font-mono text-[10px] text-cream/45">{r.language}</span>
                     )}
-                    {r.archived && (
+                    {r.archived ? (
                       <span className="rounded-full bg-warn/15 px-2 py-0.5 font-mono text-[9px] uppercase tracking-wider text-warn">
                         {t('rc.archived')}
                       </span>
+                    ) : (
+                      referenceTime && (
+                        <RepoFreshnessBadge pushedAt={r.pushedAt} referenceTime={referenceTime} />
+                      )
                     )}
                   </span>
                   {localizedDescription(r, locale) && (
@@ -346,7 +353,7 @@ export default function RepoGrid({ repos, offline = false, offlineDate }: Props)
         <motion.div layout={!reduceMotion} className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           <AnimatePresence mode="popLayout" initial={false}>
             {filtered.map((r, i) => (
-              <RepoCard key={r.name} repo={r} index={i} instant={reduceMotion} />
+              <RepoCard key={r.name} repo={r} index={i} instant={reduceMotion} referenceTime={referenceTime} />
             ))}
           </AnimatePresence>
         </motion.div>

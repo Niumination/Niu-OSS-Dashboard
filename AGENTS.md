@@ -35,7 +35,7 @@ docs/ROADMAP.md # rencana fase 4–8
 ```bash
 npm ci
 npm run dev        # dev server
-npm test           # 41 unit test (vitest)
+npm test           # 95 unit test (vitest)
 npm run typecheck  # tsc --noEmit
 npm run build      # build produksi
 npm run export:static   # varian GitHub Pages (out/)

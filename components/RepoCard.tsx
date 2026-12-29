@@ -16,12 +16,15 @@ import type { RepoLite } from '@/lib/types';
 import { formatDate, formatNumber, langColor } from '@/lib/utils';
 import { useLocale } from './LocaleProvider';
 import { localizedDescription } from '@/lib/repo-i18n';
+import RepoFreshnessBadge from './RepoFreshnessBadge';
 
 interface Props {
   repo: RepoLite;
   index?: number;
   /** true saat prefers-reduced-motion — lewati animasi masuk. */
   instant?: boolean;
+  /** Instan snapshot (ISO) untuk klasifikasi kesegaran; opsional agar kartu lain tidak berubah. */
+  referenceTime?: string;
 }
 
 /**
@@ -29,7 +32,7 @@ interface Props {
  * tech stack (topics), stars/forks, tombol Live Demo (jika ada homepage)
  * dan tautan ke kode sumber.
  */
-export default function RepoCard({ repo, index = 0, instant = false }: Props) {
+export default function RepoCard({ repo, index = 0, instant = false, referenceTime }: Props) {
   const cat = CATEGORY_MAP[categorize(repo)];
   const { t, locale } = useLocale();
   const description = localizedDescription(repo, locale);
@@ -58,10 +61,14 @@ export default function RepoCard({ repo, index = 0, instant = false }: Props) {
               fork
             </span>
           )}
-          {repo.archived && (
+          {repo.archived ? (
             <span className="rounded-full border border-danger/30 px-2 py-0.5 font-mono text-[8.5px] uppercase tracking-wider text-danger">
               {t('rc.archived')}
             </span>
+          ) : (
+            referenceTime && (
+              <RepoFreshnessBadge pushedAt={repo.pushedAt} referenceTime={referenceTime} />
+            )
           )}
           {repo.homepage && !repo.archived && (
             <span className="flex items-center gap-1 rounded-full border border-success/30 bg-success/10 px-2 py-0.5 font-mono text-[8.5px] uppercase tracking-wider text-success">

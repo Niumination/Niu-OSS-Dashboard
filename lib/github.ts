@@ -97,6 +97,7 @@ interface RawRepo {
   stargazers_count: number;
   forks_count: number;
   watchers_count: number;
+  subscribers_count?: number;
   open_issues_count: number;
   topics?: string[];
   homepage: string | null;
@@ -106,6 +107,41 @@ interface RawRepo {
   size: number;
   created_at: string;
   pushed_at: string;
+}
+
+/** Batas commit lama yang ditarik dari satu event push. */
+const MAX_PUSH_COMMITS = 5;
+const FULL_SHA = /^[0-9a-f]{40}$/i;
+
+/** Normalisasi commit payload lama: SHA penuh valid, subjek satu baris, ≤ batas. */
+export function normalizePushCommits(
+  raw: unknown,
+): Array<{ sha: string; message: string; author?: string }> {
+  if (!Array.isArray(raw)) return [];
+  const out: Array<{ sha: string; message: string; author?: string }> = [];
+  const seen = new Set<string>();
+  for (const item of raw) {
+    if (out.length >= MAX_PUSH_COMMITS) break;
+    if (!item || typeof item !== 'object') continue;
+    const c = item as { sha?: unknown; message?: unknown; author?: { name?: unknown } };
+    const sha = typeof c.sha === 'string' && FULL_SHA.test(c.sha) ? c.sha.toLowerCase() : null;
+    if (!sha || seen.has(sha)) continue;
+    seen.add(sha);
+    const message = typeof c.message === 'string' ? c.message.split('\n')[0].trim().slice(0, 200) : '';
+    const author =
+      typeof c.author?.name === 'string' && c.author.name.trim()
+        ? c.author.name.trim().slice(0, 80)
+        : undefined;
+    out.push({ sha, message: message || '(tanpa pesan)', ...(author ? { author } : {}) });
+  }
+  return out;
+}
+
+/** Ujung push hanya bila SHA 40 hex non-nol. */
+export function normalizeHeadSha(raw: unknown): string | undefined {
+  if (typeof raw !== 'string' || !FULL_SHA.test(raw)) return undefined;
+  const sha = raw.toLowerCase();
+  return /^0+$/.test(sha) ? undefined : sha;
 }
 
 function mapRepo(r: RawRepo): RepoLite {
@@ -127,6 +163,10 @@ function mapRepo(r: RawRepo): RepoLite {
     size: r.size,
     createdAt: r.created_at,
     pushedAt: r.pushed_at,
+    // Hanya angka nyata dari API; `watchers_count` di GitHub = stars, bukan subscriber.
+    ...(Number.isInteger(r.subscribers_count) && (r.subscribers_count as number) >= 0
+      ? { subscribers: r.subscribers_count }
+      : {}),
   };
 }
 
@@ -171,10 +211,17 @@ interface RawEvent {
   payload?: Record<string, unknown>;
 }
 
-function eventSummary(type: string, payload: Record<string, unknown> | undefined): string {
+function eventSummary(
+  type: string,
+  payload: Record<string, unknown> | undefined,
+  commits: unknown[] = [],
+): string {
   if (type === 'PushEvent') {
-    const size = (payload?.size as { total?: number } | undefined)?.total ?? 0;
-    return `${size} commit`;
+    // Payload modern tidak lagi membawa `size`; jangan mengarang "0 commit".
+    const size = (payload?.size as { total?: number } | undefined)?.total;
+    if (typeof size === 'number' && Number.isFinite(size) && size >= 0) return `${size} commit`;
+    if (commits.length > 0) return `${commits.length} commit`;
+    return 'Push';
   }
   if (type === 'CreateEvent') {
     const ref = payload?.ref ?? '';
@@ -201,15 +248,21 @@ function eventSummary(type: string, payload: Record<string, unknown> | undefined
  * Catatan: pada Events API, `repo.name` sudah berupa `full_name`
  * ("owner/repo") — bukan nama pendek.
  */
-function mapEvent(e: RawEvent): Ghevent | null {
+export function mapEvent(e: RawEvent): Ghevent | null {
   if (!e.repo?.name) return null;
+  const payload = e.payload ?? {};
+  const rawCommits = e.type === 'PushEvent' && Array.isArray(payload.commits) ? payload.commits : [];
+  const commits = normalizePushCommits(rawCommits);
+  const headSha = e.type === 'PushEvent' ? normalizeHeadSha(payload.head) : undefined;
   return {
     id: e.id,
     type: e.type,
     repo: e.repo.name,
     repoUrl: e.repo.url,
     createdAt: e.created_at,
-    summary: eventSummary(e.type, e.payload),
+    summary: eventSummary(e.type, e.payload, rawCommits),
+    ...(headSha ? { headSha } : {}),
+    ...(commits.length > 0 ? { commits } : {}),
   };
 }
 

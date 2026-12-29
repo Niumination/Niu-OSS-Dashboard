@@ -92,23 +92,74 @@ export default async function NowPage() {
                   <div className="font-mono text-[10.5px] uppercase tracking-wider text-cream/40">
                     {shortDay(d.date)}
                   </div>
-                  <ul className="space-y-1.5">
-                    {d.items.map((it, i) => (
-                      <li
-                        key={`${it.repo}-${i}`}
-                        className="flex flex-wrap items-baseline gap-x-2 text-[13px] leading-relaxed text-cream/60"
-                      >
-                        <a
-                          href={it.repoUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-mono text-[11.5px] text-cream/85 underline-offset-4 hover:text-ember hover:underline"
-                        >
-                          {it.repo.split('/')[1] ?? it.repo}
-                        </a>
-                        <span className="text-cream/45">{it.summary}</span>
-                      </li>
-                    ))}
+                  <ul className="space-y-2">
+                    {d.items.map((it) => {
+                      const lead = it.rows[0];
+                      const shaRows = it.rows.filter((r) => r.sha);
+                      return (
+                        <li key={it.id} className="text-[13px] leading-relaxed text-cream/60">
+                          <div className="flex flex-wrap items-baseline gap-x-2">
+                            {lead?.repoHref ? (
+                              <a
+                                href={lead.repoHref}
+                                {...(lead.internalRepo
+                                  ? {}
+                                  : { target: '_blank', rel: 'noopener noreferrer' })}
+                                className="font-mono text-[11.5px] text-cream/85 underline-offset-4 hover:text-ember hover:underline"
+                              >
+                                {lead.repoName}
+                              </a>
+                            ) : (
+                              <span className="font-mono text-[11.5px] text-cream/85">
+                                {it.repo.split('/')[1] ?? it.repo}
+                              </span>
+                            )}
+                            <span className="text-cream/45">{it.summary}</span>
+                            {/^\d{4}-\d{2}-\d{2}T/.test(it.createdAt) && (
+                              <time
+                                dateTime={it.createdAt}
+                                className="font-mono text-[9.5px] text-cream/25"
+                              >
+                                {it.createdAt.slice(11, 16)} UTC
+                              </time>
+                            )}
+                          </div>
+                          {shaRows.length > 0 && (
+                            <ul className="mt-0.5 space-y-0.5 pl-3">
+                              {shaRows.map((r) => (
+                                <li
+                                  key={r.key}
+                                  className="flex flex-wrap items-baseline gap-x-1.5 font-mono text-[10px] text-cream/40"
+                                >
+                                  <span className="text-cream/30">
+                                    {r.kind === 'commit' ? (
+                                      <T k="devlog.commit" />
+                                    ) : (
+                                      <T k="devlog.pushHead" />
+                                    )}
+                                  </span>
+                                  {r.commitHref ? (
+                                    <a
+                                      href={r.commitHref}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="hover:text-ember"
+                                    >
+                                      {r.shortSha}
+                                    </a>
+                                  ) : (
+                                    <span>{r.shortSha}</span>
+                                  )}
+                                  {r.kind === 'commit' && (
+                                    <span className="text-cream/50">{r.message}</span>
+                                  )}
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </li>
+                      );
+                    })}
                   </ul>
                 </div>
               ))}

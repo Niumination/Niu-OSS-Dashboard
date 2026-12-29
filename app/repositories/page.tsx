@@ -48,7 +48,12 @@ export default async function RepositoriesPage() {
         </header>
 
         <div className="mt-8">
-          <RepoGrid repos={snap.repos} offline={!snap.live} offlineDate={snap.updatedAt} />
+          <RepoGrid
+            repos={snap.repos}
+            offline={!snap.live}
+            offlineDate={snap.updatedAt}
+            referenceTime={snap.updatedAt}
+          />
         </div>
       </div>
     </AppShell>
